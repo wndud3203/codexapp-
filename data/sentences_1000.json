@@ -1,0 +1,7002 @@
+[
+  {
+    "id": 1,
+    "hanzi": "我想买咖啡。",
+    "pinyin": "wǒ xiǎng mǎi kāfēi.",
+    "korean_pron": "워 시앙 마이 카페이.",
+    "korean": "저는 커피를 사고 싶어요."
+  },
+  {
+    "id": 2,
+    "hanzi": "我想买茶。",
+    "pinyin": "wǒ xiǎng mǎi chá.",
+    "korean_pron": "워 시앙 마이 차.",
+    "korean": "저는 차를 사고 싶어요."
+  },
+  {
+    "id": 3,
+    "hanzi": "我想买水。",
+    "pinyin": "wǒ xiǎng mǎi shuǐ.",
+    "korean_pron": "워 시앙 마이 쉐이.",
+    "korean": "저는 물을 사고 싶어요."
+  },
+  {
+    "id": 4,
+    "hanzi": "我想买米饭。",
+    "pinyin": "wǒ xiǎng mǎi mǐfàn.",
+    "korean_pron": "워 시앙 마이 미판.",
+    "korean": "저는 밥을 사고 싶어요."
+  },
+  {
+    "id": 5,
+    "hanzi": "我想买面条。",
+    "pinyin": "wǒ xiǎng mǎi miàntiáo.",
+    "korean_pron": "워 시앙 마이 몐탸오.",
+    "korean": "저는 면을 사고 싶어요."
+  },
+  {
+    "id": 6,
+    "hanzi": "我想买地铁。",
+    "pinyin": "wǒ xiǎng mǎi dìtiě.",
+    "korean_pron": "워 시앙 마이 디톄.",
+    "korean": "저는 지하철을 사고 싶어요."
+  },
+  {
+    "id": 7,
+    "hanzi": "我想买出租车。",
+    "pinyin": "wǒ xiǎng mǎi chūzūchē.",
+    "korean_pron": "워 시앙 마이 추주처.",
+    "korean": "저는 택시를 사고 싶어요."
+  },
+  {
+    "id": 8,
+    "hanzi": "我想买公交车。",
+    "pinyin": "wǒ xiǎng mǎi gōngjiāochē.",
+    "korean_pron": "워 시앙 마이 공자오처.",
+    "korean": "저는 버스를 사고 싶어요."
+  },
+  {
+    "id": 9,
+    "hanzi": "我想买酒店。",
+    "pinyin": "wǒ xiǎng mǎi jiǔdiàn.",
+    "korean_pron": "워 시앙 마이 지우뎬.",
+    "korean": "저는 호텔을 사고 싶어요."
+  },
+  {
+    "id": 10,
+    "hanzi": "我想买车站。",
+    "pinyin": "wǒ xiǎng mǎi chēzhàn.",
+    "korean_pron": "워 시앙 마이 처잔.",
+    "korean": "저는 역을 사고 싶어요."
+  },
+  {
+    "id": 11,
+    "hanzi": "我想买机场。",
+    "pinyin": "wǒ xiǎng mǎi jīchǎng.",
+    "korean_pron": "워 시앙 마이 지창.",
+    "korean": "저는 공항을 사고 싶어요."
+  },
+  {
+    "id": 12,
+    "hanzi": "我想买商店。",
+    "pinyin": "wǒ xiǎng mǎi shāngdiàn.",
+    "korean_pron": "워 시앙 마이 상뎬.",
+    "korean": "저는 가게를 사고 싶어요."
+  },
+  {
+    "id": 13,
+    "hanzi": "我想买医院。",
+    "pinyin": "wǒ xiǎng mǎi yīyuàn.",
+    "korean_pron": "워 시앙 마이 이위엔.",
+    "korean": "저는 병원을 사고 싶어요."
+  },
+  {
+    "id": 14,
+    "hanzi": "我想买厕所。",
+    "pinyin": "wǒ xiǎng mǎi cèsuǒ.",
+    "korean_pron": "워 시앙 마이 처쒀.",
+    "korean": "저는 화장실을 사고 싶어요."
+  },
+  {
+    "id": 15,
+    "hanzi": "我想买朋友。",
+    "pinyin": "wǒ xiǎng mǎi péngyou.",
+    "korean_pron": "워 시앙 마이 펑요우.",
+    "korean": "저는 친구를 사고 싶어요."
+  },
+  {
+    "id": 16,
+    "hanzi": "我想买老师。",
+    "pinyin": "wǒ xiǎng mǎi lǎoshī.",
+    "korean_pron": "워 시앙 마이 라오스.",
+    "korean": "저는 선생님을 사고 싶어요."
+  },
+  {
+    "id": 17,
+    "hanzi": "我想买手机。",
+    "pinyin": "wǒ xiǎng mǎi shǒujī.",
+    "korean_pron": "워 시앙 마이 서우지.",
+    "korean": "저는 휴대폰을 사고 싶어요."
+  },
+  {
+    "id": 18,
+    "hanzi": "我想买地图。",
+    "pinyin": "wǒ xiǎng mǎi dìtú.",
+    "korean_pron": "워 시앙 마이 디투.",
+    "korean": "저는 지도를 사고 싶어요."
+  },
+  {
+    "id": 19,
+    "hanzi": "我想买菜单。",
+    "pinyin": "wǒ xiǎng mǎi càidān.",
+    "korean_pron": "워 시앙 마이 차이단.",
+    "korean": "저는 메뉴를 사고 싶어요."
+  },
+  {
+    "id": 20,
+    "hanzi": "我想买票。",
+    "pinyin": "wǒ xiǎng mǎi piào.",
+    "korean_pron": "워 시앙 마이 퍄오.",
+    "korean": "저는 표를 사고 싶어요."
+  },
+  {
+    "id": 21,
+    "hanzi": "我想买房间。",
+    "pinyin": "wǒ xiǎng mǎi fángjiān.",
+    "korean_pron": "워 시앙 마이 팡지앤.",
+    "korean": "저는 방을 사고 싶어요."
+  },
+  {
+    "id": 22,
+    "hanzi": "我想买药。",
+    "pinyin": "wǒ xiǎng mǎi yào.",
+    "korean_pron": "워 시앙 마이 야오.",
+    "korean": "저는 약을 사고 싶어요."
+  },
+  {
+    "id": 23,
+    "hanzi": "我想买时间。",
+    "pinyin": "wǒ xiǎng mǎi shíjiān.",
+    "korean_pron": "워 시앙 마이 스지앤.",
+    "korean": "저는 시간을 사고 싶어요."
+  },
+  {
+    "id": 24,
+    "hanzi": "我想买中文。",
+    "pinyin": "wǒ xiǎng mǎi Zhōngwén.",
+    "korean_pron": "워 시앙 마이 중원.",
+    "korean": "저는 중국어를 사고 싶어요."
+  },
+  {
+    "id": 25,
+    "hanzi": "我想买韩语。",
+    "pinyin": "wǒ xiǎng mǎi Hányǔ.",
+    "korean_pron": "워 시앙 마이 한위.",
+    "korean": "저는 한국어를 사고 싶어요."
+  },
+  {
+    "id": 26,
+    "hanzi": "请给我咖啡。",
+    "pinyin": "qǐng gěi wǒ kāfēi.",
+    "korean_pron": "칭 게이 워 카페이.",
+    "korean": "커피를 주세요."
+  },
+  {
+    "id": 27,
+    "hanzi": "请给我茶。",
+    "pinyin": "qǐng gěi wǒ chá.",
+    "korean_pron": "칭 게이 워 차.",
+    "korean": "차를 주세요."
+  },
+  {
+    "id": 28,
+    "hanzi": "请给我水。",
+    "pinyin": "qǐng gěi wǒ shuǐ.",
+    "korean_pron": "칭 게이 워 쉐이.",
+    "korean": "물을 주세요."
+  },
+  {
+    "id": 29,
+    "hanzi": "请给我米饭。",
+    "pinyin": "qǐng gěi wǒ mǐfàn.",
+    "korean_pron": "칭 게이 워 미판.",
+    "korean": "밥을 주세요."
+  },
+  {
+    "id": 30,
+    "hanzi": "请给我面条。",
+    "pinyin": "qǐng gěi wǒ miàntiáo.",
+    "korean_pron": "칭 게이 워 몐탸오.",
+    "korean": "면을 주세요."
+  },
+  {
+    "id": 31,
+    "hanzi": "请给我地铁。",
+    "pinyin": "qǐng gěi wǒ dìtiě.",
+    "korean_pron": "칭 게이 워 디톄.",
+    "korean": "지하철을 주세요."
+  },
+  {
+    "id": 32,
+    "hanzi": "请给我出租车。",
+    "pinyin": "qǐng gěi wǒ chūzūchē.",
+    "korean_pron": "칭 게이 워 추주처.",
+    "korean": "택시를 주세요."
+  },
+  {
+    "id": 33,
+    "hanzi": "请给我公交车。",
+    "pinyin": "qǐng gěi wǒ gōngjiāochē.",
+    "korean_pron": "칭 게이 워 공자오처.",
+    "korean": "버스를 주세요."
+  },
+  {
+    "id": 34,
+    "hanzi": "请给我酒店。",
+    "pinyin": "qǐng gěi wǒ jiǔdiàn.",
+    "korean_pron": "칭 게이 워 지우뎬.",
+    "korean": "호텔을 주세요."
+  },
+  {
+    "id": 35,
+    "hanzi": "请给我车站。",
+    "pinyin": "qǐng gěi wǒ chēzhàn.",
+    "korean_pron": "칭 게이 워 처잔.",
+    "korean": "역을 주세요."
+  },
+  {
+    "id": 36,
+    "hanzi": "请给我机场。",
+    "pinyin": "qǐng gěi wǒ jīchǎng.",
+    "korean_pron": "칭 게이 워 지창.",
+    "korean": "공항을 주세요."
+  },
+  {
+    "id": 37,
+    "hanzi": "请给我商店。",
+    "pinyin": "qǐng gěi wǒ shāngdiàn.",
+    "korean_pron": "칭 게이 워 상뎬.",
+    "korean": "가게를 주세요."
+  },
+  {
+    "id": 38,
+    "hanzi": "请给我医院。",
+    "pinyin": "qǐng gěi wǒ yīyuàn.",
+    "korean_pron": "칭 게이 워 이위엔.",
+    "korean": "병원을 주세요."
+  },
+  {
+    "id": 39,
+    "hanzi": "请给我厕所。",
+    "pinyin": "qǐng gěi wǒ cèsuǒ.",
+    "korean_pron": "칭 게이 워 처쒀.",
+    "korean": "화장실을 주세요."
+  },
+  {
+    "id": 40,
+    "hanzi": "请给我朋友。",
+    "pinyin": "qǐng gěi wǒ péngyou.",
+    "korean_pron": "칭 게이 워 펑요우.",
+    "korean": "친구를 주세요."
+  },
+  {
+    "id": 41,
+    "hanzi": "请给我老师。",
+    "pinyin": "qǐng gěi wǒ lǎoshī.",
+    "korean_pron": "칭 게이 워 라오스.",
+    "korean": "선생님을 주세요."
+  },
+  {
+    "id": 42,
+    "hanzi": "请给我手机。",
+    "pinyin": "qǐng gěi wǒ shǒujī.",
+    "korean_pron": "칭 게이 워 서우지.",
+    "korean": "휴대폰을 주세요."
+  },
+  {
+    "id": 43,
+    "hanzi": "请给我地图。",
+    "pinyin": "qǐng gěi wǒ dìtú.",
+    "korean_pron": "칭 게이 워 디투.",
+    "korean": "지도를 주세요."
+  },
+  {
+    "id": 44,
+    "hanzi": "请给我菜单。",
+    "pinyin": "qǐng gěi wǒ càidān.",
+    "korean_pron": "칭 게이 워 차이단.",
+    "korean": "메뉴를 주세요."
+  },
+  {
+    "id": 45,
+    "hanzi": "请给我票。",
+    "pinyin": "qǐng gěi wǒ piào.",
+    "korean_pron": "칭 게이 워 퍄오.",
+    "korean": "표를 주세요."
+  },
+  {
+    "id": 46,
+    "hanzi": "请给我房间。",
+    "pinyin": "qǐng gěi wǒ fángjiān.",
+    "korean_pron": "칭 게이 워 팡지앤.",
+    "korean": "방을 주세요."
+  },
+  {
+    "id": 47,
+    "hanzi": "请给我药。",
+    "pinyin": "qǐng gěi wǒ yào.",
+    "korean_pron": "칭 게이 워 야오.",
+    "korean": "약을 주세요."
+  },
+  {
+    "id": 48,
+    "hanzi": "请给我时间。",
+    "pinyin": "qǐng gěi wǒ shíjiān.",
+    "korean_pron": "칭 게이 워 스지앤.",
+    "korean": "시간을 주세요."
+  },
+  {
+    "id": 49,
+    "hanzi": "请给我中文。",
+    "pinyin": "qǐng gěi wǒ Zhōngwén.",
+    "korean_pron": "칭 게이 워 중원.",
+    "korean": "중국어를 주세요."
+  },
+  {
+    "id": 50,
+    "hanzi": "请给我韩语。",
+    "pinyin": "qǐng gěi wǒ Hányǔ.",
+    "korean_pron": "칭 게이 워 한위.",
+    "korean": "한국어를 주세요."
+  },
+  {
+    "id": 51,
+    "hanzi": "这里有咖啡吗？",
+    "pinyin": "zhèlǐ yǒu kāfēi ma?",
+    "korean_pron": "저리 요우 카페이 마?",
+    "korean": "여기에 커피가 있나요?"
+  },
+  {
+    "id": 52,
+    "hanzi": "这里有茶吗？",
+    "pinyin": "zhèlǐ yǒu chá ma?",
+    "korean_pron": "저리 요우 차 마?",
+    "korean": "여기에 차가 있나요?"
+  },
+  {
+    "id": 53,
+    "hanzi": "这里有水吗？",
+    "pinyin": "zhèlǐ yǒu shuǐ ma?",
+    "korean_pron": "저리 요우 쉐이 마?",
+    "korean": "여기에 물이 있나요?"
+  },
+  {
+    "id": 54,
+    "hanzi": "这里有米饭吗？",
+    "pinyin": "zhèlǐ yǒu mǐfàn ma?",
+    "korean_pron": "저리 요우 미판 마?",
+    "korean": "여기에 밥이 있나요?"
+  },
+  {
+    "id": 55,
+    "hanzi": "这里有面条吗？",
+    "pinyin": "zhèlǐ yǒu miàntiáo ma?",
+    "korean_pron": "저리 요우 몐탸오 마?",
+    "korean": "여기에 면이 있나요?"
+  },
+  {
+    "id": 56,
+    "hanzi": "这里有地铁吗？",
+    "pinyin": "zhèlǐ yǒu dìtiě ma?",
+    "korean_pron": "저리 요우 디톄 마?",
+    "korean": "여기에 지하철이 있나요?"
+  },
+  {
+    "id": 57,
+    "hanzi": "这里有出租车吗？",
+    "pinyin": "zhèlǐ yǒu chūzūchē ma?",
+    "korean_pron": "저리 요우 추주처 마?",
+    "korean": "여기에 택시가 있나요?"
+  },
+  {
+    "id": 58,
+    "hanzi": "这里有公交车吗？",
+    "pinyin": "zhèlǐ yǒu gōngjiāochē ma?",
+    "korean_pron": "저리 요우 공자오처 마?",
+    "korean": "여기에 버스가 있나요?"
+  },
+  {
+    "id": 59,
+    "hanzi": "这里有酒店吗？",
+    "pinyin": "zhèlǐ yǒu jiǔdiàn ma?",
+    "korean_pron": "저리 요우 지우뎬 마?",
+    "korean": "여기에 호텔이 있나요?"
+  },
+  {
+    "id": 60,
+    "hanzi": "这里有车站吗？",
+    "pinyin": "zhèlǐ yǒu chēzhàn ma?",
+    "korean_pron": "저리 요우 처잔 마?",
+    "korean": "여기에 역이 있나요?"
+  },
+  {
+    "id": 61,
+    "hanzi": "这里有机场吗？",
+    "pinyin": "zhèlǐ yǒu jīchǎng ma?",
+    "korean_pron": "저리 요우 지창 마?",
+    "korean": "여기에 공항이 있나요?"
+  },
+  {
+    "id": 62,
+    "hanzi": "这里有商店吗？",
+    "pinyin": "zhèlǐ yǒu shāngdiàn ma?",
+    "korean_pron": "저리 요우 상뎬 마?",
+    "korean": "여기에 가게가 있나요?"
+  },
+  {
+    "id": 63,
+    "hanzi": "这里有医院吗？",
+    "pinyin": "zhèlǐ yǒu yīyuàn ma?",
+    "korean_pron": "저리 요우 이위엔 마?",
+    "korean": "여기에 병원이 있나요?"
+  },
+  {
+    "id": 64,
+    "hanzi": "这里有厕所吗？",
+    "pinyin": "zhèlǐ yǒu cèsuǒ ma?",
+    "korean_pron": "저리 요우 처쒀 마?",
+    "korean": "여기에 화장실이 있나요?"
+  },
+  {
+    "id": 65,
+    "hanzi": "这里有朋友吗？",
+    "pinyin": "zhèlǐ yǒu péngyou ma?",
+    "korean_pron": "저리 요우 펑요우 마?",
+    "korean": "여기에 친구가 있나요?"
+  },
+  {
+    "id": 66,
+    "hanzi": "这里有老师吗？",
+    "pinyin": "zhèlǐ yǒu lǎoshī ma?",
+    "korean_pron": "저리 요우 라오스 마?",
+    "korean": "여기에 선생님이 있나요?"
+  },
+  {
+    "id": 67,
+    "hanzi": "这里有手机吗？",
+    "pinyin": "zhèlǐ yǒu shǒujī ma?",
+    "korean_pron": "저리 요우 서우지 마?",
+    "korean": "여기에 휴대폰이 있나요?"
+  },
+  {
+    "id": 68,
+    "hanzi": "这里有地图吗？",
+    "pinyin": "zhèlǐ yǒu dìtú ma?",
+    "korean_pron": "저리 요우 디투 마?",
+    "korean": "여기에 지도가 있나요?"
+  },
+  {
+    "id": 69,
+    "hanzi": "这里有菜单吗？",
+    "pinyin": "zhèlǐ yǒu càidān ma?",
+    "korean_pron": "저리 요우 차이단 마?",
+    "korean": "여기에 메뉴가 있나요?"
+  },
+  {
+    "id": 70,
+    "hanzi": "这里有票吗？",
+    "pinyin": "zhèlǐ yǒu piào ma?",
+    "korean_pron": "저리 요우 퍄오 마?",
+    "korean": "여기에 표가 있나요?"
+  },
+  {
+    "id": 71,
+    "hanzi": "这里有房间吗？",
+    "pinyin": "zhèlǐ yǒu fángjiān ma?",
+    "korean_pron": "저리 요우 팡지앤 마?",
+    "korean": "여기에 방이 있나요?"
+  },
+  {
+    "id": 72,
+    "hanzi": "这里有药吗？",
+    "pinyin": "zhèlǐ yǒu yào ma?",
+    "korean_pron": "저리 요우 야오 마?",
+    "korean": "여기에 약이 있나요?"
+  },
+  {
+    "id": 73,
+    "hanzi": "这里有时间吗？",
+    "pinyin": "zhèlǐ yǒu shíjiān ma?",
+    "korean_pron": "저리 요우 스지앤 마?",
+    "korean": "여기에 시간이 있나요?"
+  },
+  {
+    "id": 74,
+    "hanzi": "这里有中文吗？",
+    "pinyin": "zhèlǐ yǒu Zhōngwén ma?",
+    "korean_pron": "저리 요우 중원 마?",
+    "korean": "여기에 중국어가 있나요?"
+  },
+  {
+    "id": 75,
+    "hanzi": "这里有韩语吗？",
+    "pinyin": "zhèlǐ yǒu Hányǔ ma?",
+    "korean_pron": "저리 요우 한위 마?",
+    "korean": "여기에 한국어가 있나요?"
+  },
+  {
+    "id": 76,
+    "hanzi": "我需要咖啡。",
+    "pinyin": "wǒ xūyào kāfēi.",
+    "korean_pron": "워 쉬야오 카페이.",
+    "korean": "저는 커피가 필요해요."
+  },
+  {
+    "id": 77,
+    "hanzi": "我需要茶。",
+    "pinyin": "wǒ xūyào chá.",
+    "korean_pron": "워 쉬야오 차.",
+    "korean": "저는 차가 필요해요."
+  },
+  {
+    "id": 78,
+    "hanzi": "我需要水。",
+    "pinyin": "wǒ xūyào shuǐ.",
+    "korean_pron": "워 쉬야오 쉐이.",
+    "korean": "저는 물이 필요해요."
+  },
+  {
+    "id": 79,
+    "hanzi": "我需要米饭。",
+    "pinyin": "wǒ xūyào mǐfàn.",
+    "korean_pron": "워 쉬야오 미판.",
+    "korean": "저는 밥이 필요해요."
+  },
+  {
+    "id": 80,
+    "hanzi": "我需要面条。",
+    "pinyin": "wǒ xūyào miàntiáo.",
+    "korean_pron": "워 쉬야오 몐탸오.",
+    "korean": "저는 면이 필요해요."
+  },
+  {
+    "id": 81,
+    "hanzi": "我需要地铁。",
+    "pinyin": "wǒ xūyào dìtiě.",
+    "korean_pron": "워 쉬야오 디톄.",
+    "korean": "저는 지하철이 필요해요."
+  },
+  {
+    "id": 82,
+    "hanzi": "我需要出租车。",
+    "pinyin": "wǒ xūyào chūzūchē.",
+    "korean_pron": "워 쉬야오 추주처.",
+    "korean": "저는 택시가 필요해요."
+  },
+  {
+    "id": 83,
+    "hanzi": "我需要公交车。",
+    "pinyin": "wǒ xūyào gōngjiāochē.",
+    "korean_pron": "워 쉬야오 공자오처.",
+    "korean": "저는 버스가 필요해요."
+  },
+  {
+    "id": 84,
+    "hanzi": "我需要酒店。",
+    "pinyin": "wǒ xūyào jiǔdiàn.",
+    "korean_pron": "워 쉬야오 지우뎬.",
+    "korean": "저는 호텔이 필요해요."
+  },
+  {
+    "id": 85,
+    "hanzi": "我需要车站。",
+    "pinyin": "wǒ xūyào chēzhàn.",
+    "korean_pron": "워 쉬야오 처잔.",
+    "korean": "저는 역이 필요해요."
+  },
+  {
+    "id": 86,
+    "hanzi": "我需要机场。",
+    "pinyin": "wǒ xūyào jīchǎng.",
+    "korean_pron": "워 쉬야오 지창.",
+    "korean": "저는 공항이 필요해요."
+  },
+  {
+    "id": 87,
+    "hanzi": "我需要商店。",
+    "pinyin": "wǒ xūyào shāngdiàn.",
+    "korean_pron": "워 쉬야오 상뎬.",
+    "korean": "저는 가게가 필요해요."
+  },
+  {
+    "id": 88,
+    "hanzi": "我需要医院。",
+    "pinyin": "wǒ xūyào yīyuàn.",
+    "korean_pron": "워 쉬야오 이위엔.",
+    "korean": "저는 병원이 필요해요."
+  },
+  {
+    "id": 89,
+    "hanzi": "我需要厕所。",
+    "pinyin": "wǒ xūyào cèsuǒ.",
+    "korean_pron": "워 쉬야오 처쒀.",
+    "korean": "저는 화장실이 필요해요."
+  },
+  {
+    "id": 90,
+    "hanzi": "我需要朋友。",
+    "pinyin": "wǒ xūyào péngyou.",
+    "korean_pron": "워 쉬야오 펑요우.",
+    "korean": "저는 친구가 필요해요."
+  },
+  {
+    "id": 91,
+    "hanzi": "我需要老师。",
+    "pinyin": "wǒ xūyào lǎoshī.",
+    "korean_pron": "워 쉬야오 라오스.",
+    "korean": "저는 선생님이 필요해요."
+  },
+  {
+    "id": 92,
+    "hanzi": "我需要手机。",
+    "pinyin": "wǒ xūyào shǒujī.",
+    "korean_pron": "워 쉬야오 서우지.",
+    "korean": "저는 휴대폰이 필요해요."
+  },
+  {
+    "id": 93,
+    "hanzi": "我需要地图。",
+    "pinyin": "wǒ xūyào dìtú.",
+    "korean_pron": "워 쉬야오 디투.",
+    "korean": "저는 지도가 필요해요."
+  },
+  {
+    "id": 94,
+    "hanzi": "我需要菜单。",
+    "pinyin": "wǒ xūyào càidān.",
+    "korean_pron": "워 쉬야오 차이단.",
+    "korean": "저는 메뉴가 필요해요."
+  },
+  {
+    "id": 95,
+    "hanzi": "我需要票。",
+    "pinyin": "wǒ xūyào piào.",
+    "korean_pron": "워 쉬야오 퍄오.",
+    "korean": "저는 표가 필요해요."
+  },
+  {
+    "id": 96,
+    "hanzi": "我需要房间。",
+    "pinyin": "wǒ xūyào fángjiān.",
+    "korean_pron": "워 쉬야오 팡지앤.",
+    "korean": "저는 방이 필요해요."
+  },
+  {
+    "id": 97,
+    "hanzi": "我需要药。",
+    "pinyin": "wǒ xūyào yào.",
+    "korean_pron": "워 쉬야오 야오.",
+    "korean": "저는 약이 필요해요."
+  },
+  {
+    "id": 98,
+    "hanzi": "我需要时间。",
+    "pinyin": "wǒ xūyào shíjiān.",
+    "korean_pron": "워 쉬야오 스지앤.",
+    "korean": "저는 시간이 필요해요."
+  },
+  {
+    "id": 99,
+    "hanzi": "我需要中文。",
+    "pinyin": "wǒ xūyào Zhōngwén.",
+    "korean_pron": "워 쉬야오 중원.",
+    "korean": "저는 중국어가 필요해요."
+  },
+  {
+    "id": 100,
+    "hanzi": "我需要韩语。",
+    "pinyin": "wǒ xūyào Hányǔ.",
+    "korean_pron": "워 쉬야오 한위.",
+    "korean": "저는 한국어가 필요해요."
+  },
+  {
+    "id": 101,
+    "hanzi": "这个咖啡多少钱？",
+    "pinyin": "zhège kāfēi duōshǎo qián?",
+    "korean_pron": "저거 카페이 뚜어사오 치앤?",
+    "korean": "이 커피는 얼마인가요?"
+  },
+  {
+    "id": 102,
+    "hanzi": "这个茶多少钱？",
+    "pinyin": "zhège chá duōshǎo qián?",
+    "korean_pron": "저거 차 뚜어사오 치앤?",
+    "korean": "이 차는 얼마인가요?"
+  },
+  {
+    "id": 103,
+    "hanzi": "这个水多少钱？",
+    "pinyin": "zhège shuǐ duōshǎo qián?",
+    "korean_pron": "저거 쉐이 뚜어사오 치앤?",
+    "korean": "이 물은 얼마인가요?"
+  },
+  {
+    "id": 104,
+    "hanzi": "这个米饭多少钱？",
+    "pinyin": "zhège mǐfàn duōshǎo qián?",
+    "korean_pron": "저거 미판 뚜어사오 치앤?",
+    "korean": "이 밥은 얼마인가요?"
+  },
+  {
+    "id": 105,
+    "hanzi": "这个面条多少钱？",
+    "pinyin": "zhège miàntiáo duōshǎo qián?",
+    "korean_pron": "저거 몐탸오 뚜어사오 치앤?",
+    "korean": "이 면은 얼마인가요?"
+  },
+  {
+    "id": 106,
+    "hanzi": "这个地铁多少钱？",
+    "pinyin": "zhège dìtiě duōshǎo qián?",
+    "korean_pron": "저거 디톄 뚜어사오 치앤?",
+    "korean": "이 지하철은 얼마인가요?"
+  },
+  {
+    "id": 107,
+    "hanzi": "这个出租车多少钱？",
+    "pinyin": "zhège chūzūchē duōshǎo qián?",
+    "korean_pron": "저거 추주처 뚜어사오 치앤?",
+    "korean": "이 택시는 얼마인가요?"
+  },
+  {
+    "id": 108,
+    "hanzi": "这个公交车多少钱？",
+    "pinyin": "zhège gōngjiāochē duōshǎo qián?",
+    "korean_pron": "저거 공자오처 뚜어사오 치앤?",
+    "korean": "이 버스는 얼마인가요?"
+  },
+  {
+    "id": 109,
+    "hanzi": "这个酒店多少钱？",
+    "pinyin": "zhège jiǔdiàn duōshǎo qián?",
+    "korean_pron": "저거 지우뎬 뚜어사오 치앤?",
+    "korean": "이 호텔은 얼마인가요?"
+  },
+  {
+    "id": 110,
+    "hanzi": "这个车站多少钱？",
+    "pinyin": "zhège chēzhàn duōshǎo qián?",
+    "korean_pron": "저거 처잔 뚜어사오 치앤?",
+    "korean": "이 역은 얼마인가요?"
+  },
+  {
+    "id": 111,
+    "hanzi": "这个机场多少钱？",
+    "pinyin": "zhège jīchǎng duōshǎo qián?",
+    "korean_pron": "저거 지창 뚜어사오 치앤?",
+    "korean": "이 공항은 얼마인가요?"
+  },
+  {
+    "id": 112,
+    "hanzi": "这个商店多少钱？",
+    "pinyin": "zhège shāngdiàn duōshǎo qián?",
+    "korean_pron": "저거 상뎬 뚜어사오 치앤?",
+    "korean": "이 가게는 얼마인가요?"
+  },
+  {
+    "id": 113,
+    "hanzi": "这个医院多少钱？",
+    "pinyin": "zhège yīyuàn duōshǎo qián?",
+    "korean_pron": "저거 이위엔 뚜어사오 치앤?",
+    "korean": "이 병원은 얼마인가요?"
+  },
+  {
+    "id": 114,
+    "hanzi": "这个厕所多少钱？",
+    "pinyin": "zhège cèsuǒ duōshǎo qián?",
+    "korean_pron": "저거 처쒀 뚜어사오 치앤?",
+    "korean": "이 화장실은 얼마인가요?"
+  },
+  {
+    "id": 115,
+    "hanzi": "这个朋友多少钱？",
+    "pinyin": "zhège péngyou duōshǎo qián?",
+    "korean_pron": "저거 펑요우 뚜어사오 치앤?",
+    "korean": "이 친구는 얼마인가요?"
+  },
+  {
+    "id": 116,
+    "hanzi": "这个老师多少钱？",
+    "pinyin": "zhège lǎoshī duōshǎo qián?",
+    "korean_pron": "저거 라오스 뚜어사오 치앤?",
+    "korean": "이 선생님은 얼마인가요?"
+  },
+  {
+    "id": 117,
+    "hanzi": "这个手机多少钱？",
+    "pinyin": "zhège shǒujī duōshǎo qián?",
+    "korean_pron": "저거 서우지 뚜어사오 치앤?",
+    "korean": "이 휴대폰은 얼마인가요?"
+  },
+  {
+    "id": 118,
+    "hanzi": "这个地图多少钱？",
+    "pinyin": "zhège dìtú duōshǎo qián?",
+    "korean_pron": "저거 디투 뚜어사오 치앤?",
+    "korean": "이 지도는 얼마인가요?"
+  },
+  {
+    "id": 119,
+    "hanzi": "这个菜单多少钱？",
+    "pinyin": "zhège càidān duōshǎo qián?",
+    "korean_pron": "저거 차이단 뚜어사오 치앤?",
+    "korean": "이 메뉴는 얼마인가요?"
+  },
+  {
+    "id": 120,
+    "hanzi": "这个票多少钱？",
+    "pinyin": "zhège piào duōshǎo qián?",
+    "korean_pron": "저거 퍄오 뚜어사오 치앤?",
+    "korean": "이 표는 얼마인가요?"
+  },
+  {
+    "id": 121,
+    "hanzi": "这个房间多少钱？",
+    "pinyin": "zhège fángjiān duōshǎo qián?",
+    "korean_pron": "저거 팡지앤 뚜어사오 치앤?",
+    "korean": "이 방은 얼마인가요?"
+  },
+  {
+    "id": 122,
+    "hanzi": "这个药多少钱？",
+    "pinyin": "zhège yào duōshǎo qián?",
+    "korean_pron": "저거 야오 뚜어사오 치앤?",
+    "korean": "이 약은 얼마인가요?"
+  },
+  {
+    "id": 123,
+    "hanzi": "这个时间多少钱？",
+    "pinyin": "zhège shíjiān duōshǎo qián?",
+    "korean_pron": "저거 스지앤 뚜어사오 치앤?",
+    "korean": "이 시간은 얼마인가요?"
+  },
+  {
+    "id": 124,
+    "hanzi": "这个中文多少钱？",
+    "pinyin": "zhège Zhōngwén duōshǎo qián?",
+    "korean_pron": "저거 중원 뚜어사오 치앤?",
+    "korean": "이 중국어는 얼마인가요?"
+  },
+  {
+    "id": 125,
+    "hanzi": "这个韩语多少钱？",
+    "pinyin": "zhège Hányǔ duōshǎo qián?",
+    "korean_pron": "저거 한위 뚜어사오 치앤?",
+    "korean": "이 한국어는 얼마인가요?"
+  },
+  {
+    "id": 126,
+    "hanzi": "我可以看看咖啡吗？",
+    "pinyin": "wǒ kěyǐ kànkan kāfēi ma?",
+    "korean_pron": "워 커이 칸칸 카페이 마?",
+    "korean": "커피를 볼 수 있을까요?"
+  },
+  {
+    "id": 127,
+    "hanzi": "我可以看看茶吗？",
+    "pinyin": "wǒ kěyǐ kànkan chá ma?",
+    "korean_pron": "워 커이 칸칸 차 마?",
+    "korean": "차를 볼 수 있을까요?"
+  },
+  {
+    "id": 128,
+    "hanzi": "我可以看看水吗？",
+    "pinyin": "wǒ kěyǐ kànkan shuǐ ma?",
+    "korean_pron": "워 커이 칸칸 쉐이 마?",
+    "korean": "물을 볼 수 있을까요?"
+  },
+  {
+    "id": 129,
+    "hanzi": "我可以看看米饭吗？",
+    "pinyin": "wǒ kěyǐ kànkan mǐfàn ma?",
+    "korean_pron": "워 커이 칸칸 미판 마?",
+    "korean": "밥을 볼 수 있을까요?"
+  },
+  {
+    "id": 130,
+    "hanzi": "我可以看看面条吗？",
+    "pinyin": "wǒ kěyǐ kànkan miàntiáo ma?",
+    "korean_pron": "워 커이 칸칸 몐탸오 마?",
+    "korean": "면을 볼 수 있을까요?"
+  },
+  {
+    "id": 131,
+    "hanzi": "我可以看看地铁吗？",
+    "pinyin": "wǒ kěyǐ kànkan dìtiě ma?",
+    "korean_pron": "워 커이 칸칸 디톄 마?",
+    "korean": "지하철을 볼 수 있을까요?"
+  },
+  {
+    "id": 132,
+    "hanzi": "我可以看看出租车吗？",
+    "pinyin": "wǒ kěyǐ kànkan chūzūchē ma?",
+    "korean_pron": "워 커이 칸칸 추주처 마?",
+    "korean": "택시를 볼 수 있을까요?"
+  },
+  {
+    "id": 133,
+    "hanzi": "我可以看看公交车吗？",
+    "pinyin": "wǒ kěyǐ kànkan gōngjiāochē ma?",
+    "korean_pron": "워 커이 칸칸 공자오처 마?",
+    "korean": "버스를 볼 수 있을까요?"
+  },
+  {
+    "id": 134,
+    "hanzi": "我可以看看酒店吗？",
+    "pinyin": "wǒ kěyǐ kànkan jiǔdiàn ma?",
+    "korean_pron": "워 커이 칸칸 지우뎬 마?",
+    "korean": "호텔을 볼 수 있을까요?"
+  },
+  {
+    "id": 135,
+    "hanzi": "我可以看看车站吗？",
+    "pinyin": "wǒ kěyǐ kànkan chēzhàn ma?",
+    "korean_pron": "워 커이 칸칸 처잔 마?",
+    "korean": "역을 볼 수 있을까요?"
+  },
+  {
+    "id": 136,
+    "hanzi": "我可以看看机场吗？",
+    "pinyin": "wǒ kěyǐ kànkan jīchǎng ma?",
+    "korean_pron": "워 커이 칸칸 지창 마?",
+    "korean": "공항을 볼 수 있을까요?"
+  },
+  {
+    "id": 137,
+    "hanzi": "我可以看看商店吗？",
+    "pinyin": "wǒ kěyǐ kànkan shāngdiàn ma?",
+    "korean_pron": "워 커이 칸칸 상뎬 마?",
+    "korean": "가게를 볼 수 있을까요?"
+  },
+  {
+    "id": 138,
+    "hanzi": "我可以看看医院吗？",
+    "pinyin": "wǒ kěyǐ kànkan yīyuàn ma?",
+    "korean_pron": "워 커이 칸칸 이위엔 마?",
+    "korean": "병원을 볼 수 있을까요?"
+  },
+  {
+    "id": 139,
+    "hanzi": "我可以看看厕所吗？",
+    "pinyin": "wǒ kěyǐ kànkan cèsuǒ ma?",
+    "korean_pron": "워 커이 칸칸 처쒀 마?",
+    "korean": "화장실을 볼 수 있을까요?"
+  },
+  {
+    "id": 140,
+    "hanzi": "我可以看看朋友吗？",
+    "pinyin": "wǒ kěyǐ kànkan péngyou ma?",
+    "korean_pron": "워 커이 칸칸 펑요우 마?",
+    "korean": "친구를 볼 수 있을까요?"
+  },
+  {
+    "id": 141,
+    "hanzi": "我可以看看老师吗？",
+    "pinyin": "wǒ kěyǐ kànkan lǎoshī ma?",
+    "korean_pron": "워 커이 칸칸 라오스 마?",
+    "korean": "선생님을 볼 수 있을까요?"
+  },
+  {
+    "id": 142,
+    "hanzi": "我可以看看手机吗？",
+    "pinyin": "wǒ kěyǐ kànkan shǒujī ma?",
+    "korean_pron": "워 커이 칸칸 서우지 마?",
+    "korean": "휴대폰을 볼 수 있을까요?"
+  },
+  {
+    "id": 143,
+    "hanzi": "我可以看看地图吗？",
+    "pinyin": "wǒ kěyǐ kànkan dìtú ma?",
+    "korean_pron": "워 커이 칸칸 디투 마?",
+    "korean": "지도를 볼 수 있을까요?"
+  },
+  {
+    "id": 144,
+    "hanzi": "我可以看看菜单吗？",
+    "pinyin": "wǒ kěyǐ kànkan càidān ma?",
+    "korean_pron": "워 커이 칸칸 차이단 마?",
+    "korean": "메뉴를 볼 수 있을까요?"
+  },
+  {
+    "id": 145,
+    "hanzi": "我可以看看票吗？",
+    "pinyin": "wǒ kěyǐ kànkan piào ma?",
+    "korean_pron": "워 커이 칸칸 퍄오 마?",
+    "korean": "표를 볼 수 있을까요?"
+  },
+  {
+    "id": 146,
+    "hanzi": "我可以看看房间吗？",
+    "pinyin": "wǒ kěyǐ kànkan fángjiān ma?",
+    "korean_pron": "워 커이 칸칸 팡지앤 마?",
+    "korean": "방을 볼 수 있을까요?"
+  },
+  {
+    "id": 147,
+    "hanzi": "我可以看看药吗？",
+    "pinyin": "wǒ kěyǐ kànkan yào ma?",
+    "korean_pron": "워 커이 칸칸 야오 마?",
+    "korean": "약을 볼 수 있을까요?"
+  },
+  {
+    "id": 148,
+    "hanzi": "我可以看看时间吗？",
+    "pinyin": "wǒ kěyǐ kànkan shíjiān ma?",
+    "korean_pron": "워 커이 칸칸 스지앤 마?",
+    "korean": "시간을 볼 수 있을까요?"
+  },
+  {
+    "id": 149,
+    "hanzi": "我可以看看中文吗？",
+    "pinyin": "wǒ kěyǐ kànkan Zhōngwén ma?",
+    "korean_pron": "워 커이 칸칸 중원 마?",
+    "korean": "중국어를 볼 수 있을까요?"
+  },
+  {
+    "id": 150,
+    "hanzi": "我可以看看韩语吗？",
+    "pinyin": "wǒ kěyǐ kànkan Hányǔ ma?",
+    "korean_pron": "워 커이 칸칸 한위 마?",
+    "korean": "한국어를 볼 수 있을까요?"
+  },
+  {
+    "id": 151,
+    "hanzi": "请帮我找咖啡。",
+    "pinyin": "qǐng bāng wǒ zhǎo kāfēi.",
+    "korean_pron": "칭 방 워 자오 카페이.",
+    "korean": "커피를 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 152,
+    "hanzi": "请帮我找茶。",
+    "pinyin": "qǐng bāng wǒ zhǎo chá.",
+    "korean_pron": "칭 방 워 자오 차.",
+    "korean": "차를 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 153,
+    "hanzi": "请帮我找水。",
+    "pinyin": "qǐng bāng wǒ zhǎo shuǐ.",
+    "korean_pron": "칭 방 워 자오 쉐이.",
+    "korean": "물을 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 154,
+    "hanzi": "请帮我找米饭。",
+    "pinyin": "qǐng bāng wǒ zhǎo mǐfàn.",
+    "korean_pron": "칭 방 워 자오 미판.",
+    "korean": "밥을 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 155,
+    "hanzi": "请帮我找面条。",
+    "pinyin": "qǐng bāng wǒ zhǎo miàntiáo.",
+    "korean_pron": "칭 방 워 자오 몐탸오.",
+    "korean": "면을 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 156,
+    "hanzi": "请帮我找地铁。",
+    "pinyin": "qǐng bāng wǒ zhǎo dìtiě.",
+    "korean_pron": "칭 방 워 자오 디톄.",
+    "korean": "지하철을 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 157,
+    "hanzi": "请帮我找出租车。",
+    "pinyin": "qǐng bāng wǒ zhǎo chūzūchē.",
+    "korean_pron": "칭 방 워 자오 추주처.",
+    "korean": "택시를 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 158,
+    "hanzi": "请帮我找公交车。",
+    "pinyin": "qǐng bāng wǒ zhǎo gōngjiāochē.",
+    "korean_pron": "칭 방 워 자오 공자오처.",
+    "korean": "버스를 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 159,
+    "hanzi": "请帮我找酒店。",
+    "pinyin": "qǐng bāng wǒ zhǎo jiǔdiàn.",
+    "korean_pron": "칭 방 워 자오 지우뎬.",
+    "korean": "호텔을 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 160,
+    "hanzi": "请帮我找车站。",
+    "pinyin": "qǐng bāng wǒ zhǎo chēzhàn.",
+    "korean_pron": "칭 방 워 자오 처잔.",
+    "korean": "역을 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 161,
+    "hanzi": "请帮我找机场。",
+    "pinyin": "qǐng bāng wǒ zhǎo jīchǎng.",
+    "korean_pron": "칭 방 워 자오 지창.",
+    "korean": "공항을 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 162,
+    "hanzi": "请帮我找商店。",
+    "pinyin": "qǐng bāng wǒ zhǎo shāngdiàn.",
+    "korean_pron": "칭 방 워 자오 상뎬.",
+    "korean": "가게를 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 163,
+    "hanzi": "请帮我找医院。",
+    "pinyin": "qǐng bāng wǒ zhǎo yīyuàn.",
+    "korean_pron": "칭 방 워 자오 이위엔.",
+    "korean": "병원을 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 164,
+    "hanzi": "请帮我找厕所。",
+    "pinyin": "qǐng bāng wǒ zhǎo cèsuǒ.",
+    "korean_pron": "칭 방 워 자오 처쒀.",
+    "korean": "화장실을 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 165,
+    "hanzi": "请帮我找朋友。",
+    "pinyin": "qǐng bāng wǒ zhǎo péngyou.",
+    "korean_pron": "칭 방 워 자오 펑요우.",
+    "korean": "친구를 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 166,
+    "hanzi": "请帮我找老师。",
+    "pinyin": "qǐng bāng wǒ zhǎo lǎoshī.",
+    "korean_pron": "칭 방 워 자오 라오스.",
+    "korean": "선생님을 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 167,
+    "hanzi": "请帮我找手机。",
+    "pinyin": "qǐng bāng wǒ zhǎo shǒujī.",
+    "korean_pron": "칭 방 워 자오 서우지.",
+    "korean": "휴대폰을 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 168,
+    "hanzi": "请帮我找地图。",
+    "pinyin": "qǐng bāng wǒ zhǎo dìtú.",
+    "korean_pron": "칭 방 워 자오 디투.",
+    "korean": "지도를 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 169,
+    "hanzi": "请帮我找菜单。",
+    "pinyin": "qǐng bāng wǒ zhǎo càidān.",
+    "korean_pron": "칭 방 워 자오 차이단.",
+    "korean": "메뉴를 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 170,
+    "hanzi": "请帮我找票。",
+    "pinyin": "qǐng bāng wǒ zhǎo piào.",
+    "korean_pron": "칭 방 워 자오 퍄오.",
+    "korean": "표를 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 171,
+    "hanzi": "请帮我找房间。",
+    "pinyin": "qǐng bāng wǒ zhǎo fángjiān.",
+    "korean_pron": "칭 방 워 자오 팡지앤.",
+    "korean": "방을 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 172,
+    "hanzi": "请帮我找药。",
+    "pinyin": "qǐng bāng wǒ zhǎo yào.",
+    "korean_pron": "칭 방 워 자오 야오.",
+    "korean": "약을 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 173,
+    "hanzi": "请帮我找时间。",
+    "pinyin": "qǐng bāng wǒ zhǎo shíjiān.",
+    "korean_pron": "칭 방 워 자오 스지앤.",
+    "korean": "시간을 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 174,
+    "hanzi": "请帮我找中文。",
+    "pinyin": "qǐng bāng wǒ zhǎo Zhōngwén.",
+    "korean_pron": "칭 방 워 자오 중원.",
+    "korean": "중국어를 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 175,
+    "hanzi": "请帮我找韩语。",
+    "pinyin": "qǐng bāng wǒ zhǎo Hányǔ.",
+    "korean_pron": "칭 방 워 자오 한위.",
+    "korean": "한국어를 찾는 것 좀 도와주세요."
+  },
+  {
+    "id": 176,
+    "hanzi": "我在找咖啡。",
+    "pinyin": "wǒ zài zhǎo kāfēi.",
+    "korean_pron": "워 짜이 자오 카페이.",
+    "korean": "저는 커피를 찾고 있어요."
+  },
+  {
+    "id": 177,
+    "hanzi": "我在找茶。",
+    "pinyin": "wǒ zài zhǎo chá.",
+    "korean_pron": "워 짜이 자오 차.",
+    "korean": "저는 차를 찾고 있어요."
+  },
+  {
+    "id": 178,
+    "hanzi": "我在找水。",
+    "pinyin": "wǒ zài zhǎo shuǐ.",
+    "korean_pron": "워 짜이 자오 쉐이.",
+    "korean": "저는 물을 찾고 있어요."
+  },
+  {
+    "id": 179,
+    "hanzi": "我在找米饭。",
+    "pinyin": "wǒ zài zhǎo mǐfàn.",
+    "korean_pron": "워 짜이 자오 미판.",
+    "korean": "저는 밥을 찾고 있어요."
+  },
+  {
+    "id": 180,
+    "hanzi": "我在找面条。",
+    "pinyin": "wǒ zài zhǎo miàntiáo.",
+    "korean_pron": "워 짜이 자오 몐탸오.",
+    "korean": "저는 면을 찾고 있어요."
+  },
+  {
+    "id": 181,
+    "hanzi": "我在找地铁。",
+    "pinyin": "wǒ zài zhǎo dìtiě.",
+    "korean_pron": "워 짜이 자오 디톄.",
+    "korean": "저는 지하철을 찾고 있어요."
+  },
+  {
+    "id": 182,
+    "hanzi": "我在找出租车。",
+    "pinyin": "wǒ zài zhǎo chūzūchē.",
+    "korean_pron": "워 짜이 자오 추주처.",
+    "korean": "저는 택시를 찾고 있어요."
+  },
+  {
+    "id": 183,
+    "hanzi": "我在找公交车。",
+    "pinyin": "wǒ zài zhǎo gōngjiāochē.",
+    "korean_pron": "워 짜이 자오 공자오처.",
+    "korean": "저는 버스를 찾고 있어요."
+  },
+  {
+    "id": 184,
+    "hanzi": "我在找酒店。",
+    "pinyin": "wǒ zài zhǎo jiǔdiàn.",
+    "korean_pron": "워 짜이 자오 지우뎬.",
+    "korean": "저는 호텔을 찾고 있어요."
+  },
+  {
+    "id": 185,
+    "hanzi": "我在找车站。",
+    "pinyin": "wǒ zài zhǎo chēzhàn.",
+    "korean_pron": "워 짜이 자오 처잔.",
+    "korean": "저는 역을 찾고 있어요."
+  },
+  {
+    "id": 186,
+    "hanzi": "我在找机场。",
+    "pinyin": "wǒ zài zhǎo jīchǎng.",
+    "korean_pron": "워 짜이 자오 지창.",
+    "korean": "저는 공항을 찾고 있어요."
+  },
+  {
+    "id": 187,
+    "hanzi": "我在找商店。",
+    "pinyin": "wǒ zài zhǎo shāngdiàn.",
+    "korean_pron": "워 짜이 자오 상뎬.",
+    "korean": "저는 가게를 찾고 있어요."
+  },
+  {
+    "id": 188,
+    "hanzi": "我在找医院。",
+    "pinyin": "wǒ zài zhǎo yīyuàn.",
+    "korean_pron": "워 짜이 자오 이위엔.",
+    "korean": "저는 병원을 찾고 있어요."
+  },
+  {
+    "id": 189,
+    "hanzi": "我在找厕所。",
+    "pinyin": "wǒ zài zhǎo cèsuǒ.",
+    "korean_pron": "워 짜이 자오 처쒀.",
+    "korean": "저는 화장실을 찾고 있어요."
+  },
+  {
+    "id": 190,
+    "hanzi": "我在找朋友。",
+    "pinyin": "wǒ zài zhǎo péngyou.",
+    "korean_pron": "워 짜이 자오 펑요우.",
+    "korean": "저는 친구를 찾고 있어요."
+  },
+  {
+    "id": 191,
+    "hanzi": "我在找老师。",
+    "pinyin": "wǒ zài zhǎo lǎoshī.",
+    "korean_pron": "워 짜이 자오 라오스.",
+    "korean": "저는 선생님을 찾고 있어요."
+  },
+  {
+    "id": 192,
+    "hanzi": "我在找手机。",
+    "pinyin": "wǒ zài zhǎo shǒujī.",
+    "korean_pron": "워 짜이 자오 서우지.",
+    "korean": "저는 휴대폰을 찾고 있어요."
+  },
+  {
+    "id": 193,
+    "hanzi": "我在找地图。",
+    "pinyin": "wǒ zài zhǎo dìtú.",
+    "korean_pron": "워 짜이 자오 디투.",
+    "korean": "저는 지도를 찾고 있어요."
+  },
+  {
+    "id": 194,
+    "hanzi": "我在找菜单。",
+    "pinyin": "wǒ zài zhǎo càidān.",
+    "korean_pron": "워 짜이 자오 차이단.",
+    "korean": "저는 메뉴를 찾고 있어요."
+  },
+  {
+    "id": 195,
+    "hanzi": "我在找票。",
+    "pinyin": "wǒ zài zhǎo piào.",
+    "korean_pron": "워 짜이 자오 퍄오.",
+    "korean": "저는 표를 찾고 있어요."
+  },
+  {
+    "id": 196,
+    "hanzi": "我在找房间。",
+    "pinyin": "wǒ zài zhǎo fángjiān.",
+    "korean_pron": "워 짜이 자오 팡지앤.",
+    "korean": "저는 방을 찾고 있어요."
+  },
+  {
+    "id": 197,
+    "hanzi": "我在找药。",
+    "pinyin": "wǒ zài zhǎo yào.",
+    "korean_pron": "워 짜이 자오 야오.",
+    "korean": "저는 약을 찾고 있어요."
+  },
+  {
+    "id": 198,
+    "hanzi": "我在找时间。",
+    "pinyin": "wǒ zài zhǎo shíjiān.",
+    "korean_pron": "워 짜이 자오 스지앤.",
+    "korean": "저는 시간을 찾고 있어요."
+  },
+  {
+    "id": 199,
+    "hanzi": "我在找中文。",
+    "pinyin": "wǒ zài zhǎo Zhōngwén.",
+    "korean_pron": "워 짜이 자오 중원.",
+    "korean": "저는 중국어를 찾고 있어요."
+  },
+  {
+    "id": 200,
+    "hanzi": "我在找韩语。",
+    "pinyin": "wǒ zài zhǎo Hányǔ.",
+    "korean_pron": "워 짜이 자오 한위.",
+    "korean": "저는 한국어를 찾고 있어요."
+  },
+  {
+    "id": 201,
+    "hanzi": "我喜欢这个咖啡。",
+    "pinyin": "wǒ xǐhuan zhège kāfēi.",
+    "korean_pron": "워 시환 저거 카페이.",
+    "korean": "저는 이 커피가 마음에 들어요."
+  },
+  {
+    "id": 202,
+    "hanzi": "我喜欢这个茶。",
+    "pinyin": "wǒ xǐhuan zhège chá.",
+    "korean_pron": "워 시환 저거 차.",
+    "korean": "저는 이 차가 마음에 들어요."
+  },
+  {
+    "id": 203,
+    "hanzi": "我喜欢这个水。",
+    "pinyin": "wǒ xǐhuan zhège shuǐ.",
+    "korean_pron": "워 시환 저거 쉐이.",
+    "korean": "저는 이 물이 마음에 들어요."
+  },
+  {
+    "id": 204,
+    "hanzi": "我喜欢这个米饭。",
+    "pinyin": "wǒ xǐhuan zhège mǐfàn.",
+    "korean_pron": "워 시환 저거 미판.",
+    "korean": "저는 이 밥이 마음에 들어요."
+  },
+  {
+    "id": 205,
+    "hanzi": "我喜欢这个面条。",
+    "pinyin": "wǒ xǐhuan zhège miàntiáo.",
+    "korean_pron": "워 시환 저거 몐탸오.",
+    "korean": "저는 이 면이 마음에 들어요."
+  },
+  {
+    "id": 206,
+    "hanzi": "我喜欢这个地铁。",
+    "pinyin": "wǒ xǐhuan zhège dìtiě.",
+    "korean_pron": "워 시환 저거 디톄.",
+    "korean": "저는 이 지하철이 마음에 들어요."
+  },
+  {
+    "id": 207,
+    "hanzi": "我喜欢这个出租车。",
+    "pinyin": "wǒ xǐhuan zhège chūzūchē.",
+    "korean_pron": "워 시환 저거 추주처.",
+    "korean": "저는 이 택시가 마음에 들어요."
+  },
+  {
+    "id": 208,
+    "hanzi": "我喜欢这个公交车。",
+    "pinyin": "wǒ xǐhuan zhège gōngjiāochē.",
+    "korean_pron": "워 시환 저거 공자오처.",
+    "korean": "저는 이 버스가 마음에 들어요."
+  },
+  {
+    "id": 209,
+    "hanzi": "我喜欢这个酒店。",
+    "pinyin": "wǒ xǐhuan zhège jiǔdiàn.",
+    "korean_pron": "워 시환 저거 지우뎬.",
+    "korean": "저는 이 호텔이 마음에 들어요."
+  },
+  {
+    "id": 210,
+    "hanzi": "我喜欢这个车站。",
+    "pinyin": "wǒ xǐhuan zhège chēzhàn.",
+    "korean_pron": "워 시환 저거 처잔.",
+    "korean": "저는 이 역이 마음에 들어요."
+  },
+  {
+    "id": 211,
+    "hanzi": "我喜欢这个机场。",
+    "pinyin": "wǒ xǐhuan zhège jīchǎng.",
+    "korean_pron": "워 시환 저거 지창.",
+    "korean": "저는 이 공항이 마음에 들어요."
+  },
+  {
+    "id": 212,
+    "hanzi": "我喜欢这个商店。",
+    "pinyin": "wǒ xǐhuan zhège shāngdiàn.",
+    "korean_pron": "워 시환 저거 상뎬.",
+    "korean": "저는 이 가게가 마음에 들어요."
+  },
+  {
+    "id": 213,
+    "hanzi": "我喜欢这个医院。",
+    "pinyin": "wǒ xǐhuan zhège yīyuàn.",
+    "korean_pron": "워 시환 저거 이위엔.",
+    "korean": "저는 이 병원이 마음에 들어요."
+  },
+  {
+    "id": 214,
+    "hanzi": "我喜欢这个厕所。",
+    "pinyin": "wǒ xǐhuan zhège cèsuǒ.",
+    "korean_pron": "워 시환 저거 처쒀.",
+    "korean": "저는 이 화장실이 마음에 들어요."
+  },
+  {
+    "id": 215,
+    "hanzi": "我喜欢这个朋友。",
+    "pinyin": "wǒ xǐhuan zhège péngyou.",
+    "korean_pron": "워 시환 저거 펑요우.",
+    "korean": "저는 이 친구가 마음에 들어요."
+  },
+  {
+    "id": 216,
+    "hanzi": "我喜欢这个老师。",
+    "pinyin": "wǒ xǐhuan zhège lǎoshī.",
+    "korean_pron": "워 시환 저거 라오스.",
+    "korean": "저는 이 선생님이 마음에 들어요."
+  },
+  {
+    "id": 217,
+    "hanzi": "我喜欢这个手机。",
+    "pinyin": "wǒ xǐhuan zhège shǒujī.",
+    "korean_pron": "워 시환 저거 서우지.",
+    "korean": "저는 이 휴대폰이 마음에 들어요."
+  },
+  {
+    "id": 218,
+    "hanzi": "我喜欢这个地图。",
+    "pinyin": "wǒ xǐhuan zhège dìtú.",
+    "korean_pron": "워 시환 저거 디투.",
+    "korean": "저는 이 지도가 마음에 들어요."
+  },
+  {
+    "id": 219,
+    "hanzi": "我喜欢这个菜单。",
+    "pinyin": "wǒ xǐhuan zhège càidān.",
+    "korean_pron": "워 시환 저거 차이단.",
+    "korean": "저는 이 메뉴가 마음에 들어요."
+  },
+  {
+    "id": 220,
+    "hanzi": "我喜欢这个票。",
+    "pinyin": "wǒ xǐhuan zhège piào.",
+    "korean_pron": "워 시환 저거 퍄오.",
+    "korean": "저는 이 표가 마음에 들어요."
+  },
+  {
+    "id": 221,
+    "hanzi": "我喜欢这个房间。",
+    "pinyin": "wǒ xǐhuan zhège fángjiān.",
+    "korean_pron": "워 시환 저거 팡지앤.",
+    "korean": "저는 이 방이 마음에 들어요."
+  },
+  {
+    "id": 222,
+    "hanzi": "我喜欢这个药。",
+    "pinyin": "wǒ xǐhuan zhège yào.",
+    "korean_pron": "워 시환 저거 야오.",
+    "korean": "저는 이 약이 마음에 들어요."
+  },
+  {
+    "id": 223,
+    "hanzi": "我喜欢这个时间。",
+    "pinyin": "wǒ xǐhuan zhège shíjiān.",
+    "korean_pron": "워 시환 저거 스지앤.",
+    "korean": "저는 이 시간이 마음에 들어요."
+  },
+  {
+    "id": 224,
+    "hanzi": "我喜欢这个中文。",
+    "pinyin": "wǒ xǐhuan zhège Zhōngwén.",
+    "korean_pron": "워 시환 저거 중원.",
+    "korean": "저는 이 중국어가 마음에 들어요."
+  },
+  {
+    "id": 225,
+    "hanzi": "我喜欢这个韩语。",
+    "pinyin": "wǒ xǐhuan zhège Hányǔ.",
+    "korean_pron": "워 시환 저거 한위.",
+    "korean": "저는 이 한국어가 마음에 들어요."
+  },
+  {
+    "id": 226,
+    "hanzi": "这个咖啡太贵了。",
+    "pinyin": "zhège kāfēi tài guì le.",
+    "korean_pron": "저거 카페이 타이 구이 러.",
+    "korean": "이 커피는 너무 비싸요."
+  },
+  {
+    "id": 227,
+    "hanzi": "这个茶太贵了。",
+    "pinyin": "zhège chá tài guì le.",
+    "korean_pron": "저거 차 타이 구이 러.",
+    "korean": "이 차는 너무 비싸요."
+  },
+  {
+    "id": 228,
+    "hanzi": "这个水太贵了。",
+    "pinyin": "zhège shuǐ tài guì le.",
+    "korean_pron": "저거 쉐이 타이 구이 러.",
+    "korean": "이 물은 너무 비싸요."
+  },
+  {
+    "id": 229,
+    "hanzi": "这个米饭太贵了。",
+    "pinyin": "zhège mǐfàn tài guì le.",
+    "korean_pron": "저거 미판 타이 구이 러.",
+    "korean": "이 밥은 너무 비싸요."
+  },
+  {
+    "id": 230,
+    "hanzi": "这个面条太贵了。",
+    "pinyin": "zhège miàntiáo tài guì le.",
+    "korean_pron": "저거 몐탸오 타이 구이 러.",
+    "korean": "이 면은 너무 비싸요."
+  },
+  {
+    "id": 231,
+    "hanzi": "这个地铁太贵了。",
+    "pinyin": "zhège dìtiě tài guì le.",
+    "korean_pron": "저거 디톄 타이 구이 러.",
+    "korean": "이 지하철은 너무 비싸요."
+  },
+  {
+    "id": 232,
+    "hanzi": "这个出租车太贵了。",
+    "pinyin": "zhège chūzūchē tài guì le.",
+    "korean_pron": "저거 추주처 타이 구이 러.",
+    "korean": "이 택시는 너무 비싸요."
+  },
+  {
+    "id": 233,
+    "hanzi": "这个公交车太贵了。",
+    "pinyin": "zhège gōngjiāochē tài guì le.",
+    "korean_pron": "저거 공자오처 타이 구이 러.",
+    "korean": "이 버스는 너무 비싸요."
+  },
+  {
+    "id": 234,
+    "hanzi": "这个酒店太贵了。",
+    "pinyin": "zhège jiǔdiàn tài guì le.",
+    "korean_pron": "저거 지우뎬 타이 구이 러.",
+    "korean": "이 호텔은 너무 비싸요."
+  },
+  {
+    "id": 235,
+    "hanzi": "这个车站太贵了。",
+    "pinyin": "zhège chēzhàn tài guì le.",
+    "korean_pron": "저거 처잔 타이 구이 러.",
+    "korean": "이 역은 너무 비싸요."
+  },
+  {
+    "id": 236,
+    "hanzi": "这个机场太贵了。",
+    "pinyin": "zhège jīchǎng tài guì le.",
+    "korean_pron": "저거 지창 타이 구이 러.",
+    "korean": "이 공항은 너무 비싸요."
+  },
+  {
+    "id": 237,
+    "hanzi": "这个商店太贵了。",
+    "pinyin": "zhège shāngdiàn tài guì le.",
+    "korean_pron": "저거 상뎬 타이 구이 러.",
+    "korean": "이 가게는 너무 비싸요."
+  },
+  {
+    "id": 238,
+    "hanzi": "这个医院太贵了。",
+    "pinyin": "zhège yīyuàn tài guì le.",
+    "korean_pron": "저거 이위엔 타이 구이 러.",
+    "korean": "이 병원은 너무 비싸요."
+  },
+  {
+    "id": 239,
+    "hanzi": "这个厕所太贵了。",
+    "pinyin": "zhège cèsuǒ tài guì le.",
+    "korean_pron": "저거 처쒀 타이 구이 러.",
+    "korean": "이 화장실은 너무 비싸요."
+  },
+  {
+    "id": 240,
+    "hanzi": "这个朋友太贵了。",
+    "pinyin": "zhège péngyou tài guì le.",
+    "korean_pron": "저거 펑요우 타이 구이 러.",
+    "korean": "이 친구는 너무 비싸요."
+  },
+  {
+    "id": 241,
+    "hanzi": "这个老师太贵了。",
+    "pinyin": "zhège lǎoshī tài guì le.",
+    "korean_pron": "저거 라오스 타이 구이 러.",
+    "korean": "이 선생님은 너무 비싸요."
+  },
+  {
+    "id": 242,
+    "hanzi": "这个手机太贵了。",
+    "pinyin": "zhège shǒujī tài guì le.",
+    "korean_pron": "저거 서우지 타이 구이 러.",
+    "korean": "이 휴대폰은 너무 비싸요."
+  },
+  {
+    "id": 243,
+    "hanzi": "这个地图太贵了。",
+    "pinyin": "zhège dìtú tài guì le.",
+    "korean_pron": "저거 디투 타이 구이 러.",
+    "korean": "이 지도는 너무 비싸요."
+  },
+  {
+    "id": 244,
+    "hanzi": "这个菜单太贵了。",
+    "pinyin": "zhège càidān tài guì le.",
+    "korean_pron": "저거 차이단 타이 구이 러.",
+    "korean": "이 메뉴는 너무 비싸요."
+  },
+  {
+    "id": 245,
+    "hanzi": "这个票太贵了。",
+    "pinyin": "zhège piào tài guì le.",
+    "korean_pron": "저거 퍄오 타이 구이 러.",
+    "korean": "이 표는 너무 비싸요."
+  },
+  {
+    "id": 246,
+    "hanzi": "这个房间太贵了。",
+    "pinyin": "zhège fángjiān tài guì le.",
+    "korean_pron": "저거 팡지앤 타이 구이 러.",
+    "korean": "이 방은 너무 비싸요."
+  },
+  {
+    "id": 247,
+    "hanzi": "这个药太贵了。",
+    "pinyin": "zhège yào tài guì le.",
+    "korean_pron": "저거 야오 타이 구이 러.",
+    "korean": "이 약은 너무 비싸요."
+  },
+  {
+    "id": 248,
+    "hanzi": "这个时间太贵了。",
+    "pinyin": "zhège shíjiān tài guì le.",
+    "korean_pron": "저거 스지앤 타이 구이 러.",
+    "korean": "이 시간은 너무 비싸요."
+  },
+  {
+    "id": 249,
+    "hanzi": "这个中文太贵了。",
+    "pinyin": "zhège Zhōngwén tài guì le.",
+    "korean_pron": "저거 중원 타이 구이 러.",
+    "korean": "이 중국어는 너무 비싸요."
+  },
+  {
+    "id": 250,
+    "hanzi": "这个韩语太贵了。",
+    "pinyin": "zhège Hányǔ tài guì le.",
+    "korean_pron": "저거 한위 타이 구이 러.",
+    "korean": "이 한국어는 너무 비싸요."
+  },
+  {
+    "id": 251,
+    "hanzi": "那个咖啡便宜一点吗？",
+    "pinyin": "nàge kāfēi piányi yìdiǎn ma?",
+    "korean_pron": "나거 카페이 피앤이 이뎬 마?",
+    "korean": "저 커피는 좀 더 저렴한가요?"
+  },
+  {
+    "id": 252,
+    "hanzi": "那个茶便宜一点吗？",
+    "pinyin": "nàge chá piányi yìdiǎn ma?",
+    "korean_pron": "나거 차 피앤이 이뎬 마?",
+    "korean": "저 차는 좀 더 저렴한가요?"
+  },
+  {
+    "id": 253,
+    "hanzi": "那个水便宜一点吗？",
+    "pinyin": "nàge shuǐ piányi yìdiǎn ma?",
+    "korean_pron": "나거 쉐이 피앤이 이뎬 마?",
+    "korean": "저 물은 좀 더 저렴한가요?"
+  },
+  {
+    "id": 254,
+    "hanzi": "那个米饭便宜一点吗？",
+    "pinyin": "nàge mǐfàn piányi yìdiǎn ma?",
+    "korean_pron": "나거 미판 피앤이 이뎬 마?",
+    "korean": "저 밥은 좀 더 저렴한가요?"
+  },
+  {
+    "id": 255,
+    "hanzi": "那个面条便宜一点吗？",
+    "pinyin": "nàge miàntiáo piányi yìdiǎn ma?",
+    "korean_pron": "나거 몐탸오 피앤이 이뎬 마?",
+    "korean": "저 면은 좀 더 저렴한가요?"
+  },
+  {
+    "id": 256,
+    "hanzi": "那个地铁便宜一点吗？",
+    "pinyin": "nàge dìtiě piányi yìdiǎn ma?",
+    "korean_pron": "나거 디톄 피앤이 이뎬 마?",
+    "korean": "저 지하철은 좀 더 저렴한가요?"
+  },
+  {
+    "id": 257,
+    "hanzi": "那个出租车便宜一点吗？",
+    "pinyin": "nàge chūzūchē piányi yìdiǎn ma?",
+    "korean_pron": "나거 추주처 피앤이 이뎬 마?",
+    "korean": "저 택시는 좀 더 저렴한가요?"
+  },
+  {
+    "id": 258,
+    "hanzi": "那个公交车便宜一点吗？",
+    "pinyin": "nàge gōngjiāochē piányi yìdiǎn ma?",
+    "korean_pron": "나거 공자오처 피앤이 이뎬 마?",
+    "korean": "저 버스는 좀 더 저렴한가요?"
+  },
+  {
+    "id": 259,
+    "hanzi": "那个酒店便宜一点吗？",
+    "pinyin": "nàge jiǔdiàn piányi yìdiǎn ma?",
+    "korean_pron": "나거 지우뎬 피앤이 이뎬 마?",
+    "korean": "저 호텔은 좀 더 저렴한가요?"
+  },
+  {
+    "id": 260,
+    "hanzi": "那个车站便宜一点吗？",
+    "pinyin": "nàge chēzhàn piányi yìdiǎn ma?",
+    "korean_pron": "나거 처잔 피앤이 이뎬 마?",
+    "korean": "저 역은 좀 더 저렴한가요?"
+  },
+  {
+    "id": 261,
+    "hanzi": "那个机场便宜一点吗？",
+    "pinyin": "nàge jīchǎng piányi yìdiǎn ma?",
+    "korean_pron": "나거 지창 피앤이 이뎬 마?",
+    "korean": "저 공항은 좀 더 저렴한가요?"
+  },
+  {
+    "id": 262,
+    "hanzi": "那个商店便宜一点吗？",
+    "pinyin": "nàge shāngdiàn piányi yìdiǎn ma?",
+    "korean_pron": "나거 상뎬 피앤이 이뎬 마?",
+    "korean": "저 가게는 좀 더 저렴한가요?"
+  },
+  {
+    "id": 263,
+    "hanzi": "那个医院便宜一点吗？",
+    "pinyin": "nàge yīyuàn piányi yìdiǎn ma?",
+    "korean_pron": "나거 이위엔 피앤이 이뎬 마?",
+    "korean": "저 병원은 좀 더 저렴한가요?"
+  },
+  {
+    "id": 264,
+    "hanzi": "那个厕所便宜一点吗？",
+    "pinyin": "nàge cèsuǒ piányi yìdiǎn ma?",
+    "korean_pron": "나거 처쒀 피앤이 이뎬 마?",
+    "korean": "저 화장실은 좀 더 저렴한가요?"
+  },
+  {
+    "id": 265,
+    "hanzi": "那个朋友便宜一点吗？",
+    "pinyin": "nàge péngyou piányi yìdiǎn ma?",
+    "korean_pron": "나거 펑요우 피앤이 이뎬 마?",
+    "korean": "저 친구는 좀 더 저렴한가요?"
+  },
+  {
+    "id": 266,
+    "hanzi": "那个老师便宜一点吗？",
+    "pinyin": "nàge lǎoshī piányi yìdiǎn ma?",
+    "korean_pron": "나거 라오스 피앤이 이뎬 마?",
+    "korean": "저 선생님은 좀 더 저렴한가요?"
+  },
+  {
+    "id": 267,
+    "hanzi": "那个手机便宜一点吗？",
+    "pinyin": "nàge shǒujī piányi yìdiǎn ma?",
+    "korean_pron": "나거 서우지 피앤이 이뎬 마?",
+    "korean": "저 휴대폰은 좀 더 저렴한가요?"
+  },
+  {
+    "id": 268,
+    "hanzi": "那个地图便宜一点吗？",
+    "pinyin": "nàge dìtú piányi yìdiǎn ma?",
+    "korean_pron": "나거 디투 피앤이 이뎬 마?",
+    "korean": "저 지도는 좀 더 저렴한가요?"
+  },
+  {
+    "id": 269,
+    "hanzi": "那个菜单便宜一点吗？",
+    "pinyin": "nàge càidān piányi yìdiǎn ma?",
+    "korean_pron": "나거 차이단 피앤이 이뎬 마?",
+    "korean": "저 메뉴는 좀 더 저렴한가요?"
+  },
+  {
+    "id": 270,
+    "hanzi": "那个票便宜一点吗？",
+    "pinyin": "nàge piào piányi yìdiǎn ma?",
+    "korean_pron": "나거 퍄오 피앤이 이뎬 마?",
+    "korean": "저 표는 좀 더 저렴한가요?"
+  },
+  {
+    "id": 271,
+    "hanzi": "那个房间便宜一点吗？",
+    "pinyin": "nàge fángjiān piányi yìdiǎn ma?",
+    "korean_pron": "나거 팡지앤 피앤이 이뎬 마?",
+    "korean": "저 방은 좀 더 저렴한가요?"
+  },
+  {
+    "id": 272,
+    "hanzi": "那个药便宜一点吗？",
+    "pinyin": "nàge yào piányi yìdiǎn ma?",
+    "korean_pron": "나거 야오 피앤이 이뎬 마?",
+    "korean": "저 약은 좀 더 저렴한가요?"
+  },
+  {
+    "id": 273,
+    "hanzi": "那个时间便宜一点吗？",
+    "pinyin": "nàge shíjiān piányi yìdiǎn ma?",
+    "korean_pron": "나거 스지앤 피앤이 이뎬 마?",
+    "korean": "저 시간은 좀 더 저렴한가요?"
+  },
+  {
+    "id": 274,
+    "hanzi": "那个中文便宜一点吗？",
+    "pinyin": "nàge Zhōngwén piányi yìdiǎn ma?",
+    "korean_pron": "나거 중원 피앤이 이뎬 마?",
+    "korean": "저 중국어는 좀 더 저렴한가요?"
+  },
+  {
+    "id": 275,
+    "hanzi": "那个韩语便宜一点吗？",
+    "pinyin": "nàge Hányǔ piányi yìdiǎn ma?",
+    "korean_pron": "나거 한위 피앤이 이뎬 마?",
+    "korean": "저 한국어는 좀 더 저렴한가요?"
+  },
+  {
+    "id": 276,
+    "hanzi": "我今天想用咖啡。",
+    "pinyin": "wǒ jīntiān xiǎng yòng kāfēi.",
+    "korean_pron": "워 진톈 시앙 용 카페이.",
+    "korean": "오늘은 커피를 쓰고 싶어요."
+  },
+  {
+    "id": 277,
+    "hanzi": "我今天想用茶。",
+    "pinyin": "wǒ jīntiān xiǎng yòng chá.",
+    "korean_pron": "워 진톈 시앙 용 차.",
+    "korean": "오늘은 차를 쓰고 싶어요."
+  },
+  {
+    "id": 278,
+    "hanzi": "我今天想用水。",
+    "pinyin": "wǒ jīntiān xiǎng yòng shuǐ.",
+    "korean_pron": "워 진톈 시앙 용 쉐이.",
+    "korean": "오늘은 물을 쓰고 싶어요."
+  },
+  {
+    "id": 279,
+    "hanzi": "我今天想用米饭。",
+    "pinyin": "wǒ jīntiān xiǎng yòng mǐfàn.",
+    "korean_pron": "워 진톈 시앙 용 미판.",
+    "korean": "오늘은 밥을 쓰고 싶어요."
+  },
+  {
+    "id": 280,
+    "hanzi": "我今天想用面条。",
+    "pinyin": "wǒ jīntiān xiǎng yòng miàntiáo.",
+    "korean_pron": "워 진톈 시앙 용 몐탸오.",
+    "korean": "오늘은 면을 쓰고 싶어요."
+  },
+  {
+    "id": 281,
+    "hanzi": "我今天想用地铁。",
+    "pinyin": "wǒ jīntiān xiǎng yòng dìtiě.",
+    "korean_pron": "워 진톈 시앙 용 디톄.",
+    "korean": "오늘은 지하철을 쓰고 싶어요."
+  },
+  {
+    "id": 282,
+    "hanzi": "我今天想用出租车。",
+    "pinyin": "wǒ jīntiān xiǎng yòng chūzūchē.",
+    "korean_pron": "워 진톈 시앙 용 추주처.",
+    "korean": "오늘은 택시를 쓰고 싶어요."
+  },
+  {
+    "id": 283,
+    "hanzi": "我今天想用公交车。",
+    "pinyin": "wǒ jīntiān xiǎng yòng gōngjiāochē.",
+    "korean_pron": "워 진톈 시앙 용 공자오처.",
+    "korean": "오늘은 버스를 쓰고 싶어요."
+  },
+  {
+    "id": 284,
+    "hanzi": "我今天想用酒店。",
+    "pinyin": "wǒ jīntiān xiǎng yòng jiǔdiàn.",
+    "korean_pron": "워 진톈 시앙 용 지우뎬.",
+    "korean": "오늘은 호텔을 쓰고 싶어요."
+  },
+  {
+    "id": 285,
+    "hanzi": "我今天想用车站。",
+    "pinyin": "wǒ jīntiān xiǎng yòng chēzhàn.",
+    "korean_pron": "워 진톈 시앙 용 처잔.",
+    "korean": "오늘은 역을 쓰고 싶어요."
+  },
+  {
+    "id": 286,
+    "hanzi": "我今天想用机场。",
+    "pinyin": "wǒ jīntiān xiǎng yòng jīchǎng.",
+    "korean_pron": "워 진톈 시앙 용 지창.",
+    "korean": "오늘은 공항을 쓰고 싶어요."
+  },
+  {
+    "id": 287,
+    "hanzi": "我今天想用商店。",
+    "pinyin": "wǒ jīntiān xiǎng yòng shāngdiàn.",
+    "korean_pron": "워 진톈 시앙 용 상뎬.",
+    "korean": "오늘은 가게를 쓰고 싶어요."
+  },
+  {
+    "id": 288,
+    "hanzi": "我今天想用医院。",
+    "pinyin": "wǒ jīntiān xiǎng yòng yīyuàn.",
+    "korean_pron": "워 진톈 시앙 용 이위엔.",
+    "korean": "오늘은 병원을 쓰고 싶어요."
+  },
+  {
+    "id": 289,
+    "hanzi": "我今天想用厕所。",
+    "pinyin": "wǒ jīntiān xiǎng yòng cèsuǒ.",
+    "korean_pron": "워 진톈 시앙 용 처쒀.",
+    "korean": "오늘은 화장실을 쓰고 싶어요."
+  },
+  {
+    "id": 290,
+    "hanzi": "我今天想用朋友。",
+    "pinyin": "wǒ jīntiān xiǎng yòng péngyou.",
+    "korean_pron": "워 진톈 시앙 용 펑요우.",
+    "korean": "오늘은 친구를 쓰고 싶어요."
+  },
+  {
+    "id": 291,
+    "hanzi": "我今天想用老师。",
+    "pinyin": "wǒ jīntiān xiǎng yòng lǎoshī.",
+    "korean_pron": "워 진톈 시앙 용 라오스.",
+    "korean": "오늘은 선생님을 쓰고 싶어요."
+  },
+  {
+    "id": 292,
+    "hanzi": "我今天想用手机。",
+    "pinyin": "wǒ jīntiān xiǎng yòng shǒujī.",
+    "korean_pron": "워 진톈 시앙 용 서우지.",
+    "korean": "오늘은 휴대폰을 쓰고 싶어요."
+  },
+  {
+    "id": 293,
+    "hanzi": "我今天想用地图。",
+    "pinyin": "wǒ jīntiān xiǎng yòng dìtú.",
+    "korean_pron": "워 진톈 시앙 용 디투.",
+    "korean": "오늘은 지도를 쓰고 싶어요."
+  },
+  {
+    "id": 294,
+    "hanzi": "我今天想用菜单。",
+    "pinyin": "wǒ jīntiān xiǎng yòng càidān.",
+    "korean_pron": "워 진톈 시앙 용 차이단.",
+    "korean": "오늘은 메뉴를 쓰고 싶어요."
+  },
+  {
+    "id": 295,
+    "hanzi": "我今天想用票。",
+    "pinyin": "wǒ jīntiān xiǎng yòng piào.",
+    "korean_pron": "워 진톈 시앙 용 퍄오.",
+    "korean": "오늘은 표를 쓰고 싶어요."
+  },
+  {
+    "id": 296,
+    "hanzi": "我今天想用房间。",
+    "pinyin": "wǒ jīntiān xiǎng yòng fángjiān.",
+    "korean_pron": "워 진톈 시앙 용 팡지앤.",
+    "korean": "오늘은 방을 쓰고 싶어요."
+  },
+  {
+    "id": 297,
+    "hanzi": "我今天想用药。",
+    "pinyin": "wǒ jīntiān xiǎng yòng yào.",
+    "korean_pron": "워 진톈 시앙 용 야오.",
+    "korean": "오늘은 약을 쓰고 싶어요."
+  },
+  {
+    "id": 298,
+    "hanzi": "我今天想用时间。",
+    "pinyin": "wǒ jīntiān xiǎng yòng shíjiān.",
+    "korean_pron": "워 진톈 시앙 용 스지앤.",
+    "korean": "오늘은 시간을 쓰고 싶어요."
+  },
+  {
+    "id": 299,
+    "hanzi": "我今天想用中文。",
+    "pinyin": "wǒ jīntiān xiǎng yòng Zhōngwén.",
+    "korean_pron": "워 진톈 시앙 용 중원.",
+    "korean": "오늘은 중국어를 쓰고 싶어요."
+  },
+  {
+    "id": 300,
+    "hanzi": "我今天想用韩语。",
+    "pinyin": "wǒ jīntiān xiǎng yòng Hányǔ.",
+    "korean_pron": "워 진톈 시앙 용 한위.",
+    "korean": "오늘은 한국어를 쓰고 싶어요."
+  },
+  {
+    "id": 301,
+    "hanzi": "我明天需要咖啡。",
+    "pinyin": "wǒ míngtiān xūyào kāfēi.",
+    "korean_pron": "워 밍톈 쉬야오 카페이.",
+    "korean": "저는 내일 커피가 필요해요."
+  },
+  {
+    "id": 302,
+    "hanzi": "我明天需要茶。",
+    "pinyin": "wǒ míngtiān xūyào chá.",
+    "korean_pron": "워 밍톈 쉬야오 차.",
+    "korean": "저는 내일 차가 필요해요."
+  },
+  {
+    "id": 303,
+    "hanzi": "我明天需要水。",
+    "pinyin": "wǒ míngtiān xūyào shuǐ.",
+    "korean_pron": "워 밍톈 쉬야오 쉐이.",
+    "korean": "저는 내일 물이 필요해요."
+  },
+  {
+    "id": 304,
+    "hanzi": "我明天需要米饭。",
+    "pinyin": "wǒ míngtiān xūyào mǐfàn.",
+    "korean_pron": "워 밍톈 쉬야오 미판.",
+    "korean": "저는 내일 밥이 필요해요."
+  },
+  {
+    "id": 305,
+    "hanzi": "我明天需要面条。",
+    "pinyin": "wǒ míngtiān xūyào miàntiáo.",
+    "korean_pron": "워 밍톈 쉬야오 몐탸오.",
+    "korean": "저는 내일 면이 필요해요."
+  },
+  {
+    "id": 306,
+    "hanzi": "我明天需要地铁。",
+    "pinyin": "wǒ míngtiān xūyào dìtiě.",
+    "korean_pron": "워 밍톈 쉬야오 디톄.",
+    "korean": "저는 내일 지하철이 필요해요."
+  },
+  {
+    "id": 307,
+    "hanzi": "我明天需要出租车。",
+    "pinyin": "wǒ míngtiān xūyào chūzūchē.",
+    "korean_pron": "워 밍톈 쉬야오 추주처.",
+    "korean": "저는 내일 택시가 필요해요."
+  },
+  {
+    "id": 308,
+    "hanzi": "我明天需要公交车。",
+    "pinyin": "wǒ míngtiān xūyào gōngjiāochē.",
+    "korean_pron": "워 밍톈 쉬야오 공자오처.",
+    "korean": "저는 내일 버스가 필요해요."
+  },
+  {
+    "id": 309,
+    "hanzi": "我明天需要酒店。",
+    "pinyin": "wǒ míngtiān xūyào jiǔdiàn.",
+    "korean_pron": "워 밍톈 쉬야오 지우뎬.",
+    "korean": "저는 내일 호텔이 필요해요."
+  },
+  {
+    "id": 310,
+    "hanzi": "我明天需要车站。",
+    "pinyin": "wǒ míngtiān xūyào chēzhàn.",
+    "korean_pron": "워 밍톈 쉬야오 처잔.",
+    "korean": "저는 내일 역이 필요해요."
+  },
+  {
+    "id": 311,
+    "hanzi": "我明天需要机场。",
+    "pinyin": "wǒ míngtiān xūyào jīchǎng.",
+    "korean_pron": "워 밍톈 쉬야오 지창.",
+    "korean": "저는 내일 공항이 필요해요."
+  },
+  {
+    "id": 312,
+    "hanzi": "我明天需要商店。",
+    "pinyin": "wǒ míngtiān xūyào shāngdiàn.",
+    "korean_pron": "워 밍톈 쉬야오 상뎬.",
+    "korean": "저는 내일 가게가 필요해요."
+  },
+  {
+    "id": 313,
+    "hanzi": "我明天需要医院。",
+    "pinyin": "wǒ míngtiān xūyào yīyuàn.",
+    "korean_pron": "워 밍톈 쉬야오 이위엔.",
+    "korean": "저는 내일 병원이 필요해요."
+  },
+  {
+    "id": 314,
+    "hanzi": "我明天需要厕所。",
+    "pinyin": "wǒ míngtiān xūyào cèsuǒ.",
+    "korean_pron": "워 밍톈 쉬야오 처쒀.",
+    "korean": "저는 내일 화장실이 필요해요."
+  },
+  {
+    "id": 315,
+    "hanzi": "我明天需要朋友。",
+    "pinyin": "wǒ míngtiān xūyào péngyou.",
+    "korean_pron": "워 밍톈 쉬야오 펑요우.",
+    "korean": "저는 내일 친구가 필요해요."
+  },
+  {
+    "id": 316,
+    "hanzi": "我明天需要老师。",
+    "pinyin": "wǒ míngtiān xūyào lǎoshī.",
+    "korean_pron": "워 밍톈 쉬야오 라오스.",
+    "korean": "저는 내일 선생님이 필요해요."
+  },
+  {
+    "id": 317,
+    "hanzi": "我明天需要手机。",
+    "pinyin": "wǒ míngtiān xūyào shǒujī.",
+    "korean_pron": "워 밍톈 쉬야오 서우지.",
+    "korean": "저는 내일 휴대폰이 필요해요."
+  },
+  {
+    "id": 318,
+    "hanzi": "我明天需要地图。",
+    "pinyin": "wǒ míngtiān xūyào dìtú.",
+    "korean_pron": "워 밍톈 쉬야오 디투.",
+    "korean": "저는 내일 지도가 필요해요."
+  },
+  {
+    "id": 319,
+    "hanzi": "我明天需要菜单。",
+    "pinyin": "wǒ míngtiān xūyào càidān.",
+    "korean_pron": "워 밍톈 쉬야오 차이단.",
+    "korean": "저는 내일 메뉴가 필요해요."
+  },
+  {
+    "id": 320,
+    "hanzi": "我明天需要票。",
+    "pinyin": "wǒ míngtiān xūyào piào.",
+    "korean_pron": "워 밍톈 쉬야오 퍄오.",
+    "korean": "저는 내일 표가 필요해요."
+  },
+  {
+    "id": 321,
+    "hanzi": "我明天需要房间。",
+    "pinyin": "wǒ míngtiān xūyào fángjiān.",
+    "korean_pron": "워 밍톈 쉬야오 팡지앤.",
+    "korean": "저는 내일 방이 필요해요."
+  },
+  {
+    "id": 322,
+    "hanzi": "我明天需要药。",
+    "pinyin": "wǒ míngtiān xūyào yào.",
+    "korean_pron": "워 밍톈 쉬야오 야오.",
+    "korean": "저는 내일 약이 필요해요."
+  },
+  {
+    "id": 323,
+    "hanzi": "我明天需要时间。",
+    "pinyin": "wǒ míngtiān xūyào shíjiān.",
+    "korean_pron": "워 밍톈 쉬야오 스지앤.",
+    "korean": "저는 내일 시간이 필요해요."
+  },
+  {
+    "id": 324,
+    "hanzi": "我明天需要中文。",
+    "pinyin": "wǒ míngtiān xūyào Zhōngwén.",
+    "korean_pron": "워 밍톈 쉬야오 중원.",
+    "korean": "저는 내일 중국어가 필요해요."
+  },
+  {
+    "id": 325,
+    "hanzi": "我明天需要韩语。",
+    "pinyin": "wǒ míngtiān xūyào Hányǔ.",
+    "korean_pron": "워 밍톈 쉬야오 한위.",
+    "korean": "저는 내일 한국어가 필요해요."
+  },
+  {
+    "id": 326,
+    "hanzi": "请问，咖啡在哪里？",
+    "pinyin": "qǐngwèn, kāfēi zài nǎlǐ?",
+    "korean_pron": "칭원, 카페이 짜이 날리?",
+    "korean": "실례합니다, 커피는 어디에 있나요?"
+  },
+  {
+    "id": 327,
+    "hanzi": "请问，茶在哪里？",
+    "pinyin": "qǐngwèn, chá zài nǎlǐ?",
+    "korean_pron": "칭원, 차 짜이 날리?",
+    "korean": "실례합니다, 차는 어디에 있나요?"
+  },
+  {
+    "id": 328,
+    "hanzi": "请问，水在哪里？",
+    "pinyin": "qǐngwèn, shuǐ zài nǎlǐ?",
+    "korean_pron": "칭원, 쉐이 짜이 날리?",
+    "korean": "실례합니다, 물은 어디에 있나요?"
+  },
+  {
+    "id": 329,
+    "hanzi": "请问，米饭在哪里？",
+    "pinyin": "qǐngwèn, mǐfàn zài nǎlǐ?",
+    "korean_pron": "칭원, 미판 짜이 날리?",
+    "korean": "실례합니다, 밥은 어디에 있나요?"
+  },
+  {
+    "id": 330,
+    "hanzi": "请问，面条在哪里？",
+    "pinyin": "qǐngwèn, miàntiáo zài nǎlǐ?",
+    "korean_pron": "칭원, 몐탸오 짜이 날리?",
+    "korean": "실례합니다, 면은 어디에 있나요?"
+  },
+  {
+    "id": 331,
+    "hanzi": "请问，地铁在哪里？",
+    "pinyin": "qǐngwèn, dìtiě zài nǎlǐ?",
+    "korean_pron": "칭원, 디톄 짜이 날리?",
+    "korean": "실례합니다, 지하철은 어디에 있나요?"
+  },
+  {
+    "id": 332,
+    "hanzi": "请问，出租车在哪里？",
+    "pinyin": "qǐngwèn, chūzūchē zài nǎlǐ?",
+    "korean_pron": "칭원, 추주처 짜이 날리?",
+    "korean": "실례합니다, 택시는 어디에 있나요?"
+  },
+  {
+    "id": 333,
+    "hanzi": "请问，公交车在哪里？",
+    "pinyin": "qǐngwèn, gōngjiāochē zài nǎlǐ?",
+    "korean_pron": "칭원, 공자오처 짜이 날리?",
+    "korean": "실례합니다, 버스는 어디에 있나요?"
+  },
+  {
+    "id": 334,
+    "hanzi": "请问，酒店在哪里？",
+    "pinyin": "qǐngwèn, jiǔdiàn zài nǎlǐ?",
+    "korean_pron": "칭원, 지우뎬 짜이 날리?",
+    "korean": "실례합니다, 호텔은 어디에 있나요?"
+  },
+  {
+    "id": 335,
+    "hanzi": "请问，车站在哪里？",
+    "pinyin": "qǐngwèn, chēzhàn zài nǎlǐ?",
+    "korean_pron": "칭원, 처잔 짜이 날리?",
+    "korean": "실례합니다, 역은 어디에 있나요?"
+  },
+  {
+    "id": 336,
+    "hanzi": "请问，机场在哪里？",
+    "pinyin": "qǐngwèn, jīchǎng zài nǎlǐ?",
+    "korean_pron": "칭원, 지창 짜이 날리?",
+    "korean": "실례합니다, 공항은 어디에 있나요?"
+  },
+  {
+    "id": 337,
+    "hanzi": "请问，商店在哪里？",
+    "pinyin": "qǐngwèn, shāngdiàn zài nǎlǐ?",
+    "korean_pron": "칭원, 상뎬 짜이 날리?",
+    "korean": "실례합니다, 가게는 어디에 있나요?"
+  },
+  {
+    "id": 338,
+    "hanzi": "请问，医院在哪里？",
+    "pinyin": "qǐngwèn, yīyuàn zài nǎlǐ?",
+    "korean_pron": "칭원, 이위엔 짜이 날리?",
+    "korean": "실례합니다, 병원은 어디에 있나요?"
+  },
+  {
+    "id": 339,
+    "hanzi": "请问，厕所在哪里？",
+    "pinyin": "qǐngwèn, cèsuǒ zài nǎlǐ?",
+    "korean_pron": "칭원, 처쒀 짜이 날리?",
+    "korean": "실례합니다, 화장실은 어디에 있나요?"
+  },
+  {
+    "id": 340,
+    "hanzi": "请问，朋友在哪里？",
+    "pinyin": "qǐngwèn, péngyou zài nǎlǐ?",
+    "korean_pron": "칭원, 펑요우 짜이 날리?",
+    "korean": "실례합니다, 친구는 어디에 있나요?"
+  },
+  {
+    "id": 341,
+    "hanzi": "请问，老师在哪里？",
+    "pinyin": "qǐngwèn, lǎoshī zài nǎlǐ?",
+    "korean_pron": "칭원, 라오스 짜이 날리?",
+    "korean": "실례합니다, 선생님은 어디에 있나요?"
+  },
+  {
+    "id": 342,
+    "hanzi": "请问，手机在哪里？",
+    "pinyin": "qǐngwèn, shǒujī zài nǎlǐ?",
+    "korean_pron": "칭원, 서우지 짜이 날리?",
+    "korean": "실례합니다, 휴대폰은 어디에 있나요?"
+  },
+  {
+    "id": 343,
+    "hanzi": "请问，地图在哪里？",
+    "pinyin": "qǐngwèn, dìtú zài nǎlǐ?",
+    "korean_pron": "칭원, 디투 짜이 날리?",
+    "korean": "실례합니다, 지도는 어디에 있나요?"
+  },
+  {
+    "id": 344,
+    "hanzi": "请问，菜单在哪里？",
+    "pinyin": "qǐngwèn, càidān zài nǎlǐ?",
+    "korean_pron": "칭원, 차이단 짜이 날리?",
+    "korean": "실례합니다, 메뉴는 어디에 있나요?"
+  },
+  {
+    "id": 345,
+    "hanzi": "请问，票在哪里？",
+    "pinyin": "qǐngwèn, piào zài nǎlǐ?",
+    "korean_pron": "칭원, 퍄오 짜이 날리?",
+    "korean": "실례합니다, 표는 어디에 있나요?"
+  },
+  {
+    "id": 346,
+    "hanzi": "请问，房间在哪里？",
+    "pinyin": "qǐngwèn, fángjiān zài nǎlǐ?",
+    "korean_pron": "칭원, 팡지앤 짜이 날리?",
+    "korean": "실례합니다, 방은 어디에 있나요?"
+  },
+  {
+    "id": 347,
+    "hanzi": "请问，药在哪里？",
+    "pinyin": "qǐngwèn, yào zài nǎlǐ?",
+    "korean_pron": "칭원, 야오 짜이 날리?",
+    "korean": "실례합니다, 약은 어디에 있나요?"
+  },
+  {
+    "id": 348,
+    "hanzi": "请问，时间在哪里？",
+    "pinyin": "qǐngwèn, shíjiān zài nǎlǐ?",
+    "korean_pron": "칭원, 스지앤 짜이 날리?",
+    "korean": "실례합니다, 시간은 어디에 있나요?"
+  },
+  {
+    "id": 349,
+    "hanzi": "请问，中文在哪里？",
+    "pinyin": "qǐngwèn, Zhōngwén zài nǎlǐ?",
+    "korean_pron": "칭원, 중원 짜이 날리?",
+    "korean": "실례합니다, 중국어는 어디에 있나요?"
+  },
+  {
+    "id": 350,
+    "hanzi": "请问，韩语在哪里？",
+    "pinyin": "qǐngwèn, Hányǔ zài nǎlǐ?",
+    "korean_pron": "칭원, 한위 짜이 날리?",
+    "korean": "실례합니다, 한국어는 어디에 있나요?"
+  },
+  {
+    "id": 351,
+    "hanzi": "去咖啡怎么走？",
+    "pinyin": "qù kāfēi zěnme zǒu?",
+    "korean_pron": "취 카페이 전머 저우?",
+    "korean": "커피(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 352,
+    "hanzi": "去茶怎么走？",
+    "pinyin": "qù chá zěnme zǒu?",
+    "korean_pron": "취 차 전머 저우?",
+    "korean": "차(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 353,
+    "hanzi": "去水怎么走？",
+    "pinyin": "qù shuǐ zěnme zǒu?",
+    "korean_pron": "취 쉐이 전머 저우?",
+    "korean": "물(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 354,
+    "hanzi": "去米饭怎么走？",
+    "pinyin": "qù mǐfàn zěnme zǒu?",
+    "korean_pron": "취 미판 전머 저우?",
+    "korean": "밥(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 355,
+    "hanzi": "去面条怎么走？",
+    "pinyin": "qù miàntiáo zěnme zǒu?",
+    "korean_pron": "취 몐탸오 전머 저우?",
+    "korean": "면(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 356,
+    "hanzi": "去地铁怎么走？",
+    "pinyin": "qù dìtiě zěnme zǒu?",
+    "korean_pron": "취 디톄 전머 저우?",
+    "korean": "지하철(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 357,
+    "hanzi": "去出租车怎么走？",
+    "pinyin": "qù chūzūchē zěnme zǒu?",
+    "korean_pron": "취 추주처 전머 저우?",
+    "korean": "택시(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 358,
+    "hanzi": "去公交车怎么走？",
+    "pinyin": "qù gōngjiāochē zěnme zǒu?",
+    "korean_pron": "취 공자오처 전머 저우?",
+    "korean": "버스(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 359,
+    "hanzi": "去酒店怎么走？",
+    "pinyin": "qù jiǔdiàn zěnme zǒu?",
+    "korean_pron": "취 지우뎬 전머 저우?",
+    "korean": "호텔(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 360,
+    "hanzi": "去车站怎么走？",
+    "pinyin": "qù chēzhàn zěnme zǒu?",
+    "korean_pron": "취 처잔 전머 저우?",
+    "korean": "역(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 361,
+    "hanzi": "去机场怎么走？",
+    "pinyin": "qù jīchǎng zěnme zǒu?",
+    "korean_pron": "취 지창 전머 저우?",
+    "korean": "공항(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 362,
+    "hanzi": "去商店怎么走？",
+    "pinyin": "qù shāngdiàn zěnme zǒu?",
+    "korean_pron": "취 상뎬 전머 저우?",
+    "korean": "가게(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 363,
+    "hanzi": "去医院怎么走？",
+    "pinyin": "qù yīyuàn zěnme zǒu?",
+    "korean_pron": "취 이위엔 전머 저우?",
+    "korean": "병원(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 364,
+    "hanzi": "去厕所怎么走？",
+    "pinyin": "qù cèsuǒ zěnme zǒu?",
+    "korean_pron": "취 처쒀 전머 저우?",
+    "korean": "화장실(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 365,
+    "hanzi": "去朋友怎么走？",
+    "pinyin": "qù péngyou zěnme zǒu?",
+    "korean_pron": "취 펑요우 전머 저우?",
+    "korean": "친구(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 366,
+    "hanzi": "去老师怎么走？",
+    "pinyin": "qù lǎoshī zěnme zǒu?",
+    "korean_pron": "취 라오스 전머 저우?",
+    "korean": "선생님(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 367,
+    "hanzi": "去手机怎么走？",
+    "pinyin": "qù shǒujī zěnme zǒu?",
+    "korean_pron": "취 서우지 전머 저우?",
+    "korean": "휴대폰(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 368,
+    "hanzi": "去地图怎么走？",
+    "pinyin": "qù dìtú zěnme zǒu?",
+    "korean_pron": "취 디투 전머 저우?",
+    "korean": "지도(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 369,
+    "hanzi": "去菜单怎么走？",
+    "pinyin": "qù càidān zěnme zǒu?",
+    "korean_pron": "취 차이단 전머 저우?",
+    "korean": "메뉴(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 370,
+    "hanzi": "去票怎么走？",
+    "pinyin": "qù piào zěnme zǒu?",
+    "korean_pron": "취 퍄오 전머 저우?",
+    "korean": "표(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 371,
+    "hanzi": "去房间怎么走？",
+    "pinyin": "qù fángjiān zěnme zǒu?",
+    "korean_pron": "취 팡지앤 전머 저우?",
+    "korean": "방(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 372,
+    "hanzi": "去药怎么走？",
+    "pinyin": "qù yào zěnme zǒu?",
+    "korean_pron": "취 야오 전머 저우?",
+    "korean": "약(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 373,
+    "hanzi": "去时间怎么走？",
+    "pinyin": "qù shíjiān zěnme zǒu?",
+    "korean_pron": "취 스지앤 전머 저우?",
+    "korean": "시간(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 374,
+    "hanzi": "去中文怎么走？",
+    "pinyin": "qù Zhōngwén zěnme zǒu?",
+    "korean_pron": "취 중원 전머 저우?",
+    "korean": "중국어(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 375,
+    "hanzi": "去韩语怎么走？",
+    "pinyin": "qù Hányǔ zěnme zǒu?",
+    "korean_pron": "취 한위 전머 저우?",
+    "korean": "한국어(으)로 어떻게 가나요?"
+  },
+  {
+    "id": 376,
+    "hanzi": "我想预约咖啡。",
+    "pinyin": "wǒ xiǎng yùyuē kāfēi.",
+    "korean_pron": "워 시앙 위웨 카페이.",
+    "korean": "저는 커피를 예약하고 싶어요."
+  },
+  {
+    "id": 377,
+    "hanzi": "我想预约茶。",
+    "pinyin": "wǒ xiǎng yùyuē chá.",
+    "korean_pron": "워 시앙 위웨 차.",
+    "korean": "저는 차를 예약하고 싶어요."
+  },
+  {
+    "id": 378,
+    "hanzi": "我想预约水。",
+    "pinyin": "wǒ xiǎng yùyuē shuǐ.",
+    "korean_pron": "워 시앙 위웨 쉐이.",
+    "korean": "저는 물을 예약하고 싶어요."
+  },
+  {
+    "id": 379,
+    "hanzi": "我想预约米饭。",
+    "pinyin": "wǒ xiǎng yùyuē mǐfàn.",
+    "korean_pron": "워 시앙 위웨 미판.",
+    "korean": "저는 밥을 예약하고 싶어요."
+  },
+  {
+    "id": 380,
+    "hanzi": "我想预约面条。",
+    "pinyin": "wǒ xiǎng yùyuē miàntiáo.",
+    "korean_pron": "워 시앙 위웨 몐탸오.",
+    "korean": "저는 면을 예약하고 싶어요."
+  },
+  {
+    "id": 381,
+    "hanzi": "我想预约地铁。",
+    "pinyin": "wǒ xiǎng yùyuē dìtiě.",
+    "korean_pron": "워 시앙 위웨 디톄.",
+    "korean": "저는 지하철을 예약하고 싶어요."
+  },
+  {
+    "id": 382,
+    "hanzi": "我想预约出租车。",
+    "pinyin": "wǒ xiǎng yùyuē chūzūchē.",
+    "korean_pron": "워 시앙 위웨 추주처.",
+    "korean": "저는 택시를 예약하고 싶어요."
+  },
+  {
+    "id": 383,
+    "hanzi": "我想预约公交车。",
+    "pinyin": "wǒ xiǎng yùyuē gōngjiāochē.",
+    "korean_pron": "워 시앙 위웨 공자오처.",
+    "korean": "저는 버스를 예약하고 싶어요."
+  },
+  {
+    "id": 384,
+    "hanzi": "我想预约酒店。",
+    "pinyin": "wǒ xiǎng yùyuē jiǔdiàn.",
+    "korean_pron": "워 시앙 위웨 지우뎬.",
+    "korean": "저는 호텔을 예약하고 싶어요."
+  },
+  {
+    "id": 385,
+    "hanzi": "我想预约车站。",
+    "pinyin": "wǒ xiǎng yùyuē chēzhàn.",
+    "korean_pron": "워 시앙 위웨 처잔.",
+    "korean": "저는 역을 예약하고 싶어요."
+  },
+  {
+    "id": 386,
+    "hanzi": "我想预约机场。",
+    "pinyin": "wǒ xiǎng yùyuē jīchǎng.",
+    "korean_pron": "워 시앙 위웨 지창.",
+    "korean": "저는 공항을 예약하고 싶어요."
+  },
+  {
+    "id": 387,
+    "hanzi": "我想预约商店。",
+    "pinyin": "wǒ xiǎng yùyuē shāngdiàn.",
+    "korean_pron": "워 시앙 위웨 상뎬.",
+    "korean": "저는 가게를 예약하고 싶어요."
+  },
+  {
+    "id": 388,
+    "hanzi": "我想预约医院。",
+    "pinyin": "wǒ xiǎng yùyuē yīyuàn.",
+    "korean_pron": "워 시앙 위웨 이위엔.",
+    "korean": "저는 병원을 예약하고 싶어요."
+  },
+  {
+    "id": 389,
+    "hanzi": "我想预约厕所。",
+    "pinyin": "wǒ xiǎng yùyuē cèsuǒ.",
+    "korean_pron": "워 시앙 위웨 처쒀.",
+    "korean": "저는 화장실을 예약하고 싶어요."
+  },
+  {
+    "id": 390,
+    "hanzi": "我想预约朋友。",
+    "pinyin": "wǒ xiǎng yùyuē péngyou.",
+    "korean_pron": "워 시앙 위웨 펑요우.",
+    "korean": "저는 친구를 예약하고 싶어요."
+  },
+  {
+    "id": 391,
+    "hanzi": "我想预约老师。",
+    "pinyin": "wǒ xiǎng yùyuē lǎoshī.",
+    "korean_pron": "워 시앙 위웨 라오스.",
+    "korean": "저는 선생님을 예약하고 싶어요."
+  },
+  {
+    "id": 392,
+    "hanzi": "我想预约手机。",
+    "pinyin": "wǒ xiǎng yùyuē shǒujī.",
+    "korean_pron": "워 시앙 위웨 서우지.",
+    "korean": "저는 휴대폰을 예약하고 싶어요."
+  },
+  {
+    "id": 393,
+    "hanzi": "我想预约地图。",
+    "pinyin": "wǒ xiǎng yùyuē dìtú.",
+    "korean_pron": "워 시앙 위웨 디투.",
+    "korean": "저는 지도를 예약하고 싶어요."
+  },
+  {
+    "id": 394,
+    "hanzi": "我想预约菜单。",
+    "pinyin": "wǒ xiǎng yùyuē càidān.",
+    "korean_pron": "워 시앙 위웨 차이단.",
+    "korean": "저는 메뉴를 예약하고 싶어요."
+  },
+  {
+    "id": 395,
+    "hanzi": "我想预约票。",
+    "pinyin": "wǒ xiǎng yùyuē piào.",
+    "korean_pron": "워 시앙 위웨 퍄오.",
+    "korean": "저는 표를 예약하고 싶어요."
+  },
+  {
+    "id": 396,
+    "hanzi": "我想预约房间。",
+    "pinyin": "wǒ xiǎng yùyuē fángjiān.",
+    "korean_pron": "워 시앙 위웨 팡지앤.",
+    "korean": "저는 방을 예약하고 싶어요."
+  },
+  {
+    "id": 397,
+    "hanzi": "我想预约药。",
+    "pinyin": "wǒ xiǎng yùyuē yào.",
+    "korean_pron": "워 시앙 위웨 야오.",
+    "korean": "저는 약을 예약하고 싶어요."
+  },
+  {
+    "id": 398,
+    "hanzi": "我想预约时间。",
+    "pinyin": "wǒ xiǎng yùyuē shíjiān.",
+    "korean_pron": "워 시앙 위웨 스지앤.",
+    "korean": "저는 시간을 예약하고 싶어요."
+  },
+  {
+    "id": 399,
+    "hanzi": "我想预约中文。",
+    "pinyin": "wǒ xiǎng yùyuē Zhōngwén.",
+    "korean_pron": "워 시앙 위웨 중원.",
+    "korean": "저는 중국어를 예약하고 싶어요."
+  },
+  {
+    "id": 400,
+    "hanzi": "我想预约韩语。",
+    "pinyin": "wǒ xiǎng yùyuē Hányǔ.",
+    "korean_pron": "워 시앙 위웨 한위.",
+    "korean": "저는 한국어를 예약하고 싶어요."
+  },
+  {
+    "id": 401,
+    "hanzi": "我们在咖啡见面吧。",
+    "pinyin": "wǒmen zài kāfēi jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 카페이 지앤미앤 바.",
+    "korean": "우리 커피에서 만나요."
+  },
+  {
+    "id": 402,
+    "hanzi": "我们在茶见面吧。",
+    "pinyin": "wǒmen zài chá jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 차 지앤미앤 바.",
+    "korean": "우리 차에서 만나요."
+  },
+  {
+    "id": 403,
+    "hanzi": "我们在水见面吧。",
+    "pinyin": "wǒmen zài shuǐ jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 쉐이 지앤미앤 바.",
+    "korean": "우리 물에서 만나요."
+  },
+  {
+    "id": 404,
+    "hanzi": "我们在米饭见面吧。",
+    "pinyin": "wǒmen zài mǐfàn jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 미판 지앤미앤 바.",
+    "korean": "우리 밥에서 만나요."
+  },
+  {
+    "id": 405,
+    "hanzi": "我们在面条见面吧。",
+    "pinyin": "wǒmen zài miàntiáo jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 몐탸오 지앤미앤 바.",
+    "korean": "우리 면에서 만나요."
+  },
+  {
+    "id": 406,
+    "hanzi": "我们在地铁见面吧。",
+    "pinyin": "wǒmen zài dìtiě jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 디톄 지앤미앤 바.",
+    "korean": "우리 지하철에서 만나요."
+  },
+  {
+    "id": 407,
+    "hanzi": "我们在出租车见面吧。",
+    "pinyin": "wǒmen zài chūzūchē jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 추주처 지앤미앤 바.",
+    "korean": "우리 택시에서 만나요."
+  },
+  {
+    "id": 408,
+    "hanzi": "我们在公交车见面吧。",
+    "pinyin": "wǒmen zài gōngjiāochē jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 공자오처 지앤미앤 바.",
+    "korean": "우리 버스에서 만나요."
+  },
+  {
+    "id": 409,
+    "hanzi": "我们在酒店见面吧。",
+    "pinyin": "wǒmen zài jiǔdiàn jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 지우뎬 지앤미앤 바.",
+    "korean": "우리 호텔에서 만나요."
+  },
+  {
+    "id": 410,
+    "hanzi": "我们在车站见面吧。",
+    "pinyin": "wǒmen zài chēzhàn jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 처잔 지앤미앤 바.",
+    "korean": "우리 역에서 만나요."
+  },
+  {
+    "id": 411,
+    "hanzi": "我们在机场见面吧。",
+    "pinyin": "wǒmen zài jīchǎng jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 지창 지앤미앤 바.",
+    "korean": "우리 공항에서 만나요."
+  },
+  {
+    "id": 412,
+    "hanzi": "我们在商店见面吧。",
+    "pinyin": "wǒmen zài shāngdiàn jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 상뎬 지앤미앤 바.",
+    "korean": "우리 가게에서 만나요."
+  },
+  {
+    "id": 413,
+    "hanzi": "我们在医院见面吧。",
+    "pinyin": "wǒmen zài yīyuàn jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 이위엔 지앤미앤 바.",
+    "korean": "우리 병원에서 만나요."
+  },
+  {
+    "id": 414,
+    "hanzi": "我们在厕所见面吧。",
+    "pinyin": "wǒmen zài cèsuǒ jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 처쒀 지앤미앤 바.",
+    "korean": "우리 화장실에서 만나요."
+  },
+  {
+    "id": 415,
+    "hanzi": "我们在朋友见面吧。",
+    "pinyin": "wǒmen zài péngyou jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 펑요우 지앤미앤 바.",
+    "korean": "우리 친구에서 만나요."
+  },
+  {
+    "id": 416,
+    "hanzi": "我们在老师见面吧。",
+    "pinyin": "wǒmen zài lǎoshī jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 라오스 지앤미앤 바.",
+    "korean": "우리 선생님에서 만나요."
+  },
+  {
+    "id": 417,
+    "hanzi": "我们在手机见面吧。",
+    "pinyin": "wǒmen zài shǒujī jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 서우지 지앤미앤 바.",
+    "korean": "우리 휴대폰에서 만나요."
+  },
+  {
+    "id": 418,
+    "hanzi": "我们在地图见面吧。",
+    "pinyin": "wǒmen zài dìtú jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 디투 지앤미앤 바.",
+    "korean": "우리 지도에서 만나요."
+  },
+  {
+    "id": 419,
+    "hanzi": "我们在菜单见面吧。",
+    "pinyin": "wǒmen zài càidān jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 차이단 지앤미앤 바.",
+    "korean": "우리 메뉴에서 만나요."
+  },
+  {
+    "id": 420,
+    "hanzi": "我们在票见面吧。",
+    "pinyin": "wǒmen zài piào jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 퍄오 지앤미앤 바.",
+    "korean": "우리 표에서 만나요."
+  },
+  {
+    "id": 421,
+    "hanzi": "我们在房间见面吧。",
+    "pinyin": "wǒmen zài fángjiān jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 팡지앤 지앤미앤 바.",
+    "korean": "우리 방에서 만나요."
+  },
+  {
+    "id": 422,
+    "hanzi": "我们在药见面吧。",
+    "pinyin": "wǒmen zài yào jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 야오 지앤미앤 바.",
+    "korean": "우리 약에서 만나요."
+  },
+  {
+    "id": 423,
+    "hanzi": "我们在时间见面吧。",
+    "pinyin": "wǒmen zài shíjiān jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 스지앤 지앤미앤 바.",
+    "korean": "우리 시간에서 만나요."
+  },
+  {
+    "id": 424,
+    "hanzi": "我们在中文见面吧。",
+    "pinyin": "wǒmen zài Zhōngwén jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 중원 지앤미앤 바.",
+    "korean": "우리 중국어에서 만나요."
+  },
+  {
+    "id": 425,
+    "hanzi": "我们在韩语见面吧。",
+    "pinyin": "wǒmen zài Hányǔ jiànmiàn ba.",
+    "korean_pron": "워먼 짜이 한위 지앤미앤 바.",
+    "korean": "우리 한국어에서 만나요."
+  },
+  {
+    "id": 426,
+    "hanzi": "我先去咖啡。",
+    "pinyin": "wǒ xiān qù kāfēi.",
+    "korean_pron": "워 시앤 취 카페이.",
+    "korean": "저는 먼저 커피에 갈게요."
+  },
+  {
+    "id": 427,
+    "hanzi": "我先去茶。",
+    "pinyin": "wǒ xiān qù chá.",
+    "korean_pron": "워 시앤 취 차.",
+    "korean": "저는 먼저 차에 갈게요."
+  },
+  {
+    "id": 428,
+    "hanzi": "我先去水。",
+    "pinyin": "wǒ xiān qù shuǐ.",
+    "korean_pron": "워 시앤 취 쉐이.",
+    "korean": "저는 먼저 물에 갈게요."
+  },
+  {
+    "id": 429,
+    "hanzi": "我先去米饭。",
+    "pinyin": "wǒ xiān qù mǐfàn.",
+    "korean_pron": "워 시앤 취 미판.",
+    "korean": "저는 먼저 밥에 갈게요."
+  },
+  {
+    "id": 430,
+    "hanzi": "我先去面条。",
+    "pinyin": "wǒ xiān qù miàntiáo.",
+    "korean_pron": "워 시앤 취 몐탸오.",
+    "korean": "저는 먼저 면에 갈게요."
+  },
+  {
+    "id": 431,
+    "hanzi": "我先去地铁。",
+    "pinyin": "wǒ xiān qù dìtiě.",
+    "korean_pron": "워 시앤 취 디톄.",
+    "korean": "저는 먼저 지하철에 갈게요."
+  },
+  {
+    "id": 432,
+    "hanzi": "我先去出租车。",
+    "pinyin": "wǒ xiān qù chūzūchē.",
+    "korean_pron": "워 시앤 취 추주처.",
+    "korean": "저는 먼저 택시에 갈게요."
+  },
+  {
+    "id": 433,
+    "hanzi": "我先去公交车。",
+    "pinyin": "wǒ xiān qù gōngjiāochē.",
+    "korean_pron": "워 시앤 취 공자오처.",
+    "korean": "저는 먼저 버스에 갈게요."
+  },
+  {
+    "id": 434,
+    "hanzi": "我先去酒店。",
+    "pinyin": "wǒ xiān qù jiǔdiàn.",
+    "korean_pron": "워 시앤 취 지우뎬.",
+    "korean": "저는 먼저 호텔에 갈게요."
+  },
+  {
+    "id": 435,
+    "hanzi": "我先去车站。",
+    "pinyin": "wǒ xiān qù chēzhàn.",
+    "korean_pron": "워 시앤 취 처잔.",
+    "korean": "저는 먼저 역에 갈게요."
+  },
+  {
+    "id": 436,
+    "hanzi": "我先去机场。",
+    "pinyin": "wǒ xiān qù jīchǎng.",
+    "korean_pron": "워 시앤 취 지창.",
+    "korean": "저는 먼저 공항에 갈게요."
+  },
+  {
+    "id": 437,
+    "hanzi": "我先去商店。",
+    "pinyin": "wǒ xiān qù shāngdiàn.",
+    "korean_pron": "워 시앤 취 상뎬.",
+    "korean": "저는 먼저 가게에 갈게요."
+  },
+  {
+    "id": 438,
+    "hanzi": "我先去医院。",
+    "pinyin": "wǒ xiān qù yīyuàn.",
+    "korean_pron": "워 시앤 취 이위엔.",
+    "korean": "저는 먼저 병원에 갈게요."
+  },
+  {
+    "id": 439,
+    "hanzi": "我先去厕所。",
+    "pinyin": "wǒ xiān qù cèsuǒ.",
+    "korean_pron": "워 시앤 취 처쒀.",
+    "korean": "저는 먼저 화장실에 갈게요."
+  },
+  {
+    "id": 440,
+    "hanzi": "我先去朋友。",
+    "pinyin": "wǒ xiān qù péngyou.",
+    "korean_pron": "워 시앤 취 펑요우.",
+    "korean": "저는 먼저 친구에 갈게요."
+  },
+  {
+    "id": 441,
+    "hanzi": "我先去老师。",
+    "pinyin": "wǒ xiān qù lǎoshī.",
+    "korean_pron": "워 시앤 취 라오스.",
+    "korean": "저는 먼저 선생님에 갈게요."
+  },
+  {
+    "id": 442,
+    "hanzi": "我先去手机。",
+    "pinyin": "wǒ xiān qù shǒujī.",
+    "korean_pron": "워 시앤 취 서우지.",
+    "korean": "저는 먼저 휴대폰에 갈게요."
+  },
+  {
+    "id": 443,
+    "hanzi": "我先去地图。",
+    "pinyin": "wǒ xiān qù dìtú.",
+    "korean_pron": "워 시앤 취 디투.",
+    "korean": "저는 먼저 지도에 갈게요."
+  },
+  {
+    "id": 444,
+    "hanzi": "我先去菜单。",
+    "pinyin": "wǒ xiān qù càidān.",
+    "korean_pron": "워 시앤 취 차이단.",
+    "korean": "저는 먼저 메뉴에 갈게요."
+  },
+  {
+    "id": 445,
+    "hanzi": "我先去票。",
+    "pinyin": "wǒ xiān qù piào.",
+    "korean_pron": "워 시앤 취 퍄오.",
+    "korean": "저는 먼저 표에 갈게요."
+  },
+  {
+    "id": 446,
+    "hanzi": "我先去房间。",
+    "pinyin": "wǒ xiān qù fángjiān.",
+    "korean_pron": "워 시앤 취 팡지앤.",
+    "korean": "저는 먼저 방에 갈게요."
+  },
+  {
+    "id": 447,
+    "hanzi": "我先去药。",
+    "pinyin": "wǒ xiān qù yào.",
+    "korean_pron": "워 시앤 취 야오.",
+    "korean": "저는 먼저 약에 갈게요."
+  },
+  {
+    "id": 448,
+    "hanzi": "我先去时间。",
+    "pinyin": "wǒ xiān qù shíjiān.",
+    "korean_pron": "워 시앤 취 스지앤.",
+    "korean": "저는 먼저 시간에 갈게요."
+  },
+  {
+    "id": 449,
+    "hanzi": "我先去中文。",
+    "pinyin": "wǒ xiān qù Zhōngwén.",
+    "korean_pron": "워 시앤 취 중원.",
+    "korean": "저는 먼저 중국어에 갈게요."
+  },
+  {
+    "id": 450,
+    "hanzi": "我先去韩语。",
+    "pinyin": "wǒ xiān qù Hányǔ.",
+    "korean_pron": "워 시앤 취 한위.",
+    "korean": "저는 먼저 한국어에 갈게요."
+  },
+  {
+    "id": 451,
+    "hanzi": "我已经到了咖啡。",
+    "pinyin": "wǒ yǐjīng dào le kāfēi.",
+    "korean_pron": "워 이지잉 따오 러 카페이.",
+    "korean": "저는 이미 커피에 도착했어요."
+  },
+  {
+    "id": 452,
+    "hanzi": "我已经到了茶。",
+    "pinyin": "wǒ yǐjīng dào le chá.",
+    "korean_pron": "워 이지잉 따오 러 차.",
+    "korean": "저는 이미 차에 도착했어요."
+  },
+  {
+    "id": 453,
+    "hanzi": "我已经到了水。",
+    "pinyin": "wǒ yǐjīng dào le shuǐ.",
+    "korean_pron": "워 이지잉 따오 러 쉐이.",
+    "korean": "저는 이미 물에 도착했어요."
+  },
+  {
+    "id": 454,
+    "hanzi": "我已经到了米饭。",
+    "pinyin": "wǒ yǐjīng dào le mǐfàn.",
+    "korean_pron": "워 이지잉 따오 러 미판.",
+    "korean": "저는 이미 밥에 도착했어요."
+  },
+  {
+    "id": 455,
+    "hanzi": "我已经到了面条。",
+    "pinyin": "wǒ yǐjīng dào le miàntiáo.",
+    "korean_pron": "워 이지잉 따오 러 몐탸오.",
+    "korean": "저는 이미 면에 도착했어요."
+  },
+  {
+    "id": 456,
+    "hanzi": "我已经到了地铁。",
+    "pinyin": "wǒ yǐjīng dào le dìtiě.",
+    "korean_pron": "워 이지잉 따오 러 디톄.",
+    "korean": "저는 이미 지하철에 도착했어요."
+  },
+  {
+    "id": 457,
+    "hanzi": "我已经到了出租车。",
+    "pinyin": "wǒ yǐjīng dào le chūzūchē.",
+    "korean_pron": "워 이지잉 따오 러 추주처.",
+    "korean": "저는 이미 택시에 도착했어요."
+  },
+  {
+    "id": 458,
+    "hanzi": "我已经到了公交车。",
+    "pinyin": "wǒ yǐjīng dào le gōngjiāochē.",
+    "korean_pron": "워 이지잉 따오 러 공자오처.",
+    "korean": "저는 이미 버스에 도착했어요."
+  },
+  {
+    "id": 459,
+    "hanzi": "我已经到了酒店。",
+    "pinyin": "wǒ yǐjīng dào le jiǔdiàn.",
+    "korean_pron": "워 이지잉 따오 러 지우뎬.",
+    "korean": "저는 이미 호텔에 도착했어요."
+  },
+  {
+    "id": 460,
+    "hanzi": "我已经到了车站。",
+    "pinyin": "wǒ yǐjīng dào le chēzhàn.",
+    "korean_pron": "워 이지잉 따오 러 처잔.",
+    "korean": "저는 이미 역에 도착했어요."
+  },
+  {
+    "id": 461,
+    "hanzi": "我已经到了机场。",
+    "pinyin": "wǒ yǐjīng dào le jīchǎng.",
+    "korean_pron": "워 이지잉 따오 러 지창.",
+    "korean": "저는 이미 공항에 도착했어요."
+  },
+  {
+    "id": 462,
+    "hanzi": "我已经到了商店。",
+    "pinyin": "wǒ yǐjīng dào le shāngdiàn.",
+    "korean_pron": "워 이지잉 따오 러 상뎬.",
+    "korean": "저는 이미 가게에 도착했어요."
+  },
+  {
+    "id": 463,
+    "hanzi": "我已经到了医院。",
+    "pinyin": "wǒ yǐjīng dào le yīyuàn.",
+    "korean_pron": "워 이지잉 따오 러 이위엔.",
+    "korean": "저는 이미 병원에 도착했어요."
+  },
+  {
+    "id": 464,
+    "hanzi": "我已经到了厕所。",
+    "pinyin": "wǒ yǐjīng dào le cèsuǒ.",
+    "korean_pron": "워 이지잉 따오 러 처쒀.",
+    "korean": "저는 이미 화장실에 도착했어요."
+  },
+  {
+    "id": 465,
+    "hanzi": "我已经到了朋友。",
+    "pinyin": "wǒ yǐjīng dào le péngyou.",
+    "korean_pron": "워 이지잉 따오 러 펑요우.",
+    "korean": "저는 이미 친구에 도착했어요."
+  },
+  {
+    "id": 466,
+    "hanzi": "我已经到了老师。",
+    "pinyin": "wǒ yǐjīng dào le lǎoshī.",
+    "korean_pron": "워 이지잉 따오 러 라오스.",
+    "korean": "저는 이미 선생님에 도착했어요."
+  },
+  {
+    "id": 467,
+    "hanzi": "我已经到了手机。",
+    "pinyin": "wǒ yǐjīng dào le shǒujī.",
+    "korean_pron": "워 이지잉 따오 러 서우지.",
+    "korean": "저는 이미 휴대폰에 도착했어요."
+  },
+  {
+    "id": 468,
+    "hanzi": "我已经到了地图。",
+    "pinyin": "wǒ yǐjīng dào le dìtú.",
+    "korean_pron": "워 이지잉 따오 러 디투.",
+    "korean": "저는 이미 지도에 도착했어요."
+  },
+  {
+    "id": 469,
+    "hanzi": "我已经到了菜单。",
+    "pinyin": "wǒ yǐjīng dào le càidān.",
+    "korean_pron": "워 이지잉 따오 러 차이단.",
+    "korean": "저는 이미 메뉴에 도착했어요."
+  },
+  {
+    "id": 470,
+    "hanzi": "我已经到了票。",
+    "pinyin": "wǒ yǐjīng dào le piào.",
+    "korean_pron": "워 이지잉 따오 러 퍄오.",
+    "korean": "저는 이미 표에 도착했어요."
+  },
+  {
+    "id": 471,
+    "hanzi": "我已经到了房间。",
+    "pinyin": "wǒ yǐjīng dào le fángjiān.",
+    "korean_pron": "워 이지잉 따오 러 팡지앤.",
+    "korean": "저는 이미 방에 도착했어요."
+  },
+  {
+    "id": 472,
+    "hanzi": "我已经到了药。",
+    "pinyin": "wǒ yǐjīng dào le yào.",
+    "korean_pron": "워 이지잉 따오 러 야오.",
+    "korean": "저는 이미 약에 도착했어요."
+  },
+  {
+    "id": 473,
+    "hanzi": "我已经到了时间。",
+    "pinyin": "wǒ yǐjīng dào le shíjiān.",
+    "korean_pron": "워 이지잉 따오 러 스지앤.",
+    "korean": "저는 이미 시간에 도착했어요."
+  },
+  {
+    "id": 474,
+    "hanzi": "我已经到了中文。",
+    "pinyin": "wǒ yǐjīng dào le Zhōngwén.",
+    "korean_pron": "워 이지잉 따오 러 중원.",
+    "korean": "저는 이미 중국어에 도착했어요."
+  },
+  {
+    "id": 475,
+    "hanzi": "我已经到了韩语。",
+    "pinyin": "wǒ yǐjīng dào le Hányǔ.",
+    "korean_pron": "워 이지잉 따오 러 한위.",
+    "korean": "저는 이미 한국어에 도착했어요."
+  },
+  {
+    "id": 476,
+    "hanzi": "我马上到咖啡。",
+    "pinyin": "wǒ mǎshàng dào kāfēi.",
+    "korean_pron": "워 마상 따오 카페이.",
+    "korean": "곧 커피에 도착해요."
+  },
+  {
+    "id": 477,
+    "hanzi": "我马上到茶。",
+    "pinyin": "wǒ mǎshàng dào chá.",
+    "korean_pron": "워 마상 따오 차.",
+    "korean": "곧 차에 도착해요."
+  },
+  {
+    "id": 478,
+    "hanzi": "我马上到水。",
+    "pinyin": "wǒ mǎshàng dào shuǐ.",
+    "korean_pron": "워 마상 따오 쉐이.",
+    "korean": "곧 물에 도착해요."
+  },
+  {
+    "id": 479,
+    "hanzi": "我马上到米饭。",
+    "pinyin": "wǒ mǎshàng dào mǐfàn.",
+    "korean_pron": "워 마상 따오 미판.",
+    "korean": "곧 밥에 도착해요."
+  },
+  {
+    "id": 480,
+    "hanzi": "我马上到面条。",
+    "pinyin": "wǒ mǎshàng dào miàntiáo.",
+    "korean_pron": "워 마상 따오 몐탸오.",
+    "korean": "곧 면에 도착해요."
+  },
+  {
+    "id": 481,
+    "hanzi": "我马上到地铁。",
+    "pinyin": "wǒ mǎshàng dào dìtiě.",
+    "korean_pron": "워 마상 따오 디톄.",
+    "korean": "곧 지하철에 도착해요."
+  },
+  {
+    "id": 482,
+    "hanzi": "我马上到出租车。",
+    "pinyin": "wǒ mǎshàng dào chūzūchē.",
+    "korean_pron": "워 마상 따오 추주처.",
+    "korean": "곧 택시에 도착해요."
+  },
+  {
+    "id": 483,
+    "hanzi": "我马上到公交车。",
+    "pinyin": "wǒ mǎshàng dào gōngjiāochē.",
+    "korean_pron": "워 마상 따오 공자오처.",
+    "korean": "곧 버스에 도착해요."
+  },
+  {
+    "id": 484,
+    "hanzi": "我马上到酒店。",
+    "pinyin": "wǒ mǎshàng dào jiǔdiàn.",
+    "korean_pron": "워 마상 따오 지우뎬.",
+    "korean": "곧 호텔에 도착해요."
+  },
+  {
+    "id": 485,
+    "hanzi": "我马上到车站。",
+    "pinyin": "wǒ mǎshàng dào chēzhàn.",
+    "korean_pron": "워 마상 따오 처잔.",
+    "korean": "곧 역에 도착해요."
+  },
+  {
+    "id": 486,
+    "hanzi": "我马上到机场。",
+    "pinyin": "wǒ mǎshàng dào jīchǎng.",
+    "korean_pron": "워 마상 따오 지창.",
+    "korean": "곧 공항에 도착해요."
+  },
+  {
+    "id": 487,
+    "hanzi": "我马上到商店。",
+    "pinyin": "wǒ mǎshàng dào shāngdiàn.",
+    "korean_pron": "워 마상 따오 상뎬.",
+    "korean": "곧 가게에 도착해요."
+  },
+  {
+    "id": 488,
+    "hanzi": "我马上到医院。",
+    "pinyin": "wǒ mǎshàng dào yīyuàn.",
+    "korean_pron": "워 마상 따오 이위엔.",
+    "korean": "곧 병원에 도착해요."
+  },
+  {
+    "id": 489,
+    "hanzi": "我马上到厕所。",
+    "pinyin": "wǒ mǎshàng dào cèsuǒ.",
+    "korean_pron": "워 마상 따오 처쒀.",
+    "korean": "곧 화장실에 도착해요."
+  },
+  {
+    "id": 490,
+    "hanzi": "我马上到朋友。",
+    "pinyin": "wǒ mǎshàng dào péngyou.",
+    "korean_pron": "워 마상 따오 펑요우.",
+    "korean": "곧 친구에 도착해요."
+  },
+  {
+    "id": 491,
+    "hanzi": "我马上到老师。",
+    "pinyin": "wǒ mǎshàng dào lǎoshī.",
+    "korean_pron": "워 마상 따오 라오스.",
+    "korean": "곧 선생님에 도착해요."
+  },
+  {
+    "id": 492,
+    "hanzi": "我马上到手机。",
+    "pinyin": "wǒ mǎshàng dào shǒujī.",
+    "korean_pron": "워 마상 따오 서우지.",
+    "korean": "곧 휴대폰에 도착해요."
+  },
+  {
+    "id": 493,
+    "hanzi": "我马上到地图。",
+    "pinyin": "wǒ mǎshàng dào dìtú.",
+    "korean_pron": "워 마상 따오 디투.",
+    "korean": "곧 지도에 도착해요."
+  },
+  {
+    "id": 494,
+    "hanzi": "我马上到菜单。",
+    "pinyin": "wǒ mǎshàng dào càidān.",
+    "korean_pron": "워 마상 따오 차이단.",
+    "korean": "곧 메뉴에 도착해요."
+  },
+  {
+    "id": 495,
+    "hanzi": "我马上到票。",
+    "pinyin": "wǒ mǎshàng dào piào.",
+    "korean_pron": "워 마상 따오 퍄오.",
+    "korean": "곧 표에 도착해요."
+  },
+  {
+    "id": 496,
+    "hanzi": "我马上到房间。",
+    "pinyin": "wǒ mǎshàng dào fángjiān.",
+    "korean_pron": "워 마상 따오 팡지앤.",
+    "korean": "곧 방에 도착해요."
+  },
+  {
+    "id": 497,
+    "hanzi": "我马上到药。",
+    "pinyin": "wǒ mǎshàng dào yào.",
+    "korean_pron": "워 마상 따오 야오.",
+    "korean": "곧 약에 도착해요."
+  },
+  {
+    "id": 498,
+    "hanzi": "我马上到时间。",
+    "pinyin": "wǒ mǎshàng dào shíjiān.",
+    "korean_pron": "워 마상 따오 스지앤.",
+    "korean": "곧 시간에 도착해요."
+  },
+  {
+    "id": 499,
+    "hanzi": "我马上到中文。",
+    "pinyin": "wǒ mǎshàng dào Zhōngwén.",
+    "korean_pron": "워 마상 따오 중원.",
+    "korean": "곧 중국어에 도착해요."
+  },
+  {
+    "id": 500,
+    "hanzi": "我马上到韩语。",
+    "pinyin": "wǒ mǎshàng dào Hányǔ.",
+    "korean_pron": "워 마상 따오 한위.",
+    "korean": "곧 한국어에 도착해요."
+  },
+  {
+    "id": 501,
+    "hanzi": "今天的咖啡很好。",
+    "pinyin": "jīntiān de kāfēi hěn hǎo.",
+    "korean_pron": "진톈 더 카페이 헌 하오.",
+    "korean": "오늘 커피는 아주 좋아요."
+  },
+  {
+    "id": 502,
+    "hanzi": "今天的茶很好。",
+    "pinyin": "jīntiān de chá hěn hǎo.",
+    "korean_pron": "진톈 더 차 헌 하오.",
+    "korean": "오늘 차는 아주 좋아요."
+  },
+  {
+    "id": 503,
+    "hanzi": "今天的水很好。",
+    "pinyin": "jīntiān de shuǐ hěn hǎo.",
+    "korean_pron": "진톈 더 쉐이 헌 하오.",
+    "korean": "오늘 물은 아주 좋아요."
+  },
+  {
+    "id": 504,
+    "hanzi": "今天的米饭很好。",
+    "pinyin": "jīntiān de mǐfàn hěn hǎo.",
+    "korean_pron": "진톈 더 미판 헌 하오.",
+    "korean": "오늘 밥은 아주 좋아요."
+  },
+  {
+    "id": 505,
+    "hanzi": "今天的面条很好。",
+    "pinyin": "jīntiān de miàntiáo hěn hǎo.",
+    "korean_pron": "진톈 더 몐탸오 헌 하오.",
+    "korean": "오늘 면은 아주 좋아요."
+  },
+  {
+    "id": 506,
+    "hanzi": "今天的地铁很好。",
+    "pinyin": "jīntiān de dìtiě hěn hǎo.",
+    "korean_pron": "진톈 더 디톄 헌 하오.",
+    "korean": "오늘 지하철은 아주 좋아요."
+  },
+  {
+    "id": 507,
+    "hanzi": "今天的出租车很好。",
+    "pinyin": "jīntiān de chūzūchē hěn hǎo.",
+    "korean_pron": "진톈 더 추주처 헌 하오.",
+    "korean": "오늘 택시는 아주 좋아요."
+  },
+  {
+    "id": 508,
+    "hanzi": "今天的公交车很好。",
+    "pinyin": "jīntiān de gōngjiāochē hěn hǎo.",
+    "korean_pron": "진톈 더 공자오처 헌 하오.",
+    "korean": "오늘 버스는 아주 좋아요."
+  },
+  {
+    "id": 509,
+    "hanzi": "今天的酒店很好。",
+    "pinyin": "jīntiān de jiǔdiàn hěn hǎo.",
+    "korean_pron": "진톈 더 지우뎬 헌 하오.",
+    "korean": "오늘 호텔은 아주 좋아요."
+  },
+  {
+    "id": 510,
+    "hanzi": "今天的车站很好。",
+    "pinyin": "jīntiān de chēzhàn hěn hǎo.",
+    "korean_pron": "진톈 더 처잔 헌 하오.",
+    "korean": "오늘 역은 아주 좋아요."
+  },
+  {
+    "id": 511,
+    "hanzi": "今天的机场很好。",
+    "pinyin": "jīntiān de jīchǎng hěn hǎo.",
+    "korean_pron": "진톈 더 지창 헌 하오.",
+    "korean": "오늘 공항은 아주 좋아요."
+  },
+  {
+    "id": 512,
+    "hanzi": "今天的商店很好。",
+    "pinyin": "jīntiān de shāngdiàn hěn hǎo.",
+    "korean_pron": "진톈 더 상뎬 헌 하오.",
+    "korean": "오늘 가게는 아주 좋아요."
+  },
+  {
+    "id": 513,
+    "hanzi": "今天的医院很好。",
+    "pinyin": "jīntiān de yīyuàn hěn hǎo.",
+    "korean_pron": "진톈 더 이위엔 헌 하오.",
+    "korean": "오늘 병원은 아주 좋아요."
+  },
+  {
+    "id": 514,
+    "hanzi": "今天的厕所很好。",
+    "pinyin": "jīntiān de cèsuǒ hěn hǎo.",
+    "korean_pron": "진톈 더 처쒀 헌 하오.",
+    "korean": "오늘 화장실은 아주 좋아요."
+  },
+  {
+    "id": 515,
+    "hanzi": "今天的朋友很好。",
+    "pinyin": "jīntiān de péngyou hěn hǎo.",
+    "korean_pron": "진톈 더 펑요우 헌 하오.",
+    "korean": "오늘 친구는 아주 좋아요."
+  },
+  {
+    "id": 516,
+    "hanzi": "今天的老师很好。",
+    "pinyin": "jīntiān de lǎoshī hěn hǎo.",
+    "korean_pron": "진톈 더 라오스 헌 하오.",
+    "korean": "오늘 선생님은 아주 좋아요."
+  },
+  {
+    "id": 517,
+    "hanzi": "今天的手机很好。",
+    "pinyin": "jīntiān de shǒujī hěn hǎo.",
+    "korean_pron": "진톈 더 서우지 헌 하오.",
+    "korean": "오늘 휴대폰은 아주 좋아요."
+  },
+  {
+    "id": 518,
+    "hanzi": "今天的地图很好。",
+    "pinyin": "jīntiān de dìtú hěn hǎo.",
+    "korean_pron": "진톈 더 디투 헌 하오.",
+    "korean": "오늘 지도는 아주 좋아요."
+  },
+  {
+    "id": 519,
+    "hanzi": "今天的菜单很好。",
+    "pinyin": "jīntiān de càidān hěn hǎo.",
+    "korean_pron": "진톈 더 차이단 헌 하오.",
+    "korean": "오늘 메뉴는 아주 좋아요."
+  },
+  {
+    "id": 520,
+    "hanzi": "今天的票很好。",
+    "pinyin": "jīntiān de piào hěn hǎo.",
+    "korean_pron": "진톈 더 퍄오 헌 하오.",
+    "korean": "오늘 표는 아주 좋아요."
+  },
+  {
+    "id": 521,
+    "hanzi": "今天的房间很好。",
+    "pinyin": "jīntiān de fángjiān hěn hǎo.",
+    "korean_pron": "진톈 더 팡지앤 헌 하오.",
+    "korean": "오늘 방은 아주 좋아요."
+  },
+  {
+    "id": 522,
+    "hanzi": "今天的药很好。",
+    "pinyin": "jīntiān de yào hěn hǎo.",
+    "korean_pron": "진톈 더 야오 헌 하오.",
+    "korean": "오늘 약은 아주 좋아요."
+  },
+  {
+    "id": 523,
+    "hanzi": "今天的时间很好。",
+    "pinyin": "jīntiān de shíjiān hěn hǎo.",
+    "korean_pron": "진톈 더 스지앤 헌 하오.",
+    "korean": "오늘 시간은 아주 좋아요."
+  },
+  {
+    "id": 524,
+    "hanzi": "今天的中文很好。",
+    "pinyin": "jīntiān de Zhōngwén hěn hǎo.",
+    "korean_pron": "진톈 더 중원 헌 하오.",
+    "korean": "오늘 중국어는 아주 좋아요."
+  },
+  {
+    "id": 525,
+    "hanzi": "今天的韩语很好。",
+    "pinyin": "jīntiān de Hányǔ hěn hǎo.",
+    "korean_pron": "진톈 더 한위 헌 하오.",
+    "korean": "오늘 한국어는 아주 좋아요."
+  },
+  {
+    "id": 526,
+    "hanzi": "我不太会用咖啡。",
+    "pinyin": "wǒ bú tài huì yòng kāfēi.",
+    "korean_pron": "워 부 타이 후이 용 카페이.",
+    "korean": "저는 커피를 잘 못 써요."
+  },
+  {
+    "id": 527,
+    "hanzi": "我不太会用茶。",
+    "pinyin": "wǒ bú tài huì yòng chá.",
+    "korean_pron": "워 부 타이 후이 용 차.",
+    "korean": "저는 차를 잘 못 써요."
+  },
+  {
+    "id": 528,
+    "hanzi": "我不太会用水。",
+    "pinyin": "wǒ bú tài huì yòng shuǐ.",
+    "korean_pron": "워 부 타이 후이 용 쉐이.",
+    "korean": "저는 물을 잘 못 써요."
+  },
+  {
+    "id": 529,
+    "hanzi": "我不太会用米饭。",
+    "pinyin": "wǒ bú tài huì yòng mǐfàn.",
+    "korean_pron": "워 부 타이 후이 용 미판.",
+    "korean": "저는 밥을 잘 못 써요."
+  },
+  {
+    "id": 530,
+    "hanzi": "我不太会用面条。",
+    "pinyin": "wǒ bú tài huì yòng miàntiáo.",
+    "korean_pron": "워 부 타이 후이 용 몐탸오.",
+    "korean": "저는 면을 잘 못 써요."
+  },
+  {
+    "id": 531,
+    "hanzi": "我不太会用地铁。",
+    "pinyin": "wǒ bú tài huì yòng dìtiě.",
+    "korean_pron": "워 부 타이 후이 용 디톄.",
+    "korean": "저는 지하철을 잘 못 써요."
+  },
+  {
+    "id": 532,
+    "hanzi": "我不太会用出租车。",
+    "pinyin": "wǒ bú tài huì yòng chūzūchē.",
+    "korean_pron": "워 부 타이 후이 용 추주처.",
+    "korean": "저는 택시를 잘 못 써요."
+  },
+  {
+    "id": 533,
+    "hanzi": "我不太会用公交车。",
+    "pinyin": "wǒ bú tài huì yòng gōngjiāochē.",
+    "korean_pron": "워 부 타이 후이 용 공자오처.",
+    "korean": "저는 버스를 잘 못 써요."
+  },
+  {
+    "id": 534,
+    "hanzi": "我不太会用酒店。",
+    "pinyin": "wǒ bú tài huì yòng jiǔdiàn.",
+    "korean_pron": "워 부 타이 후이 용 지우뎬.",
+    "korean": "저는 호텔을 잘 못 써요."
+  },
+  {
+    "id": 535,
+    "hanzi": "我不太会用车站。",
+    "pinyin": "wǒ bú tài huì yòng chēzhàn.",
+    "korean_pron": "워 부 타이 후이 용 처잔.",
+    "korean": "저는 역을 잘 못 써요."
+  },
+  {
+    "id": 536,
+    "hanzi": "我不太会用机场。",
+    "pinyin": "wǒ bú tài huì yòng jīchǎng.",
+    "korean_pron": "워 부 타이 후이 용 지창.",
+    "korean": "저는 공항을 잘 못 써요."
+  },
+  {
+    "id": 537,
+    "hanzi": "我不太会用商店。",
+    "pinyin": "wǒ bú tài huì yòng shāngdiàn.",
+    "korean_pron": "워 부 타이 후이 용 상뎬.",
+    "korean": "저는 가게를 잘 못 써요."
+  },
+  {
+    "id": 538,
+    "hanzi": "我不太会用医院。",
+    "pinyin": "wǒ bú tài huì yòng yīyuàn.",
+    "korean_pron": "워 부 타이 후이 용 이위엔.",
+    "korean": "저는 병원을 잘 못 써요."
+  },
+  {
+    "id": 539,
+    "hanzi": "我不太会用厕所。",
+    "pinyin": "wǒ bú tài huì yòng cèsuǒ.",
+    "korean_pron": "워 부 타이 후이 용 처쒀.",
+    "korean": "저는 화장실을 잘 못 써요."
+  },
+  {
+    "id": 540,
+    "hanzi": "我不太会用朋友。",
+    "pinyin": "wǒ bú tài huì yòng péngyou.",
+    "korean_pron": "워 부 타이 후이 용 펑요우.",
+    "korean": "저는 친구를 잘 못 써요."
+  },
+  {
+    "id": 541,
+    "hanzi": "我不太会用老师。",
+    "pinyin": "wǒ bú tài huì yòng lǎoshī.",
+    "korean_pron": "워 부 타이 후이 용 라오스.",
+    "korean": "저는 선생님을 잘 못 써요."
+  },
+  {
+    "id": 542,
+    "hanzi": "我不太会用手机。",
+    "pinyin": "wǒ bú tài huì yòng shǒujī.",
+    "korean_pron": "워 부 타이 후이 용 서우지.",
+    "korean": "저는 휴대폰을 잘 못 써요."
+  },
+  {
+    "id": 543,
+    "hanzi": "我不太会用地图。",
+    "pinyin": "wǒ bú tài huì yòng dìtú.",
+    "korean_pron": "워 부 타이 후이 용 디투.",
+    "korean": "저는 지도를 잘 못 써요."
+  },
+  {
+    "id": 544,
+    "hanzi": "我不太会用菜单。",
+    "pinyin": "wǒ bú tài huì yòng càidān.",
+    "korean_pron": "워 부 타이 후이 용 차이단.",
+    "korean": "저는 메뉴를 잘 못 써요."
+  },
+  {
+    "id": 545,
+    "hanzi": "我不太会用票。",
+    "pinyin": "wǒ bú tài huì yòng piào.",
+    "korean_pron": "워 부 타이 후이 용 퍄오.",
+    "korean": "저는 표를 잘 못 써요."
+  },
+  {
+    "id": 546,
+    "hanzi": "我不太会用房间。",
+    "pinyin": "wǒ bú tài huì yòng fángjiān.",
+    "korean_pron": "워 부 타이 후이 용 팡지앤.",
+    "korean": "저는 방을 잘 못 써요."
+  },
+  {
+    "id": 547,
+    "hanzi": "我不太会用药。",
+    "pinyin": "wǒ bú tài huì yòng yào.",
+    "korean_pron": "워 부 타이 후이 용 야오.",
+    "korean": "저는 약을 잘 못 써요."
+  },
+  {
+    "id": 548,
+    "hanzi": "我不太会用时间。",
+    "pinyin": "wǒ bú tài huì yòng shíjiān.",
+    "korean_pron": "워 부 타이 후이 용 스지앤.",
+    "korean": "저는 시간을 잘 못 써요."
+  },
+  {
+    "id": 549,
+    "hanzi": "我不太会用中文。",
+    "pinyin": "wǒ bú tài huì yòng Zhōngwén.",
+    "korean_pron": "워 부 타이 후이 용 중원.",
+    "korean": "저는 중국어를 잘 못 써요."
+  },
+  {
+    "id": 550,
+    "hanzi": "我不太会用韩语。",
+    "pinyin": "wǒ bú tài huì yòng Hányǔ.",
+    "korean_pron": "워 부 타이 후이 용 한위.",
+    "korean": "저는 한국어를 잘 못 써요."
+  },
+  {
+    "id": 551,
+    "hanzi": "你可以教我咖啡吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ kāfēi ma?",
+    "korean_pron": "니 커이 지아오 워 카페이 마?",
+    "korean": "저에게 커피를 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 552,
+    "hanzi": "你可以教我茶吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ chá ma?",
+    "korean_pron": "니 커이 지아오 워 차 마?",
+    "korean": "저에게 차를 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 553,
+    "hanzi": "你可以教我水吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ shuǐ ma?",
+    "korean_pron": "니 커이 지아오 워 쉐이 마?",
+    "korean": "저에게 물을 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 554,
+    "hanzi": "你可以教我米饭吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ mǐfàn ma?",
+    "korean_pron": "니 커이 지아오 워 미판 마?",
+    "korean": "저에게 밥을 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 555,
+    "hanzi": "你可以教我面条吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ miàntiáo ma?",
+    "korean_pron": "니 커이 지아오 워 몐탸오 마?",
+    "korean": "저에게 면을 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 556,
+    "hanzi": "你可以教我地铁吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ dìtiě ma?",
+    "korean_pron": "니 커이 지아오 워 디톄 마?",
+    "korean": "저에게 지하철을 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 557,
+    "hanzi": "你可以教我出租车吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ chūzūchē ma?",
+    "korean_pron": "니 커이 지아오 워 추주처 마?",
+    "korean": "저에게 택시를 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 558,
+    "hanzi": "你可以教我公交车吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ gōngjiāochē ma?",
+    "korean_pron": "니 커이 지아오 워 공자오처 마?",
+    "korean": "저에게 버스를 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 559,
+    "hanzi": "你可以教我酒店吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ jiǔdiàn ma?",
+    "korean_pron": "니 커이 지아오 워 지우뎬 마?",
+    "korean": "저에게 호텔을 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 560,
+    "hanzi": "你可以教我车站吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ chēzhàn ma?",
+    "korean_pron": "니 커이 지아오 워 처잔 마?",
+    "korean": "저에게 역을 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 561,
+    "hanzi": "你可以教我机场吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ jīchǎng ma?",
+    "korean_pron": "니 커이 지아오 워 지창 마?",
+    "korean": "저에게 공항을 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 562,
+    "hanzi": "你可以教我商店吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ shāngdiàn ma?",
+    "korean_pron": "니 커이 지아오 워 상뎬 마?",
+    "korean": "저에게 가게를 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 563,
+    "hanzi": "你可以教我医院吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ yīyuàn ma?",
+    "korean_pron": "니 커이 지아오 워 이위엔 마?",
+    "korean": "저에게 병원을 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 564,
+    "hanzi": "你可以教我厕所吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ cèsuǒ ma?",
+    "korean_pron": "니 커이 지아오 워 처쒀 마?",
+    "korean": "저에게 화장실을 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 565,
+    "hanzi": "你可以教我朋友吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ péngyou ma?",
+    "korean_pron": "니 커이 지아오 워 펑요우 마?",
+    "korean": "저에게 친구를 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 566,
+    "hanzi": "你可以教我老师吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ lǎoshī ma?",
+    "korean_pron": "니 커이 지아오 워 라오스 마?",
+    "korean": "저에게 선생님을 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 567,
+    "hanzi": "你可以教我手机吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ shǒujī ma?",
+    "korean_pron": "니 커이 지아오 워 서우지 마?",
+    "korean": "저에게 휴대폰을 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 568,
+    "hanzi": "你可以教我地图吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ dìtú ma?",
+    "korean_pron": "니 커이 지아오 워 디투 마?",
+    "korean": "저에게 지도를 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 569,
+    "hanzi": "你可以教我菜单吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ càidān ma?",
+    "korean_pron": "니 커이 지아오 워 차이단 마?",
+    "korean": "저에게 메뉴를 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 570,
+    "hanzi": "你可以教我票吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ piào ma?",
+    "korean_pron": "니 커이 지아오 워 퍄오 마?",
+    "korean": "저에게 표를 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 571,
+    "hanzi": "你可以教我房间吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ fángjiān ma?",
+    "korean_pron": "니 커이 지아오 워 팡지앤 마?",
+    "korean": "저에게 방을 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 572,
+    "hanzi": "你可以教我药吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ yào ma?",
+    "korean_pron": "니 커이 지아오 워 야오 마?",
+    "korean": "저에게 약을 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 573,
+    "hanzi": "你可以教我时间吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ shíjiān ma?",
+    "korean_pron": "니 커이 지아오 워 스지앤 마?",
+    "korean": "저에게 시간을 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 574,
+    "hanzi": "你可以教我中文吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ Zhōngwén ma?",
+    "korean_pron": "니 커이 지아오 워 중원 마?",
+    "korean": "저에게 중국어를 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 575,
+    "hanzi": "你可以教我韩语吗？",
+    "pinyin": "nǐ kěyǐ jiāo wǒ Hányǔ ma?",
+    "korean_pron": "니 커이 지아오 워 한위 마?",
+    "korean": "저에게 한국어를 가르쳐 주실 수 있나요?"
+  },
+  {
+    "id": 576,
+    "hanzi": "我在学习咖啡。",
+    "pinyin": "wǒ zài xuéxí kāfēi.",
+    "korean_pron": "워 짜이 쉬에시 카페이.",
+    "korean": "저는 커피를 배우고 있어요."
+  },
+  {
+    "id": 577,
+    "hanzi": "我在学习茶。",
+    "pinyin": "wǒ zài xuéxí chá.",
+    "korean_pron": "워 짜이 쉬에시 차.",
+    "korean": "저는 차를 배우고 있어요."
+  },
+  {
+    "id": 578,
+    "hanzi": "我在学习水。",
+    "pinyin": "wǒ zài xuéxí shuǐ.",
+    "korean_pron": "워 짜이 쉬에시 쉐이.",
+    "korean": "저는 물을 배우고 있어요."
+  },
+  {
+    "id": 579,
+    "hanzi": "我在学习米饭。",
+    "pinyin": "wǒ zài xuéxí mǐfàn.",
+    "korean_pron": "워 짜이 쉬에시 미판.",
+    "korean": "저는 밥을 배우고 있어요."
+  },
+  {
+    "id": 580,
+    "hanzi": "我在学习面条。",
+    "pinyin": "wǒ zài xuéxí miàntiáo.",
+    "korean_pron": "워 짜이 쉬에시 몐탸오.",
+    "korean": "저는 면을 배우고 있어요."
+  },
+  {
+    "id": 581,
+    "hanzi": "我在学习地铁。",
+    "pinyin": "wǒ zài xuéxí dìtiě.",
+    "korean_pron": "워 짜이 쉬에시 디톄.",
+    "korean": "저는 지하철을 배우고 있어요."
+  },
+  {
+    "id": 582,
+    "hanzi": "我在学习出租车。",
+    "pinyin": "wǒ zài xuéxí chūzūchē.",
+    "korean_pron": "워 짜이 쉬에시 추주처.",
+    "korean": "저는 택시를 배우고 있어요."
+  },
+  {
+    "id": 583,
+    "hanzi": "我在学习公交车。",
+    "pinyin": "wǒ zài xuéxí gōngjiāochē.",
+    "korean_pron": "워 짜이 쉬에시 공자오처.",
+    "korean": "저는 버스를 배우고 있어요."
+  },
+  {
+    "id": 584,
+    "hanzi": "我在学习酒店。",
+    "pinyin": "wǒ zài xuéxí jiǔdiàn.",
+    "korean_pron": "워 짜이 쉬에시 지우뎬.",
+    "korean": "저는 호텔을 배우고 있어요."
+  },
+  {
+    "id": 585,
+    "hanzi": "我在学习车站。",
+    "pinyin": "wǒ zài xuéxí chēzhàn.",
+    "korean_pron": "워 짜이 쉬에시 처잔.",
+    "korean": "저는 역을 배우고 있어요."
+  },
+  {
+    "id": 586,
+    "hanzi": "我在学习机场。",
+    "pinyin": "wǒ zài xuéxí jīchǎng.",
+    "korean_pron": "워 짜이 쉬에시 지창.",
+    "korean": "저는 공항을 배우고 있어요."
+  },
+  {
+    "id": 587,
+    "hanzi": "我在学习商店。",
+    "pinyin": "wǒ zài xuéxí shāngdiàn.",
+    "korean_pron": "워 짜이 쉬에시 상뎬.",
+    "korean": "저는 가게를 배우고 있어요."
+  },
+  {
+    "id": 588,
+    "hanzi": "我在学习医院。",
+    "pinyin": "wǒ zài xuéxí yīyuàn.",
+    "korean_pron": "워 짜이 쉬에시 이위엔.",
+    "korean": "저는 병원을 배우고 있어요."
+  },
+  {
+    "id": 589,
+    "hanzi": "我在学习厕所。",
+    "pinyin": "wǒ zài xuéxí cèsuǒ.",
+    "korean_pron": "워 짜이 쉬에시 처쒀.",
+    "korean": "저는 화장실을 배우고 있어요."
+  },
+  {
+    "id": 590,
+    "hanzi": "我在学习朋友。",
+    "pinyin": "wǒ zài xuéxí péngyou.",
+    "korean_pron": "워 짜이 쉬에시 펑요우.",
+    "korean": "저는 친구를 배우고 있어요."
+  },
+  {
+    "id": 591,
+    "hanzi": "我在学习老师。",
+    "pinyin": "wǒ zài xuéxí lǎoshī.",
+    "korean_pron": "워 짜이 쉬에시 라오스.",
+    "korean": "저는 선생님을 배우고 있어요."
+  },
+  {
+    "id": 592,
+    "hanzi": "我在学习手机。",
+    "pinyin": "wǒ zài xuéxí shǒujī.",
+    "korean_pron": "워 짜이 쉬에시 서우지.",
+    "korean": "저는 휴대폰을 배우고 있어요."
+  },
+  {
+    "id": 593,
+    "hanzi": "我在学习地图。",
+    "pinyin": "wǒ zài xuéxí dìtú.",
+    "korean_pron": "워 짜이 쉬에시 디투.",
+    "korean": "저는 지도를 배우고 있어요."
+  },
+  {
+    "id": 594,
+    "hanzi": "我在学习菜单。",
+    "pinyin": "wǒ zài xuéxí càidān.",
+    "korean_pron": "워 짜이 쉬에시 차이단.",
+    "korean": "저는 메뉴를 배우고 있어요."
+  },
+  {
+    "id": 595,
+    "hanzi": "我在学习票。",
+    "pinyin": "wǒ zài xuéxí piào.",
+    "korean_pron": "워 짜이 쉬에시 퍄오.",
+    "korean": "저는 표를 배우고 있어요."
+  },
+  {
+    "id": 596,
+    "hanzi": "我在学习房间。",
+    "pinyin": "wǒ zài xuéxí fángjiān.",
+    "korean_pron": "워 짜이 쉬에시 팡지앤.",
+    "korean": "저는 방을 배우고 있어요."
+  },
+  {
+    "id": 597,
+    "hanzi": "我在学习药。",
+    "pinyin": "wǒ zài xuéxí yào.",
+    "korean_pron": "워 짜이 쉬에시 야오.",
+    "korean": "저는 약을 배우고 있어요."
+  },
+  {
+    "id": 598,
+    "hanzi": "我在学习时间。",
+    "pinyin": "wǒ zài xuéxí shíjiān.",
+    "korean_pron": "워 짜이 쉬에시 스지앤.",
+    "korean": "저는 시간을 배우고 있어요."
+  },
+  {
+    "id": 599,
+    "hanzi": "我在学习中文。",
+    "pinyin": "wǒ zài xuéxí Zhōngwén.",
+    "korean_pron": "워 짜이 쉬에시 중원.",
+    "korean": "저는 중국어를 배우고 있어요."
+  },
+  {
+    "id": 600,
+    "hanzi": "我在学习韩语。",
+    "pinyin": "wǒ zài xuéxí Hányǔ.",
+    "korean_pron": "워 짜이 쉬에시 한위.",
+    "korean": "저는 한국어를 배우고 있어요."
+  },
+  {
+    "id": 601,
+    "hanzi": "我听不懂这个咖啡。",
+    "pinyin": "wǒ tīng bù dǒng zhège kāfēi.",
+    "korean_pron": "워 팅 부 동 저거 카페이.",
+    "korean": "저는 이 커피를 잘 못 알아들어요."
+  },
+  {
+    "id": 602,
+    "hanzi": "我听不懂这个茶。",
+    "pinyin": "wǒ tīng bù dǒng zhège chá.",
+    "korean_pron": "워 팅 부 동 저거 차.",
+    "korean": "저는 이 차를 잘 못 알아들어요."
+  },
+  {
+    "id": 603,
+    "hanzi": "我听不懂这个水。",
+    "pinyin": "wǒ tīng bù dǒng zhège shuǐ.",
+    "korean_pron": "워 팅 부 동 저거 쉐이.",
+    "korean": "저는 이 물을 잘 못 알아들어요."
+  },
+  {
+    "id": 604,
+    "hanzi": "我听不懂这个米饭。",
+    "pinyin": "wǒ tīng bù dǒng zhège mǐfàn.",
+    "korean_pron": "워 팅 부 동 저거 미판.",
+    "korean": "저는 이 밥을 잘 못 알아들어요."
+  },
+  {
+    "id": 605,
+    "hanzi": "我听不懂这个面条。",
+    "pinyin": "wǒ tīng bù dǒng zhège miàntiáo.",
+    "korean_pron": "워 팅 부 동 저거 몐탸오.",
+    "korean": "저는 이 면을 잘 못 알아들어요."
+  },
+  {
+    "id": 606,
+    "hanzi": "我听不懂这个地铁。",
+    "pinyin": "wǒ tīng bù dǒng zhège dìtiě.",
+    "korean_pron": "워 팅 부 동 저거 디톄.",
+    "korean": "저는 이 지하철을 잘 못 알아들어요."
+  },
+  {
+    "id": 607,
+    "hanzi": "我听不懂这个出租车。",
+    "pinyin": "wǒ tīng bù dǒng zhège chūzūchē.",
+    "korean_pron": "워 팅 부 동 저거 추주처.",
+    "korean": "저는 이 택시를 잘 못 알아들어요."
+  },
+  {
+    "id": 608,
+    "hanzi": "我听不懂这个公交车。",
+    "pinyin": "wǒ tīng bù dǒng zhège gōngjiāochē.",
+    "korean_pron": "워 팅 부 동 저거 공자오처.",
+    "korean": "저는 이 버스를 잘 못 알아들어요."
+  },
+  {
+    "id": 609,
+    "hanzi": "我听不懂这个酒店。",
+    "pinyin": "wǒ tīng bù dǒng zhège jiǔdiàn.",
+    "korean_pron": "워 팅 부 동 저거 지우뎬.",
+    "korean": "저는 이 호텔을 잘 못 알아들어요."
+  },
+  {
+    "id": 610,
+    "hanzi": "我听不懂这个车站。",
+    "pinyin": "wǒ tīng bù dǒng zhège chēzhàn.",
+    "korean_pron": "워 팅 부 동 저거 처잔.",
+    "korean": "저는 이 역을 잘 못 알아들어요."
+  },
+  {
+    "id": 611,
+    "hanzi": "我听不懂这个机场。",
+    "pinyin": "wǒ tīng bù dǒng zhège jīchǎng.",
+    "korean_pron": "워 팅 부 동 저거 지창.",
+    "korean": "저는 이 공항을 잘 못 알아들어요."
+  },
+  {
+    "id": 612,
+    "hanzi": "我听不懂这个商店。",
+    "pinyin": "wǒ tīng bù dǒng zhège shāngdiàn.",
+    "korean_pron": "워 팅 부 동 저거 상뎬.",
+    "korean": "저는 이 가게를 잘 못 알아들어요."
+  },
+  {
+    "id": 613,
+    "hanzi": "我听不懂这个医院。",
+    "pinyin": "wǒ tīng bù dǒng zhège yīyuàn.",
+    "korean_pron": "워 팅 부 동 저거 이위엔.",
+    "korean": "저는 이 병원을 잘 못 알아들어요."
+  },
+  {
+    "id": 614,
+    "hanzi": "我听不懂这个厕所。",
+    "pinyin": "wǒ tīng bù dǒng zhège cèsuǒ.",
+    "korean_pron": "워 팅 부 동 저거 처쒀.",
+    "korean": "저는 이 화장실을 잘 못 알아들어요."
+  },
+  {
+    "id": 615,
+    "hanzi": "我听不懂这个朋友。",
+    "pinyin": "wǒ tīng bù dǒng zhège péngyou.",
+    "korean_pron": "워 팅 부 동 저거 펑요우.",
+    "korean": "저는 이 친구를 잘 못 알아들어요."
+  },
+  {
+    "id": 616,
+    "hanzi": "我听不懂这个老师。",
+    "pinyin": "wǒ tīng bù dǒng zhège lǎoshī.",
+    "korean_pron": "워 팅 부 동 저거 라오스.",
+    "korean": "저는 이 선생님을 잘 못 알아들어요."
+  },
+  {
+    "id": 617,
+    "hanzi": "我听不懂这个手机。",
+    "pinyin": "wǒ tīng bù dǒng zhège shǒujī.",
+    "korean_pron": "워 팅 부 동 저거 서우지.",
+    "korean": "저는 이 휴대폰을 잘 못 알아들어요."
+  },
+  {
+    "id": 618,
+    "hanzi": "我听不懂这个地图。",
+    "pinyin": "wǒ tīng bù dǒng zhège dìtú.",
+    "korean_pron": "워 팅 부 동 저거 디투.",
+    "korean": "저는 이 지도를 잘 못 알아들어요."
+  },
+  {
+    "id": 619,
+    "hanzi": "我听不懂这个菜单。",
+    "pinyin": "wǒ tīng bù dǒng zhège càidān.",
+    "korean_pron": "워 팅 부 동 저거 차이단.",
+    "korean": "저는 이 메뉴를 잘 못 알아들어요."
+  },
+  {
+    "id": 620,
+    "hanzi": "我听不懂这个票。",
+    "pinyin": "wǒ tīng bù dǒng zhège piào.",
+    "korean_pron": "워 팅 부 동 저거 퍄오.",
+    "korean": "저는 이 표를 잘 못 알아들어요."
+  },
+  {
+    "id": 621,
+    "hanzi": "我听不懂这个房间。",
+    "pinyin": "wǒ tīng bù dǒng zhège fángjiān.",
+    "korean_pron": "워 팅 부 동 저거 팡지앤.",
+    "korean": "저는 이 방을 잘 못 알아들어요."
+  },
+  {
+    "id": 622,
+    "hanzi": "我听不懂这个药。",
+    "pinyin": "wǒ tīng bù dǒng zhège yào.",
+    "korean_pron": "워 팅 부 동 저거 야오.",
+    "korean": "저는 이 약을 잘 못 알아들어요."
+  },
+  {
+    "id": 623,
+    "hanzi": "我听不懂这个时间。",
+    "pinyin": "wǒ tīng bù dǒng zhège shíjiān.",
+    "korean_pron": "워 팅 부 동 저거 스지앤.",
+    "korean": "저는 이 시간을 잘 못 알아들어요."
+  },
+  {
+    "id": 624,
+    "hanzi": "我听不懂这个中文。",
+    "pinyin": "wǒ tīng bù dǒng zhège Zhōngwén.",
+    "korean_pron": "워 팅 부 동 저거 중원.",
+    "korean": "저는 이 중국어를 잘 못 알아들어요."
+  },
+  {
+    "id": 625,
+    "hanzi": "我听不懂这个韩语。",
+    "pinyin": "wǒ tīng bù dǒng zhège Hányǔ.",
+    "korean_pron": "워 팅 부 동 저거 한위.",
+    "korean": "저는 이 한국어를 잘 못 알아들어요."
+  },
+  {
+    "id": 626,
+    "hanzi": "请再说一次咖啡。",
+    "pinyin": "qǐng zài shuō yí cì kāfēi.",
+    "korean_pron": "칭 짜이 슈오 이 츠 카페이.",
+    "korean": "커피를 한 번 더 말해 주세요."
+  },
+  {
+    "id": 627,
+    "hanzi": "请再说一次茶。",
+    "pinyin": "qǐng zài shuō yí cì chá.",
+    "korean_pron": "칭 짜이 슈오 이 츠 차.",
+    "korean": "차를 한 번 더 말해 주세요."
+  },
+  {
+    "id": 628,
+    "hanzi": "请再说一次水。",
+    "pinyin": "qǐng zài shuō yí cì shuǐ.",
+    "korean_pron": "칭 짜이 슈오 이 츠 쉐이.",
+    "korean": "물을 한 번 더 말해 주세요."
+  },
+  {
+    "id": 629,
+    "hanzi": "请再说一次米饭。",
+    "pinyin": "qǐng zài shuō yí cì mǐfàn.",
+    "korean_pron": "칭 짜이 슈오 이 츠 미판.",
+    "korean": "밥을 한 번 더 말해 주세요."
+  },
+  {
+    "id": 630,
+    "hanzi": "请再说一次面条。",
+    "pinyin": "qǐng zài shuō yí cì miàntiáo.",
+    "korean_pron": "칭 짜이 슈오 이 츠 몐탸오.",
+    "korean": "면을 한 번 더 말해 주세요."
+  },
+  {
+    "id": 631,
+    "hanzi": "请再说一次地铁。",
+    "pinyin": "qǐng zài shuō yí cì dìtiě.",
+    "korean_pron": "칭 짜이 슈오 이 츠 디톄.",
+    "korean": "지하철을 한 번 더 말해 주세요."
+  },
+  {
+    "id": 632,
+    "hanzi": "请再说一次出租车。",
+    "pinyin": "qǐng zài shuō yí cì chūzūchē.",
+    "korean_pron": "칭 짜이 슈오 이 츠 추주처.",
+    "korean": "택시를 한 번 더 말해 주세요."
+  },
+  {
+    "id": 633,
+    "hanzi": "请再说一次公交车。",
+    "pinyin": "qǐng zài shuō yí cì gōngjiāochē.",
+    "korean_pron": "칭 짜이 슈오 이 츠 공자오처.",
+    "korean": "버스를 한 번 더 말해 주세요."
+  },
+  {
+    "id": 634,
+    "hanzi": "请再说一次酒店。",
+    "pinyin": "qǐng zài shuō yí cì jiǔdiàn.",
+    "korean_pron": "칭 짜이 슈오 이 츠 지우뎬.",
+    "korean": "호텔을 한 번 더 말해 주세요."
+  },
+  {
+    "id": 635,
+    "hanzi": "请再说一次车站。",
+    "pinyin": "qǐng zài shuō yí cì chēzhàn.",
+    "korean_pron": "칭 짜이 슈오 이 츠 처잔.",
+    "korean": "역을 한 번 더 말해 주세요."
+  },
+  {
+    "id": 636,
+    "hanzi": "请再说一次机场。",
+    "pinyin": "qǐng zài shuō yí cì jīchǎng.",
+    "korean_pron": "칭 짜이 슈오 이 츠 지창.",
+    "korean": "공항을 한 번 더 말해 주세요."
+  },
+  {
+    "id": 637,
+    "hanzi": "请再说一次商店。",
+    "pinyin": "qǐng zài shuō yí cì shāngdiàn.",
+    "korean_pron": "칭 짜이 슈오 이 츠 상뎬.",
+    "korean": "가게를 한 번 더 말해 주세요."
+  },
+  {
+    "id": 638,
+    "hanzi": "请再说一次医院。",
+    "pinyin": "qǐng zài shuō yí cì yīyuàn.",
+    "korean_pron": "칭 짜이 슈오 이 츠 이위엔.",
+    "korean": "병원을 한 번 더 말해 주세요."
+  },
+  {
+    "id": 639,
+    "hanzi": "请再说一次厕所。",
+    "pinyin": "qǐng zài shuō yí cì cèsuǒ.",
+    "korean_pron": "칭 짜이 슈오 이 츠 처쒀.",
+    "korean": "화장실을 한 번 더 말해 주세요."
+  },
+  {
+    "id": 640,
+    "hanzi": "请再说一次朋友。",
+    "pinyin": "qǐng zài shuō yí cì péngyou.",
+    "korean_pron": "칭 짜이 슈오 이 츠 펑요우.",
+    "korean": "친구를 한 번 더 말해 주세요."
+  },
+  {
+    "id": 641,
+    "hanzi": "请再说一次老师。",
+    "pinyin": "qǐng zài shuō yí cì lǎoshī.",
+    "korean_pron": "칭 짜이 슈오 이 츠 라오스.",
+    "korean": "선생님을 한 번 더 말해 주세요."
+  },
+  {
+    "id": 642,
+    "hanzi": "请再说一次手机。",
+    "pinyin": "qǐng zài shuō yí cì shǒujī.",
+    "korean_pron": "칭 짜이 슈오 이 츠 서우지.",
+    "korean": "휴대폰을 한 번 더 말해 주세요."
+  },
+  {
+    "id": 643,
+    "hanzi": "请再说一次地图。",
+    "pinyin": "qǐng zài shuō yí cì dìtú.",
+    "korean_pron": "칭 짜이 슈오 이 츠 디투.",
+    "korean": "지도를 한 번 더 말해 주세요."
+  },
+  {
+    "id": 644,
+    "hanzi": "请再说一次菜单。",
+    "pinyin": "qǐng zài shuō yí cì càidān.",
+    "korean_pron": "칭 짜이 슈오 이 츠 차이단.",
+    "korean": "메뉴를 한 번 더 말해 주세요."
+  },
+  {
+    "id": 645,
+    "hanzi": "请再说一次票。",
+    "pinyin": "qǐng zài shuō yí cì piào.",
+    "korean_pron": "칭 짜이 슈오 이 츠 퍄오.",
+    "korean": "표를 한 번 더 말해 주세요."
+  },
+  {
+    "id": 646,
+    "hanzi": "请再说一次房间。",
+    "pinyin": "qǐng zài shuō yí cì fángjiān.",
+    "korean_pron": "칭 짜이 슈오 이 츠 팡지앤.",
+    "korean": "방을 한 번 더 말해 주세요."
+  },
+  {
+    "id": 647,
+    "hanzi": "请再说一次药。",
+    "pinyin": "qǐng zài shuō yí cì yào.",
+    "korean_pron": "칭 짜이 슈오 이 츠 야오.",
+    "korean": "약을 한 번 더 말해 주세요."
+  },
+  {
+    "id": 648,
+    "hanzi": "请再说一次时间。",
+    "pinyin": "qǐng zài shuō yí cì shíjiān.",
+    "korean_pron": "칭 짜이 슈오 이 츠 스지앤.",
+    "korean": "시간을 한 번 더 말해 주세요."
+  },
+  {
+    "id": 649,
+    "hanzi": "请再说一次中文。",
+    "pinyin": "qǐng zài shuō yí cì Zhōngwén.",
+    "korean_pron": "칭 짜이 슈오 이 츠 중원.",
+    "korean": "중국어를 한 번 더 말해 주세요."
+  },
+  {
+    "id": 650,
+    "hanzi": "请再说一次韩语。",
+    "pinyin": "qǐng zài shuō yí cì Hányǔ.",
+    "korean_pron": "칭 짜이 슈오 이 츠 한위.",
+    "korean": "한국어를 한 번 더 말해 주세요."
+  },
+  {
+    "id": 651,
+    "hanzi": "我可以用韩语解释咖啡吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì kāfēi ma?",
+    "korean_pron": "워 커이 용 한위 제스 카페이 마?",
+    "korean": "커피를 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 652,
+    "hanzi": "我可以用韩语解释茶吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì chá ma?",
+    "korean_pron": "워 커이 용 한위 제스 차 마?",
+    "korean": "차를 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 653,
+    "hanzi": "我可以用韩语解释水吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì shuǐ ma?",
+    "korean_pron": "워 커이 용 한위 제스 쉐이 마?",
+    "korean": "물을 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 654,
+    "hanzi": "我可以用韩语解释米饭吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì mǐfàn ma?",
+    "korean_pron": "워 커이 용 한위 제스 미판 마?",
+    "korean": "밥을 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 655,
+    "hanzi": "我可以用韩语解释面条吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì miàntiáo ma?",
+    "korean_pron": "워 커이 용 한위 제스 몐탸오 마?",
+    "korean": "면을 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 656,
+    "hanzi": "我可以用韩语解释地铁吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì dìtiě ma?",
+    "korean_pron": "워 커이 용 한위 제스 디톄 마?",
+    "korean": "지하철을 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 657,
+    "hanzi": "我可以用韩语解释出租车吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì chūzūchē ma?",
+    "korean_pron": "워 커이 용 한위 제스 추주처 마?",
+    "korean": "택시를 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 658,
+    "hanzi": "我可以用韩语解释公交车吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì gōngjiāochē ma?",
+    "korean_pron": "워 커이 용 한위 제스 공자오처 마?",
+    "korean": "버스를 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 659,
+    "hanzi": "我可以用韩语解释酒店吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì jiǔdiàn ma?",
+    "korean_pron": "워 커이 용 한위 제스 지우뎬 마?",
+    "korean": "호텔을 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 660,
+    "hanzi": "我可以用韩语解释车站吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì chēzhàn ma?",
+    "korean_pron": "워 커이 용 한위 제스 처잔 마?",
+    "korean": "역을 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 661,
+    "hanzi": "我可以用韩语解释机场吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì jīchǎng ma?",
+    "korean_pron": "워 커이 용 한위 제스 지창 마?",
+    "korean": "공항을 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 662,
+    "hanzi": "我可以用韩语解释商店吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì shāngdiàn ma?",
+    "korean_pron": "워 커이 용 한위 제스 상뎬 마?",
+    "korean": "가게를 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 663,
+    "hanzi": "我可以用韩语解释医院吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì yīyuàn ma?",
+    "korean_pron": "워 커이 용 한위 제스 이위엔 마?",
+    "korean": "병원을 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 664,
+    "hanzi": "我可以用韩语解释厕所吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì cèsuǒ ma?",
+    "korean_pron": "워 커이 용 한위 제스 처쒀 마?",
+    "korean": "화장실을 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 665,
+    "hanzi": "我可以用韩语解释朋友吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì péngyou ma?",
+    "korean_pron": "워 커이 용 한위 제스 펑요우 마?",
+    "korean": "친구를 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 666,
+    "hanzi": "我可以用韩语解释老师吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì lǎoshī ma?",
+    "korean_pron": "워 커이 용 한위 제스 라오스 마?",
+    "korean": "선생님을 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 667,
+    "hanzi": "我可以用韩语解释手机吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì shǒujī ma?",
+    "korean_pron": "워 커이 용 한위 제스 서우지 마?",
+    "korean": "휴대폰을 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 668,
+    "hanzi": "我可以用韩语解释地图吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì dìtú ma?",
+    "korean_pron": "워 커이 용 한위 제스 디투 마?",
+    "korean": "지도를 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 669,
+    "hanzi": "我可以用韩语解释菜单吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì càidān ma?",
+    "korean_pron": "워 커이 용 한위 제스 차이단 마?",
+    "korean": "메뉴를 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 670,
+    "hanzi": "我可以用韩语解释票吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì piào ma?",
+    "korean_pron": "워 커이 용 한위 제스 퍄오 마?",
+    "korean": "표를 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 671,
+    "hanzi": "我可以用韩语解释房间吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì fángjiān ma?",
+    "korean_pron": "워 커이 용 한위 제스 팡지앤 마?",
+    "korean": "방을 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 672,
+    "hanzi": "我可以用韩语解释药吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì yào ma?",
+    "korean_pron": "워 커이 용 한위 제스 야오 마?",
+    "korean": "약을 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 673,
+    "hanzi": "我可以用韩语解释时间吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì shíjiān ma?",
+    "korean_pron": "워 커이 용 한위 제스 스지앤 마?",
+    "korean": "시간을 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 674,
+    "hanzi": "我可以用韩语解释中文吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì Zhōngwén ma?",
+    "korean_pron": "워 커이 용 한위 제스 중원 마?",
+    "korean": "중국어를 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 675,
+    "hanzi": "我可以用韩语解释韩语吗？",
+    "pinyin": "wǒ kěyǐ yòng Hányǔ jiěshì Hányǔ ma?",
+    "korean_pron": "워 커이 용 한위 제스 한위 마?",
+    "korean": "한국어를 한국어로 설명해도 될까요?"
+  },
+  {
+    "id": 676,
+    "hanzi": "这个咖啡可以刷卡吗？",
+    "pinyin": "zhège kāfēi kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 카페이 커이 슈아카 마?",
+    "korean": "이 커피는 카드 결제가 되나요?"
+  },
+  {
+    "id": 677,
+    "hanzi": "这个茶可以刷卡吗？",
+    "pinyin": "zhège chá kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 차 커이 슈아카 마?",
+    "korean": "이 차는 카드 결제가 되나요?"
+  },
+  {
+    "id": 678,
+    "hanzi": "这个水可以刷卡吗？",
+    "pinyin": "zhège shuǐ kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 쉐이 커이 슈아카 마?",
+    "korean": "이 물은 카드 결제가 되나요?"
+  },
+  {
+    "id": 679,
+    "hanzi": "这个米饭可以刷卡吗？",
+    "pinyin": "zhège mǐfàn kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 미판 커이 슈아카 마?",
+    "korean": "이 밥은 카드 결제가 되나요?"
+  },
+  {
+    "id": 680,
+    "hanzi": "这个面条可以刷卡吗？",
+    "pinyin": "zhège miàntiáo kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 몐탸오 커이 슈아카 마?",
+    "korean": "이 면은 카드 결제가 되나요?"
+  },
+  {
+    "id": 681,
+    "hanzi": "这个地铁可以刷卡吗？",
+    "pinyin": "zhège dìtiě kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 디톄 커이 슈아카 마?",
+    "korean": "이 지하철은 카드 결제가 되나요?"
+  },
+  {
+    "id": 682,
+    "hanzi": "这个出租车可以刷卡吗？",
+    "pinyin": "zhège chūzūchē kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 추주처 커이 슈아카 마?",
+    "korean": "이 택시는 카드 결제가 되나요?"
+  },
+  {
+    "id": 683,
+    "hanzi": "这个公交车可以刷卡吗？",
+    "pinyin": "zhège gōngjiāochē kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 공자오처 커이 슈아카 마?",
+    "korean": "이 버스는 카드 결제가 되나요?"
+  },
+  {
+    "id": 684,
+    "hanzi": "这个酒店可以刷卡吗？",
+    "pinyin": "zhège jiǔdiàn kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 지우뎬 커이 슈아카 마?",
+    "korean": "이 호텔은 카드 결제가 되나요?"
+  },
+  {
+    "id": 685,
+    "hanzi": "这个车站可以刷卡吗？",
+    "pinyin": "zhège chēzhàn kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 처잔 커이 슈아카 마?",
+    "korean": "이 역은 카드 결제가 되나요?"
+  },
+  {
+    "id": 686,
+    "hanzi": "这个机场可以刷卡吗？",
+    "pinyin": "zhège jīchǎng kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 지창 커이 슈아카 마?",
+    "korean": "이 공항은 카드 결제가 되나요?"
+  },
+  {
+    "id": 687,
+    "hanzi": "这个商店可以刷卡吗？",
+    "pinyin": "zhège shāngdiàn kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 상뎬 커이 슈아카 마?",
+    "korean": "이 가게는 카드 결제가 되나요?"
+  },
+  {
+    "id": 688,
+    "hanzi": "这个医院可以刷卡吗？",
+    "pinyin": "zhège yīyuàn kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 이위엔 커이 슈아카 마?",
+    "korean": "이 병원은 카드 결제가 되나요?"
+  },
+  {
+    "id": 689,
+    "hanzi": "这个厕所可以刷卡吗？",
+    "pinyin": "zhège cèsuǒ kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 처쒀 커이 슈아카 마?",
+    "korean": "이 화장실은 카드 결제가 되나요?"
+  },
+  {
+    "id": 690,
+    "hanzi": "这个朋友可以刷卡吗？",
+    "pinyin": "zhège péngyou kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 펑요우 커이 슈아카 마?",
+    "korean": "이 친구는 카드 결제가 되나요?"
+  },
+  {
+    "id": 691,
+    "hanzi": "这个老师可以刷卡吗？",
+    "pinyin": "zhège lǎoshī kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 라오스 커이 슈아카 마?",
+    "korean": "이 선생님은 카드 결제가 되나요?"
+  },
+  {
+    "id": 692,
+    "hanzi": "这个手机可以刷卡吗？",
+    "pinyin": "zhège shǒujī kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 서우지 커이 슈아카 마?",
+    "korean": "이 휴대폰은 카드 결제가 되나요?"
+  },
+  {
+    "id": 693,
+    "hanzi": "这个地图可以刷卡吗？",
+    "pinyin": "zhège dìtú kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 디투 커이 슈아카 마?",
+    "korean": "이 지도는 카드 결제가 되나요?"
+  },
+  {
+    "id": 694,
+    "hanzi": "这个菜单可以刷卡吗？",
+    "pinyin": "zhège càidān kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 차이단 커이 슈아카 마?",
+    "korean": "이 메뉴는 카드 결제가 되나요?"
+  },
+  {
+    "id": 695,
+    "hanzi": "这个票可以刷卡吗？",
+    "pinyin": "zhège piào kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 퍄오 커이 슈아카 마?",
+    "korean": "이 표는 카드 결제가 되나요?"
+  },
+  {
+    "id": 696,
+    "hanzi": "这个房间可以刷卡吗？",
+    "pinyin": "zhège fángjiān kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 팡지앤 커이 슈아카 마?",
+    "korean": "이 방은 카드 결제가 되나요?"
+  },
+  {
+    "id": 697,
+    "hanzi": "这个药可以刷卡吗？",
+    "pinyin": "zhège yào kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 야오 커이 슈아카 마?",
+    "korean": "이 약은 카드 결제가 되나요?"
+  },
+  {
+    "id": 698,
+    "hanzi": "这个时间可以刷卡吗？",
+    "pinyin": "zhège shíjiān kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 스지앤 커이 슈아카 마?",
+    "korean": "이 시간은 카드 결제가 되나요?"
+  },
+  {
+    "id": 699,
+    "hanzi": "这个中文可以刷卡吗？",
+    "pinyin": "zhège Zhōngwén kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 중원 커이 슈아카 마?",
+    "korean": "이 중국어는 카드 결제가 되나요?"
+  },
+  {
+    "id": 700,
+    "hanzi": "这个韩语可以刷卡吗？",
+    "pinyin": "zhège Hányǔ kěyǐ shuākǎ ma?",
+    "korean_pron": "저거 한위 커이 슈아카 마?",
+    "korean": "이 한국어는 카드 결제가 되나요?"
+  },
+  {
+    "id": 701,
+    "hanzi": "这个咖啡可以现金支付吗？",
+    "pinyin": "zhège kāfēi kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 카페이 커이 시앤진 즈푸 마?",
+    "korean": "이 커피는 현금 결제가 되나요?"
+  },
+  {
+    "id": 702,
+    "hanzi": "这个茶可以现金支付吗？",
+    "pinyin": "zhège chá kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 차 커이 시앤진 즈푸 마?",
+    "korean": "이 차는 현금 결제가 되나요?"
+  },
+  {
+    "id": 703,
+    "hanzi": "这个水可以现金支付吗？",
+    "pinyin": "zhège shuǐ kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 쉐이 커이 시앤진 즈푸 마?",
+    "korean": "이 물은 현금 결제가 되나요?"
+  },
+  {
+    "id": 704,
+    "hanzi": "这个米饭可以现金支付吗？",
+    "pinyin": "zhège mǐfàn kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 미판 커이 시앤진 즈푸 마?",
+    "korean": "이 밥은 현금 결제가 되나요?"
+  },
+  {
+    "id": 705,
+    "hanzi": "这个面条可以现金支付吗？",
+    "pinyin": "zhège miàntiáo kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 몐탸오 커이 시앤진 즈푸 마?",
+    "korean": "이 면은 현금 결제가 되나요?"
+  },
+  {
+    "id": 706,
+    "hanzi": "这个地铁可以现金支付吗？",
+    "pinyin": "zhège dìtiě kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 디톄 커이 시앤진 즈푸 마?",
+    "korean": "이 지하철은 현금 결제가 되나요?"
+  },
+  {
+    "id": 707,
+    "hanzi": "这个出租车可以现金支付吗？",
+    "pinyin": "zhège chūzūchē kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 추주처 커이 시앤진 즈푸 마?",
+    "korean": "이 택시는 현금 결제가 되나요?"
+  },
+  {
+    "id": 708,
+    "hanzi": "这个公交车可以现金支付吗？",
+    "pinyin": "zhège gōngjiāochē kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 공자오처 커이 시앤진 즈푸 마?",
+    "korean": "이 버스는 현금 결제가 되나요?"
+  },
+  {
+    "id": 709,
+    "hanzi": "这个酒店可以现金支付吗？",
+    "pinyin": "zhège jiǔdiàn kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 지우뎬 커이 시앤진 즈푸 마?",
+    "korean": "이 호텔은 현금 결제가 되나요?"
+  },
+  {
+    "id": 710,
+    "hanzi": "这个车站可以现金支付吗？",
+    "pinyin": "zhège chēzhàn kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 처잔 커이 시앤진 즈푸 마?",
+    "korean": "이 역은 현금 결제가 되나요?"
+  },
+  {
+    "id": 711,
+    "hanzi": "这个机场可以现金支付吗？",
+    "pinyin": "zhège jīchǎng kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 지창 커이 시앤진 즈푸 마?",
+    "korean": "이 공항은 현금 결제가 되나요?"
+  },
+  {
+    "id": 712,
+    "hanzi": "这个商店可以现金支付吗？",
+    "pinyin": "zhège shāngdiàn kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 상뎬 커이 시앤진 즈푸 마?",
+    "korean": "이 가게는 현금 결제가 되나요?"
+  },
+  {
+    "id": 713,
+    "hanzi": "这个医院可以现金支付吗？",
+    "pinyin": "zhège yīyuàn kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 이위엔 커이 시앤진 즈푸 마?",
+    "korean": "이 병원은 현금 결제가 되나요?"
+  },
+  {
+    "id": 714,
+    "hanzi": "这个厕所可以现金支付吗？",
+    "pinyin": "zhège cèsuǒ kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 처쒀 커이 시앤진 즈푸 마?",
+    "korean": "이 화장실은 현금 결제가 되나요?"
+  },
+  {
+    "id": 715,
+    "hanzi": "这个朋友可以现金支付吗？",
+    "pinyin": "zhège péngyou kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 펑요우 커이 시앤진 즈푸 마?",
+    "korean": "이 친구는 현금 결제가 되나요?"
+  },
+  {
+    "id": 716,
+    "hanzi": "这个老师可以现金支付吗？",
+    "pinyin": "zhège lǎoshī kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 라오스 커이 시앤진 즈푸 마?",
+    "korean": "이 선생님은 현금 결제가 되나요?"
+  },
+  {
+    "id": 717,
+    "hanzi": "这个手机可以现金支付吗？",
+    "pinyin": "zhège shǒujī kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 서우지 커이 시앤진 즈푸 마?",
+    "korean": "이 휴대폰은 현금 결제가 되나요?"
+  },
+  {
+    "id": 718,
+    "hanzi": "这个地图可以现金支付吗？",
+    "pinyin": "zhège dìtú kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 디투 커이 시앤진 즈푸 마?",
+    "korean": "이 지도는 현금 결제가 되나요?"
+  },
+  {
+    "id": 719,
+    "hanzi": "这个菜单可以现金支付吗？",
+    "pinyin": "zhège càidān kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 차이단 커이 시앤진 즈푸 마?",
+    "korean": "이 메뉴는 현금 결제가 되나요?"
+  },
+  {
+    "id": 720,
+    "hanzi": "这个票可以现金支付吗？",
+    "pinyin": "zhège piào kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 퍄오 커이 시앤진 즈푸 마?",
+    "korean": "이 표는 현금 결제가 되나요?"
+  },
+  {
+    "id": 721,
+    "hanzi": "这个房间可以现金支付吗？",
+    "pinyin": "zhège fángjiān kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 팡지앤 커이 시앤진 즈푸 마?",
+    "korean": "이 방은 현금 결제가 되나요?"
+  },
+  {
+    "id": 722,
+    "hanzi": "这个药可以现金支付吗？",
+    "pinyin": "zhège yào kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 야오 커이 시앤진 즈푸 마?",
+    "korean": "이 약은 현금 결제가 되나요?"
+  },
+  {
+    "id": 723,
+    "hanzi": "这个时间可以现金支付吗？",
+    "pinyin": "zhège shíjiān kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 스지앤 커이 시앤진 즈푸 마?",
+    "korean": "이 시간은 현금 결제가 되나요?"
+  },
+  {
+    "id": 724,
+    "hanzi": "这个中文可以现金支付吗？",
+    "pinyin": "zhège Zhōngwén kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 중원 커이 시앤진 즈푸 마?",
+    "korean": "이 중국어는 현금 결제가 되나요?"
+  },
+  {
+    "id": 725,
+    "hanzi": "这个韩语可以现金支付吗？",
+    "pinyin": "zhège Hányǔ kěyǐ xiànjīn zhīfù ma?",
+    "korean_pron": "저거 한위 커이 시앤진 즈푸 마?",
+    "korean": "이 한국어는 현금 결제가 되나요?"
+  },
+  {
+    "id": 726,
+    "hanzi": "请把咖啡打包。",
+    "pinyin": "qǐng bǎ kāfēi dǎbāo.",
+    "korean_pron": "칭 바 카페이 다바오.",
+    "korean": "커피를 포장해 주세요."
+  },
+  {
+    "id": 727,
+    "hanzi": "请把茶打包。",
+    "pinyin": "qǐng bǎ chá dǎbāo.",
+    "korean_pron": "칭 바 차 다바오.",
+    "korean": "차를 포장해 주세요."
+  },
+  {
+    "id": 728,
+    "hanzi": "请把水打包。",
+    "pinyin": "qǐng bǎ shuǐ dǎbāo.",
+    "korean_pron": "칭 바 쉐이 다바오.",
+    "korean": "물을 포장해 주세요."
+  },
+  {
+    "id": 729,
+    "hanzi": "请把米饭打包。",
+    "pinyin": "qǐng bǎ mǐfàn dǎbāo.",
+    "korean_pron": "칭 바 미판 다바오.",
+    "korean": "밥을 포장해 주세요."
+  },
+  {
+    "id": 730,
+    "hanzi": "请把面条打包。",
+    "pinyin": "qǐng bǎ miàntiáo dǎbāo.",
+    "korean_pron": "칭 바 몐탸오 다바오.",
+    "korean": "면을 포장해 주세요."
+  },
+  {
+    "id": 731,
+    "hanzi": "请把地铁打包。",
+    "pinyin": "qǐng bǎ dìtiě dǎbāo.",
+    "korean_pron": "칭 바 디톄 다바오.",
+    "korean": "지하철을 포장해 주세요."
+  },
+  {
+    "id": 732,
+    "hanzi": "请把出租车打包。",
+    "pinyin": "qǐng bǎ chūzūchē dǎbāo.",
+    "korean_pron": "칭 바 추주처 다바오.",
+    "korean": "택시를 포장해 주세요."
+  },
+  {
+    "id": 733,
+    "hanzi": "请把公交车打包。",
+    "pinyin": "qǐng bǎ gōngjiāochē dǎbāo.",
+    "korean_pron": "칭 바 공자오처 다바오.",
+    "korean": "버스를 포장해 주세요."
+  },
+  {
+    "id": 734,
+    "hanzi": "请把酒店打包。",
+    "pinyin": "qǐng bǎ jiǔdiàn dǎbāo.",
+    "korean_pron": "칭 바 지우뎬 다바오.",
+    "korean": "호텔을 포장해 주세요."
+  },
+  {
+    "id": 735,
+    "hanzi": "请把车站打包。",
+    "pinyin": "qǐng bǎ chēzhàn dǎbāo.",
+    "korean_pron": "칭 바 처잔 다바오.",
+    "korean": "역을 포장해 주세요."
+  },
+  {
+    "id": 736,
+    "hanzi": "请把机场打包。",
+    "pinyin": "qǐng bǎ jīchǎng dǎbāo.",
+    "korean_pron": "칭 바 지창 다바오.",
+    "korean": "공항을 포장해 주세요."
+  },
+  {
+    "id": 737,
+    "hanzi": "请把商店打包。",
+    "pinyin": "qǐng bǎ shāngdiàn dǎbāo.",
+    "korean_pron": "칭 바 상뎬 다바오.",
+    "korean": "가게를 포장해 주세요."
+  },
+  {
+    "id": 738,
+    "hanzi": "请把医院打包。",
+    "pinyin": "qǐng bǎ yīyuàn dǎbāo.",
+    "korean_pron": "칭 바 이위엔 다바오.",
+    "korean": "병원을 포장해 주세요."
+  },
+  {
+    "id": 739,
+    "hanzi": "请把厕所打包。",
+    "pinyin": "qǐng bǎ cèsuǒ dǎbāo.",
+    "korean_pron": "칭 바 처쒀 다바오.",
+    "korean": "화장실을 포장해 주세요."
+  },
+  {
+    "id": 740,
+    "hanzi": "请把朋友打包。",
+    "pinyin": "qǐng bǎ péngyou dǎbāo.",
+    "korean_pron": "칭 바 펑요우 다바오.",
+    "korean": "친구를 포장해 주세요."
+  },
+  {
+    "id": 741,
+    "hanzi": "请把老师打包。",
+    "pinyin": "qǐng bǎ lǎoshī dǎbāo.",
+    "korean_pron": "칭 바 라오스 다바오.",
+    "korean": "선생님을 포장해 주세요."
+  },
+  {
+    "id": 742,
+    "hanzi": "请把手机打包。",
+    "pinyin": "qǐng bǎ shǒujī dǎbāo.",
+    "korean_pron": "칭 바 서우지 다바오.",
+    "korean": "휴대폰을 포장해 주세요."
+  },
+  {
+    "id": 743,
+    "hanzi": "请把地图打包。",
+    "pinyin": "qǐng bǎ dìtú dǎbāo.",
+    "korean_pron": "칭 바 디투 다바오.",
+    "korean": "지도를 포장해 주세요."
+  },
+  {
+    "id": 744,
+    "hanzi": "请把菜单打包。",
+    "pinyin": "qǐng bǎ càidān dǎbāo.",
+    "korean_pron": "칭 바 차이단 다바오.",
+    "korean": "메뉴를 포장해 주세요."
+  },
+  {
+    "id": 745,
+    "hanzi": "请把票打包。",
+    "pinyin": "qǐng bǎ piào dǎbāo.",
+    "korean_pron": "칭 바 퍄오 다바오.",
+    "korean": "표를 포장해 주세요."
+  },
+  {
+    "id": 746,
+    "hanzi": "请把房间打包。",
+    "pinyin": "qǐng bǎ fángjiān dǎbāo.",
+    "korean_pron": "칭 바 팡지앤 다바오.",
+    "korean": "방을 포장해 주세요."
+  },
+  {
+    "id": 747,
+    "hanzi": "请把药打包。",
+    "pinyin": "qǐng bǎ yào dǎbāo.",
+    "korean_pron": "칭 바 야오 다바오.",
+    "korean": "약을 포장해 주세요."
+  },
+  {
+    "id": 748,
+    "hanzi": "请把时间打包。",
+    "pinyin": "qǐng bǎ shíjiān dǎbāo.",
+    "korean_pron": "칭 바 스지앤 다바오.",
+    "korean": "시간을 포장해 주세요."
+  },
+  {
+    "id": 749,
+    "hanzi": "请把中文打包。",
+    "pinyin": "qǐng bǎ Zhōngwén dǎbāo.",
+    "korean_pron": "칭 바 중원 다바오.",
+    "korean": "중국어를 포장해 주세요."
+  },
+  {
+    "id": 750,
+    "hanzi": "请把韩语打包。",
+    "pinyin": "qǐng bǎ Hányǔ dǎbāo.",
+    "korean_pron": "칭 바 한위 다바오.",
+    "korean": "한국어를 포장해 주세요."
+  },
+  {
+    "id": 751,
+    "hanzi": "我想换一个咖啡。",
+    "pinyin": "wǒ xiǎng huàn yíge kāfēi.",
+    "korean_pron": "워 시앙 환 이가 카페이.",
+    "korean": "저는 커피를 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 752,
+    "hanzi": "我想换一个茶。",
+    "pinyin": "wǒ xiǎng huàn yíge chá.",
+    "korean_pron": "워 시앙 환 이가 차.",
+    "korean": "저는 차를 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 753,
+    "hanzi": "我想换一个水。",
+    "pinyin": "wǒ xiǎng huàn yíge shuǐ.",
+    "korean_pron": "워 시앙 환 이가 쉐이.",
+    "korean": "저는 물을 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 754,
+    "hanzi": "我想换一个米饭。",
+    "pinyin": "wǒ xiǎng huàn yíge mǐfàn.",
+    "korean_pron": "워 시앙 환 이가 미판.",
+    "korean": "저는 밥을 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 755,
+    "hanzi": "我想换一个面条。",
+    "pinyin": "wǒ xiǎng huàn yíge miàntiáo.",
+    "korean_pron": "워 시앙 환 이가 몐탸오.",
+    "korean": "저는 면을 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 756,
+    "hanzi": "我想换一个地铁。",
+    "pinyin": "wǒ xiǎng huàn yíge dìtiě.",
+    "korean_pron": "워 시앙 환 이가 디톄.",
+    "korean": "저는 지하철을 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 757,
+    "hanzi": "我想换一个出租车。",
+    "pinyin": "wǒ xiǎng huàn yíge chūzūchē.",
+    "korean_pron": "워 시앙 환 이가 추주처.",
+    "korean": "저는 택시를 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 758,
+    "hanzi": "我想换一个公交车。",
+    "pinyin": "wǒ xiǎng huàn yíge gōngjiāochē.",
+    "korean_pron": "워 시앙 환 이가 공자오처.",
+    "korean": "저는 버스를 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 759,
+    "hanzi": "我想换一个酒店。",
+    "pinyin": "wǒ xiǎng huàn yíge jiǔdiàn.",
+    "korean_pron": "워 시앙 환 이가 지우뎬.",
+    "korean": "저는 호텔을 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 760,
+    "hanzi": "我想换一个车站。",
+    "pinyin": "wǒ xiǎng huàn yíge chēzhàn.",
+    "korean_pron": "워 시앙 환 이가 처잔.",
+    "korean": "저는 역을 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 761,
+    "hanzi": "我想换一个机场。",
+    "pinyin": "wǒ xiǎng huàn yíge jīchǎng.",
+    "korean_pron": "워 시앙 환 이가 지창.",
+    "korean": "저는 공항을 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 762,
+    "hanzi": "我想换一个商店。",
+    "pinyin": "wǒ xiǎng huàn yíge shāngdiàn.",
+    "korean_pron": "워 시앙 환 이가 상뎬.",
+    "korean": "저는 가게를 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 763,
+    "hanzi": "我想换一个医院。",
+    "pinyin": "wǒ xiǎng huàn yíge yīyuàn.",
+    "korean_pron": "워 시앙 환 이가 이위엔.",
+    "korean": "저는 병원을 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 764,
+    "hanzi": "我想换一个厕所。",
+    "pinyin": "wǒ xiǎng huàn yíge cèsuǒ.",
+    "korean_pron": "워 시앙 환 이가 처쒀.",
+    "korean": "저는 화장실을 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 765,
+    "hanzi": "我想换一个朋友。",
+    "pinyin": "wǒ xiǎng huàn yíge péngyou.",
+    "korean_pron": "워 시앙 환 이가 펑요우.",
+    "korean": "저는 친구를 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 766,
+    "hanzi": "我想换一个老师。",
+    "pinyin": "wǒ xiǎng huàn yíge lǎoshī.",
+    "korean_pron": "워 시앙 환 이가 라오스.",
+    "korean": "저는 선생님을 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 767,
+    "hanzi": "我想换一个手机。",
+    "pinyin": "wǒ xiǎng huàn yíge shǒujī.",
+    "korean_pron": "워 시앙 환 이가 서우지.",
+    "korean": "저는 휴대폰을 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 768,
+    "hanzi": "我想换一个地图。",
+    "pinyin": "wǒ xiǎng huàn yíge dìtú.",
+    "korean_pron": "워 시앙 환 이가 디투.",
+    "korean": "저는 지도를 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 769,
+    "hanzi": "我想换一个菜单。",
+    "pinyin": "wǒ xiǎng huàn yíge càidān.",
+    "korean_pron": "워 시앙 환 이가 차이단.",
+    "korean": "저는 메뉴를 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 770,
+    "hanzi": "我想换一个票。",
+    "pinyin": "wǒ xiǎng huàn yíge piào.",
+    "korean_pron": "워 시앙 환 이가 퍄오.",
+    "korean": "저는 표를 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 771,
+    "hanzi": "我想换一个房间。",
+    "pinyin": "wǒ xiǎng huàn yíge fángjiān.",
+    "korean_pron": "워 시앙 환 이가 팡지앤.",
+    "korean": "저는 방을 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 772,
+    "hanzi": "我想换一个药。",
+    "pinyin": "wǒ xiǎng huàn yíge yào.",
+    "korean_pron": "워 시앙 환 이가 야오.",
+    "korean": "저는 약을 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 773,
+    "hanzi": "我想换一个时间。",
+    "pinyin": "wǒ xiǎng huàn yíge shíjiān.",
+    "korean_pron": "워 시앙 환 이가 스지앤.",
+    "korean": "저는 시간을 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 774,
+    "hanzi": "我想换一个中文。",
+    "pinyin": "wǒ xiǎng huàn yíge Zhōngwén.",
+    "korean_pron": "워 시앙 환 이가 중원.",
+    "korean": "저는 중국어를 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 775,
+    "hanzi": "我想换一个韩语。",
+    "pinyin": "wǒ xiǎng huàn yíge Hányǔ.",
+    "korean_pron": "워 시앙 환 이가 한위.",
+    "korean": "저는 한국어를 하나 바꾸고 싶어요."
+  },
+  {
+    "id": 776,
+    "hanzi": "这个咖啡可以退吗？",
+    "pinyin": "zhège kāfēi kěyǐ tuì ma?",
+    "korean_pron": "저거 카페이 커이 투이 마?",
+    "korean": "이 커피는 환불할 수 있나요?"
+  },
+  {
+    "id": 777,
+    "hanzi": "这个茶可以退吗？",
+    "pinyin": "zhège chá kěyǐ tuì ma?",
+    "korean_pron": "저거 차 커이 투이 마?",
+    "korean": "이 차는 환불할 수 있나요?"
+  },
+  {
+    "id": 778,
+    "hanzi": "这个水可以退吗？",
+    "pinyin": "zhège shuǐ kěyǐ tuì ma?",
+    "korean_pron": "저거 쉐이 커이 투이 마?",
+    "korean": "이 물은 환불할 수 있나요?"
+  },
+  {
+    "id": 779,
+    "hanzi": "这个米饭可以退吗？",
+    "pinyin": "zhège mǐfàn kěyǐ tuì ma?",
+    "korean_pron": "저거 미판 커이 투이 마?",
+    "korean": "이 밥은 환불할 수 있나요?"
+  },
+  {
+    "id": 780,
+    "hanzi": "这个面条可以退吗？",
+    "pinyin": "zhège miàntiáo kěyǐ tuì ma?",
+    "korean_pron": "저거 몐탸오 커이 투이 마?",
+    "korean": "이 면은 환불할 수 있나요?"
+  },
+  {
+    "id": 781,
+    "hanzi": "这个地铁可以退吗？",
+    "pinyin": "zhège dìtiě kěyǐ tuì ma?",
+    "korean_pron": "저거 디톄 커이 투이 마?",
+    "korean": "이 지하철은 환불할 수 있나요?"
+  },
+  {
+    "id": 782,
+    "hanzi": "这个出租车可以退吗？",
+    "pinyin": "zhège chūzūchē kěyǐ tuì ma?",
+    "korean_pron": "저거 추주처 커이 투이 마?",
+    "korean": "이 택시는 환불할 수 있나요?"
+  },
+  {
+    "id": 783,
+    "hanzi": "这个公交车可以退吗？",
+    "pinyin": "zhège gōngjiāochē kěyǐ tuì ma?",
+    "korean_pron": "저거 공자오처 커이 투이 마?",
+    "korean": "이 버스는 환불할 수 있나요?"
+  },
+  {
+    "id": 784,
+    "hanzi": "这个酒店可以退吗？",
+    "pinyin": "zhège jiǔdiàn kěyǐ tuì ma?",
+    "korean_pron": "저거 지우뎬 커이 투이 마?",
+    "korean": "이 호텔은 환불할 수 있나요?"
+  },
+  {
+    "id": 785,
+    "hanzi": "这个车站可以退吗？",
+    "pinyin": "zhège chēzhàn kěyǐ tuì ma?",
+    "korean_pron": "저거 처잔 커이 투이 마?",
+    "korean": "이 역은 환불할 수 있나요?"
+  },
+  {
+    "id": 786,
+    "hanzi": "这个机场可以退吗？",
+    "pinyin": "zhège jīchǎng kěyǐ tuì ma?",
+    "korean_pron": "저거 지창 커이 투이 마?",
+    "korean": "이 공항은 환불할 수 있나요?"
+  },
+  {
+    "id": 787,
+    "hanzi": "这个商店可以退吗？",
+    "pinyin": "zhège shāngdiàn kěyǐ tuì ma?",
+    "korean_pron": "저거 상뎬 커이 투이 마?",
+    "korean": "이 가게는 환불할 수 있나요?"
+  },
+  {
+    "id": 788,
+    "hanzi": "这个医院可以退吗？",
+    "pinyin": "zhège yīyuàn kěyǐ tuì ma?",
+    "korean_pron": "저거 이위엔 커이 투이 마?",
+    "korean": "이 병원은 환불할 수 있나요?"
+  },
+  {
+    "id": 789,
+    "hanzi": "这个厕所可以退吗？",
+    "pinyin": "zhège cèsuǒ kěyǐ tuì ma?",
+    "korean_pron": "저거 처쒀 커이 투이 마?",
+    "korean": "이 화장실은 환불할 수 있나요?"
+  },
+  {
+    "id": 790,
+    "hanzi": "这个朋友可以退吗？",
+    "pinyin": "zhège péngyou kěyǐ tuì ma?",
+    "korean_pron": "저거 펑요우 커이 투이 마?",
+    "korean": "이 친구는 환불할 수 있나요?"
+  },
+  {
+    "id": 791,
+    "hanzi": "这个老师可以退吗？",
+    "pinyin": "zhège lǎoshī kěyǐ tuì ma?",
+    "korean_pron": "저거 라오스 커이 투이 마?",
+    "korean": "이 선생님은 환불할 수 있나요?"
+  },
+  {
+    "id": 792,
+    "hanzi": "这个手机可以退吗？",
+    "pinyin": "zhège shǒujī kěyǐ tuì ma?",
+    "korean_pron": "저거 서우지 커이 투이 마?",
+    "korean": "이 휴대폰은 환불할 수 있나요?"
+  },
+  {
+    "id": 793,
+    "hanzi": "这个地图可以退吗？",
+    "pinyin": "zhège dìtú kěyǐ tuì ma?",
+    "korean_pron": "저거 디투 커이 투이 마?",
+    "korean": "이 지도는 환불할 수 있나요?"
+  },
+  {
+    "id": 794,
+    "hanzi": "这个菜单可以退吗？",
+    "pinyin": "zhège càidān kěyǐ tuì ma?",
+    "korean_pron": "저거 차이단 커이 투이 마?",
+    "korean": "이 메뉴는 환불할 수 있나요?"
+  },
+  {
+    "id": 795,
+    "hanzi": "这个票可以退吗？",
+    "pinyin": "zhège piào kěyǐ tuì ma?",
+    "korean_pron": "저거 퍄오 커이 투이 마?",
+    "korean": "이 표는 환불할 수 있나요?"
+  },
+  {
+    "id": 796,
+    "hanzi": "这个房间可以退吗？",
+    "pinyin": "zhège fángjiān kěyǐ tuì ma?",
+    "korean_pron": "저거 팡지앤 커이 투이 마?",
+    "korean": "이 방은 환불할 수 있나요?"
+  },
+  {
+    "id": 797,
+    "hanzi": "这个药可以退吗？",
+    "pinyin": "zhège yào kěyǐ tuì ma?",
+    "korean_pron": "저거 야오 커이 투이 마?",
+    "korean": "이 약은 환불할 수 있나요?"
+  },
+  {
+    "id": 798,
+    "hanzi": "这个时间可以退吗？",
+    "pinyin": "zhège shíjiān kěyǐ tuì ma?",
+    "korean_pron": "저거 스지앤 커이 투이 마?",
+    "korean": "이 시간은 환불할 수 있나요?"
+  },
+  {
+    "id": 799,
+    "hanzi": "这个中文可以退吗？",
+    "pinyin": "zhège Zhōngwén kěyǐ tuì ma?",
+    "korean_pron": "저거 중원 커이 투이 마?",
+    "korean": "이 중국어는 환불할 수 있나요?"
+  },
+  {
+    "id": 800,
+    "hanzi": "这个韩语可以退吗？",
+    "pinyin": "zhège Hányǔ kěyǐ tuì ma?",
+    "korean_pron": "저거 한위 커이 투이 마?",
+    "korean": "이 한국어는 환불할 수 있나요?"
+  },
+  {
+    "id": 801,
+    "hanzi": "我忘了带咖啡。",
+    "pinyin": "wǒ wàng le dài kāfēi.",
+    "korean_pron": "워 왕 러 따이 카페이.",
+    "korean": "저는 커피를 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 802,
+    "hanzi": "我忘了带茶。",
+    "pinyin": "wǒ wàng le dài chá.",
+    "korean_pron": "워 왕 러 따이 차.",
+    "korean": "저는 차를 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 803,
+    "hanzi": "我忘了带水。",
+    "pinyin": "wǒ wàng le dài shuǐ.",
+    "korean_pron": "워 왕 러 따이 쉐이.",
+    "korean": "저는 물을 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 804,
+    "hanzi": "我忘了带米饭。",
+    "pinyin": "wǒ wàng le dài mǐfàn.",
+    "korean_pron": "워 왕 러 따이 미판.",
+    "korean": "저는 밥을 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 805,
+    "hanzi": "我忘了带面条。",
+    "pinyin": "wǒ wàng le dài miàntiáo.",
+    "korean_pron": "워 왕 러 따이 몐탸오.",
+    "korean": "저는 면을 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 806,
+    "hanzi": "我忘了带地铁。",
+    "pinyin": "wǒ wàng le dài dìtiě.",
+    "korean_pron": "워 왕 러 따이 디톄.",
+    "korean": "저는 지하철을 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 807,
+    "hanzi": "我忘了带出租车。",
+    "pinyin": "wǒ wàng le dài chūzūchē.",
+    "korean_pron": "워 왕 러 따이 추주처.",
+    "korean": "저는 택시를 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 808,
+    "hanzi": "我忘了带公交车。",
+    "pinyin": "wǒ wàng le dài gōngjiāochē.",
+    "korean_pron": "워 왕 러 따이 공자오처.",
+    "korean": "저는 버스를 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 809,
+    "hanzi": "我忘了带酒店。",
+    "pinyin": "wǒ wàng le dài jiǔdiàn.",
+    "korean_pron": "워 왕 러 따이 지우뎬.",
+    "korean": "저는 호텔을 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 810,
+    "hanzi": "我忘了带车站。",
+    "pinyin": "wǒ wàng le dài chēzhàn.",
+    "korean_pron": "워 왕 러 따이 처잔.",
+    "korean": "저는 역을 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 811,
+    "hanzi": "我忘了带机场。",
+    "pinyin": "wǒ wàng le dài jīchǎng.",
+    "korean_pron": "워 왕 러 따이 지창.",
+    "korean": "저는 공항을 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 812,
+    "hanzi": "我忘了带商店。",
+    "pinyin": "wǒ wàng le dài shāngdiàn.",
+    "korean_pron": "워 왕 러 따이 상뎬.",
+    "korean": "저는 가게를 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 813,
+    "hanzi": "我忘了带医院。",
+    "pinyin": "wǒ wàng le dài yīyuàn.",
+    "korean_pron": "워 왕 러 따이 이위엔.",
+    "korean": "저는 병원을 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 814,
+    "hanzi": "我忘了带厕所。",
+    "pinyin": "wǒ wàng le dài cèsuǒ.",
+    "korean_pron": "워 왕 러 따이 처쒀.",
+    "korean": "저는 화장실을 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 815,
+    "hanzi": "我忘了带朋友。",
+    "pinyin": "wǒ wàng le dài péngyou.",
+    "korean_pron": "워 왕 러 따이 펑요우.",
+    "korean": "저는 친구를 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 816,
+    "hanzi": "我忘了带老师。",
+    "pinyin": "wǒ wàng le dài lǎoshī.",
+    "korean_pron": "워 왕 러 따이 라오스.",
+    "korean": "저는 선생님을 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 817,
+    "hanzi": "我忘了带手机。",
+    "pinyin": "wǒ wàng le dài shǒujī.",
+    "korean_pron": "워 왕 러 따이 서우지.",
+    "korean": "저는 휴대폰을 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 818,
+    "hanzi": "我忘了带地图。",
+    "pinyin": "wǒ wàng le dài dìtú.",
+    "korean_pron": "워 왕 러 따이 디투.",
+    "korean": "저는 지도를 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 819,
+    "hanzi": "我忘了带菜单。",
+    "pinyin": "wǒ wàng le dài càidān.",
+    "korean_pron": "워 왕 러 따이 차이단.",
+    "korean": "저는 메뉴를 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 820,
+    "hanzi": "我忘了带票。",
+    "pinyin": "wǒ wàng le dài piào.",
+    "korean_pron": "워 왕 러 따이 퍄오.",
+    "korean": "저는 표를 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 821,
+    "hanzi": "我忘了带房间。",
+    "pinyin": "wǒ wàng le dài fángjiān.",
+    "korean_pron": "워 왕 러 따이 팡지앤.",
+    "korean": "저는 방을 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 822,
+    "hanzi": "我忘了带药。",
+    "pinyin": "wǒ wàng le dài yào.",
+    "korean_pron": "워 왕 러 따이 야오.",
+    "korean": "저는 약을 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 823,
+    "hanzi": "我忘了带时间。",
+    "pinyin": "wǒ wàng le dài shíjiān.",
+    "korean_pron": "워 왕 러 따이 스지앤.",
+    "korean": "저는 시간을 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 824,
+    "hanzi": "我忘了带中文。",
+    "pinyin": "wǒ wàng le dài Zhōngwén.",
+    "korean_pron": "워 왕 러 따이 중원.",
+    "korean": "저는 중국어를 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 825,
+    "hanzi": "我忘了带韩语。",
+    "pinyin": "wǒ wàng le dài Hányǔ.",
+    "korean_pron": "워 왕 러 따이 한위.",
+    "korean": "저는 한국어를 가져오는 걸 깜빡했어요."
+  },
+  {
+    "id": 826,
+    "hanzi": "我找不到我的咖啡。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de kāfēi.",
+    "korean_pron": "워 자오 부 따오 워 더 카페이.",
+    "korean": "제 커피를 찾을 수 없어요."
+  },
+  {
+    "id": 827,
+    "hanzi": "我找不到我的茶。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de chá.",
+    "korean_pron": "워 자오 부 따오 워 더 차.",
+    "korean": "제 차를 찾을 수 없어요."
+  },
+  {
+    "id": 828,
+    "hanzi": "我找不到我的水。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de shuǐ.",
+    "korean_pron": "워 자오 부 따오 워 더 쉐이.",
+    "korean": "제 물을 찾을 수 없어요."
+  },
+  {
+    "id": 829,
+    "hanzi": "我找不到我的米饭。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de mǐfàn.",
+    "korean_pron": "워 자오 부 따오 워 더 미판.",
+    "korean": "제 밥을 찾을 수 없어요."
+  },
+  {
+    "id": 830,
+    "hanzi": "我找不到我的面条。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de miàntiáo.",
+    "korean_pron": "워 자오 부 따오 워 더 몐탸오.",
+    "korean": "제 면을 찾을 수 없어요."
+  },
+  {
+    "id": 831,
+    "hanzi": "我找不到我的地铁。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de dìtiě.",
+    "korean_pron": "워 자오 부 따오 워 더 디톄.",
+    "korean": "제 지하철을 찾을 수 없어요."
+  },
+  {
+    "id": 832,
+    "hanzi": "我找不到我的出租车。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de chūzūchē.",
+    "korean_pron": "워 자오 부 따오 워 더 추주처.",
+    "korean": "제 택시를 찾을 수 없어요."
+  },
+  {
+    "id": 833,
+    "hanzi": "我找不到我的公交车。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de gōngjiāochē.",
+    "korean_pron": "워 자오 부 따오 워 더 공자오처.",
+    "korean": "제 버스를 찾을 수 없어요."
+  },
+  {
+    "id": 834,
+    "hanzi": "我找不到我的酒店。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de jiǔdiàn.",
+    "korean_pron": "워 자오 부 따오 워 더 지우뎬.",
+    "korean": "제 호텔을 찾을 수 없어요."
+  },
+  {
+    "id": 835,
+    "hanzi": "我找不到我的车站。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de chēzhàn.",
+    "korean_pron": "워 자오 부 따오 워 더 처잔.",
+    "korean": "제 역을 찾을 수 없어요."
+  },
+  {
+    "id": 836,
+    "hanzi": "我找不到我的机场。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de jīchǎng.",
+    "korean_pron": "워 자오 부 따오 워 더 지창.",
+    "korean": "제 공항을 찾을 수 없어요."
+  },
+  {
+    "id": 837,
+    "hanzi": "我找不到我的商店。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de shāngdiàn.",
+    "korean_pron": "워 자오 부 따오 워 더 상뎬.",
+    "korean": "제 가게를 찾을 수 없어요."
+  },
+  {
+    "id": 838,
+    "hanzi": "我找不到我的医院。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de yīyuàn.",
+    "korean_pron": "워 자오 부 따오 워 더 이위엔.",
+    "korean": "제 병원을 찾을 수 없어요."
+  },
+  {
+    "id": 839,
+    "hanzi": "我找不到我的厕所。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de cèsuǒ.",
+    "korean_pron": "워 자오 부 따오 워 더 처쒀.",
+    "korean": "제 화장실을 찾을 수 없어요."
+  },
+  {
+    "id": 840,
+    "hanzi": "我找不到我的朋友。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de péngyou.",
+    "korean_pron": "워 자오 부 따오 워 더 펑요우.",
+    "korean": "제 친구를 찾을 수 없어요."
+  },
+  {
+    "id": 841,
+    "hanzi": "我找不到我的老师。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de lǎoshī.",
+    "korean_pron": "워 자오 부 따오 워 더 라오스.",
+    "korean": "제 선생님을 찾을 수 없어요."
+  },
+  {
+    "id": 842,
+    "hanzi": "我找不到我的手机。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de shǒujī.",
+    "korean_pron": "워 자오 부 따오 워 더 서우지.",
+    "korean": "제 휴대폰을 찾을 수 없어요."
+  },
+  {
+    "id": 843,
+    "hanzi": "我找不到我的地图。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de dìtú.",
+    "korean_pron": "워 자오 부 따오 워 더 디투.",
+    "korean": "제 지도를 찾을 수 없어요."
+  },
+  {
+    "id": 844,
+    "hanzi": "我找不到我的菜单。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de càidān.",
+    "korean_pron": "워 자오 부 따오 워 더 차이단.",
+    "korean": "제 메뉴를 찾을 수 없어요."
+  },
+  {
+    "id": 845,
+    "hanzi": "我找不到我的票。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de piào.",
+    "korean_pron": "워 자오 부 따오 워 더 퍄오.",
+    "korean": "제 표를 찾을 수 없어요."
+  },
+  {
+    "id": 846,
+    "hanzi": "我找不到我的房间。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de fángjiān.",
+    "korean_pron": "워 자오 부 따오 워 더 팡지앤.",
+    "korean": "제 방을 찾을 수 없어요."
+  },
+  {
+    "id": 847,
+    "hanzi": "我找不到我的药。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de yào.",
+    "korean_pron": "워 자오 부 따오 워 더 야오.",
+    "korean": "제 약을 찾을 수 없어요."
+  },
+  {
+    "id": 848,
+    "hanzi": "我找不到我的时间。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de shíjiān.",
+    "korean_pron": "워 자오 부 따오 워 더 스지앤.",
+    "korean": "제 시간을 찾을 수 없어요."
+  },
+  {
+    "id": 849,
+    "hanzi": "我找不到我的中文。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de Zhōngwén.",
+    "korean_pron": "워 자오 부 따오 워 더 중원.",
+    "korean": "제 중국어를 찾을 수 없어요."
+  },
+  {
+    "id": 850,
+    "hanzi": "我找不到我的韩语。",
+    "pinyin": "wǒ zhǎo bú dào wǒ de Hányǔ.",
+    "korean_pron": "워 자오 부 따오 워 더 한위.",
+    "korean": "제 한국어를 찾을 수 없어요."
+  },
+  {
+    "id": 851,
+    "hanzi": "请等我两分钟，我去拿咖啡。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná kāfēi.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 카페이.",
+    "korean": "2분만 기다려 주세요. 커피를 가지러 갈게요."
+  },
+  {
+    "id": 852,
+    "hanzi": "请等我两分钟，我去拿茶。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná chá.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 차.",
+    "korean": "2분만 기다려 주세요. 차를 가지러 갈게요."
+  },
+  {
+    "id": 853,
+    "hanzi": "请等我两分钟，我去拿水。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná shuǐ.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 쉐이.",
+    "korean": "2분만 기다려 주세요. 물을 가지러 갈게요."
+  },
+  {
+    "id": 854,
+    "hanzi": "请等我两分钟，我去拿米饭。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná mǐfàn.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 미판.",
+    "korean": "2분만 기다려 주세요. 밥을 가지러 갈게요."
+  },
+  {
+    "id": 855,
+    "hanzi": "请等我两分钟，我去拿面条。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná miàntiáo.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 몐탸오.",
+    "korean": "2분만 기다려 주세요. 면을 가지러 갈게요."
+  },
+  {
+    "id": 856,
+    "hanzi": "请等我两分钟，我去拿地铁。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná dìtiě.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 디톄.",
+    "korean": "2분만 기다려 주세요. 지하철을 가지러 갈게요."
+  },
+  {
+    "id": 857,
+    "hanzi": "请等我两分钟，我去拿出租车。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná chūzūchē.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 추주처.",
+    "korean": "2분만 기다려 주세요. 택시를 가지러 갈게요."
+  },
+  {
+    "id": 858,
+    "hanzi": "请等我两分钟，我去拿公交车。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná gōngjiāochē.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 공자오처.",
+    "korean": "2분만 기다려 주세요. 버스를 가지러 갈게요."
+  },
+  {
+    "id": 859,
+    "hanzi": "请等我两分钟，我去拿酒店。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná jiǔdiàn.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 지우뎬.",
+    "korean": "2분만 기다려 주세요. 호텔을 가지러 갈게요."
+  },
+  {
+    "id": 860,
+    "hanzi": "请等我两分钟，我去拿车站。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná chēzhàn.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 처잔.",
+    "korean": "2분만 기다려 주세요. 역을 가지러 갈게요."
+  },
+  {
+    "id": 861,
+    "hanzi": "请等我两分钟，我去拿机场。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná jīchǎng.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 지창.",
+    "korean": "2분만 기다려 주세요. 공항을 가지러 갈게요."
+  },
+  {
+    "id": 862,
+    "hanzi": "请等我两分钟，我去拿商店。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná shāngdiàn.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 상뎬.",
+    "korean": "2분만 기다려 주세요. 가게를 가지러 갈게요."
+  },
+  {
+    "id": 863,
+    "hanzi": "请等我两分钟，我去拿医院。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná yīyuàn.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 이위엔.",
+    "korean": "2분만 기다려 주세요. 병원을 가지러 갈게요."
+  },
+  {
+    "id": 864,
+    "hanzi": "请等我两分钟，我去拿厕所。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná cèsuǒ.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 처쒀.",
+    "korean": "2분만 기다려 주세요. 화장실을 가지러 갈게요."
+  },
+  {
+    "id": 865,
+    "hanzi": "请等我两分钟，我去拿朋友。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná péngyou.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 펑요우.",
+    "korean": "2분만 기다려 주세요. 친구를 가지러 갈게요."
+  },
+  {
+    "id": 866,
+    "hanzi": "请等我两分钟，我去拿老师。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná lǎoshī.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 라오스.",
+    "korean": "2분만 기다려 주세요. 선생님을 가지러 갈게요."
+  },
+  {
+    "id": 867,
+    "hanzi": "请等我两分钟，我去拿手机。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná shǒujī.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 서우지.",
+    "korean": "2분만 기다려 주세요. 휴대폰을 가지러 갈게요."
+  },
+  {
+    "id": 868,
+    "hanzi": "请等我两分钟，我去拿地图。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná dìtú.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 디투.",
+    "korean": "2분만 기다려 주세요. 지도를 가지러 갈게요."
+  },
+  {
+    "id": 869,
+    "hanzi": "请等我两分钟，我去拿菜单。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná càidān.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 차이단.",
+    "korean": "2분만 기다려 주세요. 메뉴를 가지러 갈게요."
+  },
+  {
+    "id": 870,
+    "hanzi": "请等我两分钟，我去拿票。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná piào.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 퍄오.",
+    "korean": "2분만 기다려 주세요. 표를 가지러 갈게요."
+  },
+  {
+    "id": 871,
+    "hanzi": "请等我两分钟，我去拿房间。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná fángjiān.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 팡지앤.",
+    "korean": "2분만 기다려 주세요. 방을 가지러 갈게요."
+  },
+  {
+    "id": 872,
+    "hanzi": "请等我两分钟，我去拿药。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná yào.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 야오.",
+    "korean": "2분만 기다려 주세요. 약을 가지러 갈게요."
+  },
+  {
+    "id": 873,
+    "hanzi": "请等我两分钟，我去拿时间。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná shíjiān.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 스지앤.",
+    "korean": "2분만 기다려 주세요. 시간을 가지러 갈게요."
+  },
+  {
+    "id": 874,
+    "hanzi": "请等我两分钟，我去拿中文。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná Zhōngwén.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 중원.",
+    "korean": "2분만 기다려 주세요. 중국어를 가지러 갈게요."
+  },
+  {
+    "id": 875,
+    "hanzi": "请等我两分钟，我去拿韩语。",
+    "pinyin": "qǐng děng wǒ liǎng fēnzhōng, wǒ qù ná Hányǔ.",
+    "korean_pron": "칭 덩 워 량 펀종, 워 취 나 한위.",
+    "korean": "2분만 기다려 주세요. 한국어를 가지러 갈게요."
+  },
+  {
+    "id": 876,
+    "hanzi": "我需要两个咖啡。",
+    "pinyin": "wǒ xūyào liǎng ge kāfēi.",
+    "korean_pron": "워 쉬야오 량 거 카페이.",
+    "korean": "저는 커피 두 개가 필요해요."
+  },
+  {
+    "id": 877,
+    "hanzi": "我需要两个茶。",
+    "pinyin": "wǒ xūyào liǎng ge chá.",
+    "korean_pron": "워 쉬야오 량 거 차.",
+    "korean": "저는 차 두 개가 필요해요."
+  },
+  {
+    "id": 878,
+    "hanzi": "我需要两个水。",
+    "pinyin": "wǒ xūyào liǎng ge shuǐ.",
+    "korean_pron": "워 쉬야오 량 거 쉐이.",
+    "korean": "저는 물 두 개가 필요해요."
+  },
+  {
+    "id": 879,
+    "hanzi": "我需要两个米饭。",
+    "pinyin": "wǒ xūyào liǎng ge mǐfàn.",
+    "korean_pron": "워 쉬야오 량 거 미판.",
+    "korean": "저는 밥 두 개가 필요해요."
+  },
+  {
+    "id": 880,
+    "hanzi": "我需要两个面条。",
+    "pinyin": "wǒ xūyào liǎng ge miàntiáo.",
+    "korean_pron": "워 쉬야오 량 거 몐탸오.",
+    "korean": "저는 면 두 개가 필요해요."
+  },
+  {
+    "id": 881,
+    "hanzi": "我需要两个地铁。",
+    "pinyin": "wǒ xūyào liǎng ge dìtiě.",
+    "korean_pron": "워 쉬야오 량 거 디톄.",
+    "korean": "저는 지하철 두 개가 필요해요."
+  },
+  {
+    "id": 882,
+    "hanzi": "我需要两个出租车。",
+    "pinyin": "wǒ xūyào liǎng ge chūzūchē.",
+    "korean_pron": "워 쉬야오 량 거 추주처.",
+    "korean": "저는 택시 두 개가 필요해요."
+  },
+  {
+    "id": 883,
+    "hanzi": "我需要两个公交车。",
+    "pinyin": "wǒ xūyào liǎng ge gōngjiāochē.",
+    "korean_pron": "워 쉬야오 량 거 공자오처.",
+    "korean": "저는 버스 두 개가 필요해요."
+  },
+  {
+    "id": 884,
+    "hanzi": "我需要两个酒店。",
+    "pinyin": "wǒ xūyào liǎng ge jiǔdiàn.",
+    "korean_pron": "워 쉬야오 량 거 지우뎬.",
+    "korean": "저는 호텔 두 개가 필요해요."
+  },
+  {
+    "id": 885,
+    "hanzi": "我需要两个车站。",
+    "pinyin": "wǒ xūyào liǎng ge chēzhàn.",
+    "korean_pron": "워 쉬야오 량 거 처잔.",
+    "korean": "저는 역 두 개가 필요해요."
+  },
+  {
+    "id": 886,
+    "hanzi": "我需要两个机场。",
+    "pinyin": "wǒ xūyào liǎng ge jīchǎng.",
+    "korean_pron": "워 쉬야오 량 거 지창.",
+    "korean": "저는 공항 두 개가 필요해요."
+  },
+  {
+    "id": 887,
+    "hanzi": "我需要两个商店。",
+    "pinyin": "wǒ xūyào liǎng ge shāngdiàn.",
+    "korean_pron": "워 쉬야오 량 거 상뎬.",
+    "korean": "저는 가게 두 개가 필요해요."
+  },
+  {
+    "id": 888,
+    "hanzi": "我需要两个医院。",
+    "pinyin": "wǒ xūyào liǎng ge yīyuàn.",
+    "korean_pron": "워 쉬야오 량 거 이위엔.",
+    "korean": "저는 병원 두 개가 필요해요."
+  },
+  {
+    "id": 889,
+    "hanzi": "我需要两个厕所。",
+    "pinyin": "wǒ xūyào liǎng ge cèsuǒ.",
+    "korean_pron": "워 쉬야오 량 거 처쒀.",
+    "korean": "저는 화장실 두 개가 필요해요."
+  },
+  {
+    "id": 890,
+    "hanzi": "我需要两个朋友。",
+    "pinyin": "wǒ xūyào liǎng ge péngyou.",
+    "korean_pron": "워 쉬야오 량 거 펑요우.",
+    "korean": "저는 친구 두 개가 필요해요."
+  },
+  {
+    "id": 891,
+    "hanzi": "我需要两个老师。",
+    "pinyin": "wǒ xūyào liǎng ge lǎoshī.",
+    "korean_pron": "워 쉬야오 량 거 라오스.",
+    "korean": "저는 선생님 두 개가 필요해요."
+  },
+  {
+    "id": 892,
+    "hanzi": "我需要两个手机。",
+    "pinyin": "wǒ xūyào liǎng ge shǒujī.",
+    "korean_pron": "워 쉬야오 량 거 서우지.",
+    "korean": "저는 휴대폰 두 개가 필요해요."
+  },
+  {
+    "id": 893,
+    "hanzi": "我需要两个地图。",
+    "pinyin": "wǒ xūyào liǎng ge dìtú.",
+    "korean_pron": "워 쉬야오 량 거 디투.",
+    "korean": "저는 지도 두 개가 필요해요."
+  },
+  {
+    "id": 894,
+    "hanzi": "我需要两个菜单。",
+    "pinyin": "wǒ xūyào liǎng ge càidān.",
+    "korean_pron": "워 쉬야오 량 거 차이단.",
+    "korean": "저는 메뉴 두 개가 필요해요."
+  },
+  {
+    "id": 895,
+    "hanzi": "我需要两个票。",
+    "pinyin": "wǒ xūyào liǎng ge piào.",
+    "korean_pron": "워 쉬야오 량 거 퍄오.",
+    "korean": "저는 표 두 개가 필요해요."
+  },
+  {
+    "id": 896,
+    "hanzi": "我需要两个房间。",
+    "pinyin": "wǒ xūyào liǎng ge fángjiān.",
+    "korean_pron": "워 쉬야오 량 거 팡지앤.",
+    "korean": "저는 방 두 개가 필요해요."
+  },
+  {
+    "id": 897,
+    "hanzi": "我需要两个药。",
+    "pinyin": "wǒ xūyào liǎng ge yào.",
+    "korean_pron": "워 쉬야오 량 거 야오.",
+    "korean": "저는 약 두 개가 필요해요."
+  },
+  {
+    "id": 898,
+    "hanzi": "我需要两个时间。",
+    "pinyin": "wǒ xūyào liǎng ge shíjiān.",
+    "korean_pron": "워 쉬야오 량 거 스지앤.",
+    "korean": "저는 시간 두 개가 필요해요."
+  },
+  {
+    "id": 899,
+    "hanzi": "我需要两个中文。",
+    "pinyin": "wǒ xūyào liǎng ge Zhōngwén.",
+    "korean_pron": "워 쉬야오 량 거 중원.",
+    "korean": "저는 중국어 두 개가 필요해요."
+  },
+  {
+    "id": 900,
+    "hanzi": "我需要两个韩语。",
+    "pinyin": "wǒ xūyào liǎng ge Hányǔ.",
+    "korean_pron": "워 쉬야오 량 거 한위.",
+    "korean": "저는 한국어 두 개가 필요해요."
+  },
+  {
+    "id": 901,
+    "hanzi": "我只要一个咖啡。",
+    "pinyin": "wǒ zhǐ yào yíge kāfēi.",
+    "korean_pron": "워 즈 야오 이가 카페이.",
+    "korean": "저는 커피 하나만 필요해요."
+  },
+  {
+    "id": 902,
+    "hanzi": "我只要一个茶。",
+    "pinyin": "wǒ zhǐ yào yíge chá.",
+    "korean_pron": "워 즈 야오 이가 차.",
+    "korean": "저는 차 하나만 필요해요."
+  },
+  {
+    "id": 903,
+    "hanzi": "我只要一个水。",
+    "pinyin": "wǒ zhǐ yào yíge shuǐ.",
+    "korean_pron": "워 즈 야오 이가 쉐이.",
+    "korean": "저는 물 하나만 필요해요."
+  },
+  {
+    "id": 904,
+    "hanzi": "我只要一个米饭。",
+    "pinyin": "wǒ zhǐ yào yíge mǐfàn.",
+    "korean_pron": "워 즈 야오 이가 미판.",
+    "korean": "저는 밥 하나만 필요해요."
+  },
+  {
+    "id": 905,
+    "hanzi": "我只要一个面条。",
+    "pinyin": "wǒ zhǐ yào yíge miàntiáo.",
+    "korean_pron": "워 즈 야오 이가 몐탸오.",
+    "korean": "저는 면 하나만 필요해요."
+  },
+  {
+    "id": 906,
+    "hanzi": "我只要一个地铁。",
+    "pinyin": "wǒ zhǐ yào yíge dìtiě.",
+    "korean_pron": "워 즈 야오 이가 디톄.",
+    "korean": "저는 지하철 하나만 필요해요."
+  },
+  {
+    "id": 907,
+    "hanzi": "我只要一个出租车。",
+    "pinyin": "wǒ zhǐ yào yíge chūzūchē.",
+    "korean_pron": "워 즈 야오 이가 추주처.",
+    "korean": "저는 택시 하나만 필요해요."
+  },
+  {
+    "id": 908,
+    "hanzi": "我只要一个公交车。",
+    "pinyin": "wǒ zhǐ yào yíge gōngjiāochē.",
+    "korean_pron": "워 즈 야오 이가 공자오처.",
+    "korean": "저는 버스 하나만 필요해요."
+  },
+  {
+    "id": 909,
+    "hanzi": "我只要一个酒店。",
+    "pinyin": "wǒ zhǐ yào yíge jiǔdiàn.",
+    "korean_pron": "워 즈 야오 이가 지우뎬.",
+    "korean": "저는 호텔 하나만 필요해요."
+  },
+  {
+    "id": 910,
+    "hanzi": "我只要一个车站。",
+    "pinyin": "wǒ zhǐ yào yíge chēzhàn.",
+    "korean_pron": "워 즈 야오 이가 처잔.",
+    "korean": "저는 역 하나만 필요해요."
+  },
+  {
+    "id": 911,
+    "hanzi": "我只要一个机场。",
+    "pinyin": "wǒ zhǐ yào yíge jīchǎng.",
+    "korean_pron": "워 즈 야오 이가 지창.",
+    "korean": "저는 공항 하나만 필요해요."
+  },
+  {
+    "id": 912,
+    "hanzi": "我只要一个商店。",
+    "pinyin": "wǒ zhǐ yào yíge shāngdiàn.",
+    "korean_pron": "워 즈 야오 이가 상뎬.",
+    "korean": "저는 가게 하나만 필요해요."
+  },
+  {
+    "id": 913,
+    "hanzi": "我只要一个医院。",
+    "pinyin": "wǒ zhǐ yào yíge yīyuàn.",
+    "korean_pron": "워 즈 야오 이가 이위엔.",
+    "korean": "저는 병원 하나만 필요해요."
+  },
+  {
+    "id": 914,
+    "hanzi": "我只要一个厕所。",
+    "pinyin": "wǒ zhǐ yào yíge cèsuǒ.",
+    "korean_pron": "워 즈 야오 이가 처쒀.",
+    "korean": "저는 화장실 하나만 필요해요."
+  },
+  {
+    "id": 915,
+    "hanzi": "我只要一个朋友。",
+    "pinyin": "wǒ zhǐ yào yíge péngyou.",
+    "korean_pron": "워 즈 야오 이가 펑요우.",
+    "korean": "저는 친구 하나만 필요해요."
+  },
+  {
+    "id": 916,
+    "hanzi": "我只要一个老师。",
+    "pinyin": "wǒ zhǐ yào yíge lǎoshī.",
+    "korean_pron": "워 즈 야오 이가 라오스.",
+    "korean": "저는 선생님 하나만 필요해요."
+  },
+  {
+    "id": 917,
+    "hanzi": "我只要一个手机。",
+    "pinyin": "wǒ zhǐ yào yíge shǒujī.",
+    "korean_pron": "워 즈 야오 이가 서우지.",
+    "korean": "저는 휴대폰 하나만 필요해요."
+  },
+  {
+    "id": 918,
+    "hanzi": "我只要一个地图。",
+    "pinyin": "wǒ zhǐ yào yíge dìtú.",
+    "korean_pron": "워 즈 야오 이가 디투.",
+    "korean": "저는 지도 하나만 필요해요."
+  },
+  {
+    "id": 919,
+    "hanzi": "我只要一个菜单。",
+    "pinyin": "wǒ zhǐ yào yíge càidān.",
+    "korean_pron": "워 즈 야오 이가 차이단.",
+    "korean": "저는 메뉴 하나만 필요해요."
+  },
+  {
+    "id": 920,
+    "hanzi": "我只要一个票。",
+    "pinyin": "wǒ zhǐ yào yíge piào.",
+    "korean_pron": "워 즈 야오 이가 퍄오.",
+    "korean": "저는 표 하나만 필요해요."
+  },
+  {
+    "id": 921,
+    "hanzi": "我只要一个房间。",
+    "pinyin": "wǒ zhǐ yào yíge fángjiān.",
+    "korean_pron": "워 즈 야오 이가 팡지앤.",
+    "korean": "저는 방 하나만 필요해요."
+  },
+  {
+    "id": 922,
+    "hanzi": "我只要一个药。",
+    "pinyin": "wǒ zhǐ yào yíge yào.",
+    "korean_pron": "워 즈 야오 이가 야오.",
+    "korean": "저는 약 하나만 필요해요."
+  },
+  {
+    "id": 923,
+    "hanzi": "我只要一个时间。",
+    "pinyin": "wǒ zhǐ yào yíge shíjiān.",
+    "korean_pron": "워 즈 야오 이가 스지앤.",
+    "korean": "저는 시간 하나만 필요해요."
+  },
+  {
+    "id": 924,
+    "hanzi": "我只要一个中文。",
+    "pinyin": "wǒ zhǐ yào yíge Zhōngwén.",
+    "korean_pron": "워 즈 야오 이가 중원.",
+    "korean": "저는 중국어 하나만 필요해요."
+  },
+  {
+    "id": 925,
+    "hanzi": "我只要一个韩语。",
+    "pinyin": "wǒ zhǐ yào yíge Hányǔ.",
+    "korean_pron": "워 즈 야오 이가 한위.",
+    "korean": "저는 한국어 하나만 필요해요."
+  },
+  {
+    "id": 926,
+    "hanzi": "请告诉我关于咖啡的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú kāfēi de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 카페이 더 신시.",
+    "korean": "커피에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 927,
+    "hanzi": "请告诉我关于茶的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú chá de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 차 더 신시.",
+    "korean": "차에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 928,
+    "hanzi": "请告诉我关于水的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú shuǐ de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 쉐이 더 신시.",
+    "korean": "물에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 929,
+    "hanzi": "请告诉我关于米饭的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú mǐfàn de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 미판 더 신시.",
+    "korean": "밥에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 930,
+    "hanzi": "请告诉我关于面条的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú miàntiáo de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 몐탸오 더 신시.",
+    "korean": "면에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 931,
+    "hanzi": "请告诉我关于地铁的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú dìtiě de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 디톄 더 신시.",
+    "korean": "지하철에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 932,
+    "hanzi": "请告诉我关于出租车的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú chūzūchē de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 추주처 더 신시.",
+    "korean": "택시에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 933,
+    "hanzi": "请告诉我关于公交车的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú gōngjiāochē de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 공자오처 더 신시.",
+    "korean": "버스에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 934,
+    "hanzi": "请告诉我关于酒店的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú jiǔdiàn de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 지우뎬 더 신시.",
+    "korean": "호텔에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 935,
+    "hanzi": "请告诉我关于车站的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú chēzhàn de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 처잔 더 신시.",
+    "korean": "역에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 936,
+    "hanzi": "请告诉我关于机场的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú jīchǎng de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 지창 더 신시.",
+    "korean": "공항에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 937,
+    "hanzi": "请告诉我关于商店的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú shāngdiàn de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 상뎬 더 신시.",
+    "korean": "가게에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 938,
+    "hanzi": "请告诉我关于医院的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú yīyuàn de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 이위엔 더 신시.",
+    "korean": "병원에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 939,
+    "hanzi": "请告诉我关于厕所的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú cèsuǒ de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 처쒀 더 신시.",
+    "korean": "화장실에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 940,
+    "hanzi": "请告诉我关于朋友的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú péngyou de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 펑요우 더 신시.",
+    "korean": "친구에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 941,
+    "hanzi": "请告诉我关于老师的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú lǎoshī de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 라오스 더 신시.",
+    "korean": "선생님에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 942,
+    "hanzi": "请告诉我关于手机的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú shǒujī de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 서우지 더 신시.",
+    "korean": "휴대폰에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 943,
+    "hanzi": "请告诉我关于地图的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú dìtú de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 디투 더 신시.",
+    "korean": "지도에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 944,
+    "hanzi": "请告诉我关于菜单的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú càidān de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 차이단 더 신시.",
+    "korean": "메뉴에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 945,
+    "hanzi": "请告诉我关于票的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú piào de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 퍄오 더 신시.",
+    "korean": "표에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 946,
+    "hanzi": "请告诉我关于房间的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú fángjiān de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 팡지앤 더 신시.",
+    "korean": "방에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 947,
+    "hanzi": "请告诉我关于药的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú yào de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 야오 더 신시.",
+    "korean": "약에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 948,
+    "hanzi": "请告诉我关于时间的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú shíjiān de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 스지앤 더 신시.",
+    "korean": "시간에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 949,
+    "hanzi": "请告诉我关于中文的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú Zhōngwén de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 중원 더 신시.",
+    "korean": "중국어에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 950,
+    "hanzi": "请告诉我关于韩语的信息。",
+    "pinyin": "qǐng gàosu wǒ guānyú Hányǔ de xìnxī.",
+    "korean_pron": "칭 가오수 워 관위 한위 더 신시.",
+    "korean": "한국어에 대한 정보를 알려 주세요."
+  },
+  {
+    "id": 951,
+    "hanzi": "这个咖啡什么时候开始？",
+    "pinyin": "zhège kāfēi shénme shíhou kāishǐ?",
+    "korean_pron": "저거 카페이 션머 스허우 카이스?",
+    "korean": "이 커피는 언제 시작하나요?"
+  },
+  {
+    "id": 952,
+    "hanzi": "这个茶什么时候开始？",
+    "pinyin": "zhège chá shénme shíhou kāishǐ?",
+    "korean_pron": "저거 차 션머 스허우 카이스?",
+    "korean": "이 차는 언제 시작하나요?"
+  },
+  {
+    "id": 953,
+    "hanzi": "这个水什么时候开始？",
+    "pinyin": "zhège shuǐ shénme shíhou kāishǐ?",
+    "korean_pron": "저거 쉐이 션머 스허우 카이스?",
+    "korean": "이 물은 언제 시작하나요?"
+  },
+  {
+    "id": 954,
+    "hanzi": "这个米饭什么时候开始？",
+    "pinyin": "zhège mǐfàn shénme shíhou kāishǐ?",
+    "korean_pron": "저거 미판 션머 스허우 카이스?",
+    "korean": "이 밥은 언제 시작하나요?"
+  },
+  {
+    "id": 955,
+    "hanzi": "这个面条什么时候开始？",
+    "pinyin": "zhège miàntiáo shénme shíhou kāishǐ?",
+    "korean_pron": "저거 몐탸오 션머 스허우 카이스?",
+    "korean": "이 면은 언제 시작하나요?"
+  },
+  {
+    "id": 956,
+    "hanzi": "这个地铁什么时候开始？",
+    "pinyin": "zhège dìtiě shénme shíhou kāishǐ?",
+    "korean_pron": "저거 디톄 션머 스허우 카이스?",
+    "korean": "이 지하철은 언제 시작하나요?"
+  },
+  {
+    "id": 957,
+    "hanzi": "这个出租车什么时候开始？",
+    "pinyin": "zhège chūzūchē shénme shíhou kāishǐ?",
+    "korean_pron": "저거 추주처 션머 스허우 카이스?",
+    "korean": "이 택시는 언제 시작하나요?"
+  },
+  {
+    "id": 958,
+    "hanzi": "这个公交车什么时候开始？",
+    "pinyin": "zhège gōngjiāochē shénme shíhou kāishǐ?",
+    "korean_pron": "저거 공자오처 션머 스허우 카이스?",
+    "korean": "이 버스는 언제 시작하나요?"
+  },
+  {
+    "id": 959,
+    "hanzi": "这个酒店什么时候开始？",
+    "pinyin": "zhège jiǔdiàn shénme shíhou kāishǐ?",
+    "korean_pron": "저거 지우뎬 션머 스허우 카이스?",
+    "korean": "이 호텔은 언제 시작하나요?"
+  },
+  {
+    "id": 960,
+    "hanzi": "这个车站什么时候开始？",
+    "pinyin": "zhège chēzhàn shénme shíhou kāishǐ?",
+    "korean_pron": "저거 처잔 션머 스허우 카이스?",
+    "korean": "이 역은 언제 시작하나요?"
+  },
+  {
+    "id": 961,
+    "hanzi": "这个机场什么时候开始？",
+    "pinyin": "zhège jīchǎng shénme shíhou kāishǐ?",
+    "korean_pron": "저거 지창 션머 스허우 카이스?",
+    "korean": "이 공항은 언제 시작하나요?"
+  },
+  {
+    "id": 962,
+    "hanzi": "这个商店什么时候开始？",
+    "pinyin": "zhège shāngdiàn shénme shíhou kāishǐ?",
+    "korean_pron": "저거 상뎬 션머 스허우 카이스?",
+    "korean": "이 가게는 언제 시작하나요?"
+  },
+  {
+    "id": 963,
+    "hanzi": "这个医院什么时候开始？",
+    "pinyin": "zhège yīyuàn shénme shíhou kāishǐ?",
+    "korean_pron": "저거 이위엔 션머 스허우 카이스?",
+    "korean": "이 병원은 언제 시작하나요?"
+  },
+  {
+    "id": 964,
+    "hanzi": "这个厕所什么时候开始？",
+    "pinyin": "zhège cèsuǒ shénme shíhou kāishǐ?",
+    "korean_pron": "저거 처쒀 션머 스허우 카이스?",
+    "korean": "이 화장실은 언제 시작하나요?"
+  },
+  {
+    "id": 965,
+    "hanzi": "这个朋友什么时候开始？",
+    "pinyin": "zhège péngyou shénme shíhou kāishǐ?",
+    "korean_pron": "저거 펑요우 션머 스허우 카이스?",
+    "korean": "이 친구는 언제 시작하나요?"
+  },
+  {
+    "id": 966,
+    "hanzi": "这个老师什么时候开始？",
+    "pinyin": "zhège lǎoshī shénme shíhou kāishǐ?",
+    "korean_pron": "저거 라오스 션머 스허우 카이스?",
+    "korean": "이 선생님은 언제 시작하나요?"
+  },
+  {
+    "id": 967,
+    "hanzi": "这个手机什么时候开始？",
+    "pinyin": "zhège shǒujī shénme shíhou kāishǐ?",
+    "korean_pron": "저거 서우지 션머 스허우 카이스?",
+    "korean": "이 휴대폰은 언제 시작하나요?"
+  },
+  {
+    "id": 968,
+    "hanzi": "这个地图什么时候开始？",
+    "pinyin": "zhège dìtú shénme shíhou kāishǐ?",
+    "korean_pron": "저거 디투 션머 스허우 카이스?",
+    "korean": "이 지도는 언제 시작하나요?"
+  },
+  {
+    "id": 969,
+    "hanzi": "这个菜单什么时候开始？",
+    "pinyin": "zhège càidān shénme shíhou kāishǐ?",
+    "korean_pron": "저거 차이단 션머 스허우 카이스?",
+    "korean": "이 메뉴는 언제 시작하나요?"
+  },
+  {
+    "id": 970,
+    "hanzi": "这个票什么时候开始？",
+    "pinyin": "zhège piào shénme shíhou kāishǐ?",
+    "korean_pron": "저거 퍄오 션머 스허우 카이스?",
+    "korean": "이 표는 언제 시작하나요?"
+  },
+  {
+    "id": 971,
+    "hanzi": "这个房间什么时候开始？",
+    "pinyin": "zhège fángjiān shénme shíhou kāishǐ?",
+    "korean_pron": "저거 팡지앤 션머 스허우 카이스?",
+    "korean": "이 방은 언제 시작하나요?"
+  },
+  {
+    "id": 972,
+    "hanzi": "这个药什么时候开始？",
+    "pinyin": "zhège yào shénme shíhou kāishǐ?",
+    "korean_pron": "저거 야오 션머 스허우 카이스?",
+    "korean": "이 약은 언제 시작하나요?"
+  },
+  {
+    "id": 973,
+    "hanzi": "这个时间什么时候开始？",
+    "pinyin": "zhège shíjiān shénme shíhou kāishǐ?",
+    "korean_pron": "저거 스지앤 션머 스허우 카이스?",
+    "korean": "이 시간은 언제 시작하나요?"
+  },
+  {
+    "id": 974,
+    "hanzi": "这个中文什么时候开始？",
+    "pinyin": "zhège Zhōngwén shénme shíhou kāishǐ?",
+    "korean_pron": "저거 중원 션머 스허우 카이스?",
+    "korean": "이 중국어는 언제 시작하나요?"
+  },
+  {
+    "id": 975,
+    "hanzi": "这个韩语什么时候开始？",
+    "pinyin": "zhège Hányǔ shénme shíhou kāishǐ?",
+    "korean_pron": "저거 한위 션머 스허우 카이스?",
+    "korean": "이 한국어는 언제 시작하나요?"
+  },
+  {
+    "id": 976,
+    "hanzi": "这个咖啡什么时候结束？",
+    "pinyin": "zhège kāfēi shénme shíhou jiéshù?",
+    "korean_pron": "저거 카페이 션머 스허우 지에수?",
+    "korean": "이 커피는 언제 끝나나요?"
+  },
+  {
+    "id": 977,
+    "hanzi": "这个茶什么时候结束？",
+    "pinyin": "zhège chá shénme shíhou jiéshù?",
+    "korean_pron": "저거 차 션머 스허우 지에수?",
+    "korean": "이 차는 언제 끝나나요?"
+  },
+  {
+    "id": 978,
+    "hanzi": "这个水什么时候结束？",
+    "pinyin": "zhège shuǐ shénme shíhou jiéshù?",
+    "korean_pron": "저거 쉐이 션머 스허우 지에수?",
+    "korean": "이 물은 언제 끝나나요?"
+  },
+  {
+    "id": 979,
+    "hanzi": "这个米饭什么时候结束？",
+    "pinyin": "zhège mǐfàn shénme shíhou jiéshù?",
+    "korean_pron": "저거 미판 션머 스허우 지에수?",
+    "korean": "이 밥은 언제 끝나나요?"
+  },
+  {
+    "id": 980,
+    "hanzi": "这个面条什么时候结束？",
+    "pinyin": "zhège miàntiáo shénme shíhou jiéshù?",
+    "korean_pron": "저거 몐탸오 션머 스허우 지에수?",
+    "korean": "이 면은 언제 끝나나요?"
+  },
+  {
+    "id": 981,
+    "hanzi": "这个地铁什么时候结束？",
+    "pinyin": "zhège dìtiě shénme shíhou jiéshù?",
+    "korean_pron": "저거 디톄 션머 스허우 지에수?",
+    "korean": "이 지하철은 언제 끝나나요?"
+  },
+  {
+    "id": 982,
+    "hanzi": "这个出租车什么时候结束？",
+    "pinyin": "zhège chūzūchē shénme shíhou jiéshù?",
+    "korean_pron": "저거 추주처 션머 스허우 지에수?",
+    "korean": "이 택시는 언제 끝나나요?"
+  },
+  {
+    "id": 983,
+    "hanzi": "这个公交车什么时候结束？",
+    "pinyin": "zhège gōngjiāochē shénme shíhou jiéshù?",
+    "korean_pron": "저거 공자오처 션머 스허우 지에수?",
+    "korean": "이 버스는 언제 끝나나요?"
+  },
+  {
+    "id": 984,
+    "hanzi": "这个酒店什么时候结束？",
+    "pinyin": "zhège jiǔdiàn shénme shíhou jiéshù?",
+    "korean_pron": "저거 지우뎬 션머 스허우 지에수?",
+    "korean": "이 호텔은 언제 끝나나요?"
+  },
+  {
+    "id": 985,
+    "hanzi": "这个车站什么时候结束？",
+    "pinyin": "zhège chēzhàn shénme shíhou jiéshù?",
+    "korean_pron": "저거 처잔 션머 스허우 지에수?",
+    "korean": "이 역은 언제 끝나나요?"
+  },
+  {
+    "id": 986,
+    "hanzi": "这个机场什么时候结束？",
+    "pinyin": "zhège jīchǎng shénme shíhou jiéshù?",
+    "korean_pron": "저거 지창 션머 스허우 지에수?",
+    "korean": "이 공항은 언제 끝나나요?"
+  },
+  {
+    "id": 987,
+    "hanzi": "这个商店什么时候结束？",
+    "pinyin": "zhège shāngdiàn shénme shíhou jiéshù?",
+    "korean_pron": "저거 상뎬 션머 스허우 지에수?",
+    "korean": "이 가게는 언제 끝나나요?"
+  },
+  {
+    "id": 988,
+    "hanzi": "这个医院什么时候结束？",
+    "pinyin": "zhège yīyuàn shénme shíhou jiéshù?",
+    "korean_pron": "저거 이위엔 션머 스허우 지에수?",
+    "korean": "이 병원은 언제 끝나나요?"
+  },
+  {
+    "id": 989,
+    "hanzi": "这个厕所什么时候结束？",
+    "pinyin": "zhège cèsuǒ shénme shíhou jiéshù?",
+    "korean_pron": "저거 처쒀 션머 스허우 지에수?",
+    "korean": "이 화장실은 언제 끝나나요?"
+  },
+  {
+    "id": 990,
+    "hanzi": "这个朋友什么时候结束？",
+    "pinyin": "zhège péngyou shénme shíhou jiéshù?",
+    "korean_pron": "저거 펑요우 션머 스허우 지에수?",
+    "korean": "이 친구는 언제 끝나나요?"
+  },
+  {
+    "id": 991,
+    "hanzi": "这个老师什么时候结束？",
+    "pinyin": "zhège lǎoshī shénme shíhou jiéshù?",
+    "korean_pron": "저거 라오스 션머 스허우 지에수?",
+    "korean": "이 선생님은 언제 끝나나요?"
+  },
+  {
+    "id": 992,
+    "hanzi": "这个手机什么时候结束？",
+    "pinyin": "zhège shǒujī shénme shíhou jiéshù?",
+    "korean_pron": "저거 서우지 션머 스허우 지에수?",
+    "korean": "이 휴대폰은 언제 끝나나요?"
+  },
+  {
+    "id": 993,
+    "hanzi": "这个地图什么时候结束？",
+    "pinyin": "zhège dìtú shénme shíhou jiéshù?",
+    "korean_pron": "저거 디투 션머 스허우 지에수?",
+    "korean": "이 지도는 언제 끝나나요?"
+  },
+  {
+    "id": 994,
+    "hanzi": "这个菜单什么时候结束？",
+    "pinyin": "zhège càidān shénme shíhou jiéshù?",
+    "korean_pron": "저거 차이단 션머 스허우 지에수?",
+    "korean": "이 메뉴는 언제 끝나나요?"
+  },
+  {
+    "id": 995,
+    "hanzi": "这个票什么时候结束？",
+    "pinyin": "zhège piào shénme shíhou jiéshù?",
+    "korean_pron": "저거 퍄오 션머 스허우 지에수?",
+    "korean": "이 표는 언제 끝나나요?"
+  },
+  {
+    "id": 996,
+    "hanzi": "这个房间什么时候结束？",
+    "pinyin": "zhège fángjiān shénme shíhou jiéshù?",
+    "korean_pron": "저거 팡지앤 션머 스허우 지에수?",
+    "korean": "이 방은 언제 끝나나요?"
+  },
+  {
+    "id": 997,
+    "hanzi": "这个药什么时候结束？",
+    "pinyin": "zhège yào shénme shíhou jiéshù?",
+    "korean_pron": "저거 야오 션머 스허우 지에수?",
+    "korean": "이 약은 언제 끝나나요?"
+  },
+  {
+    "id": 998,
+    "hanzi": "这个时间什么时候结束？",
+    "pinyin": "zhège shíjiān shénme shíhou jiéshù?",
+    "korean_pron": "저거 스지앤 션머 스허우 지에수?",
+    "korean": "이 시간은 언제 끝나나요?"
+  },
+  {
+    "id": 999,
+    "hanzi": "这个中文什么时候结束？",
+    "pinyin": "zhège Zhōngwén shénme shíhou jiéshù?",
+    "korean_pron": "저거 중원 션머 스허우 지에수?",
+    "korean": "이 중국어는 언제 끝나나요?"
+  },
+  {
+    "id": 1000,
+    "hanzi": "这个韩语什么时候结束？",
+    "pinyin": "zhège Hányǔ shénme shíhou jiéshù?",
+    "korean_pron": "저거 한위 션머 스허우 지에수?",
+    "korean": "이 한국어는 언제 끝나나요?"
+  }
+]
